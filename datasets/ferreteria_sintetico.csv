@@ -1,0 +1,291 @@
+id_venta,fecha,categoria,producto,cantidad,precio_unitario,total_soles,cliente,tipo_cliente,distrito,metodo_pago
+1,2025-10-01,Herramientas,Sierra Manual,2,61.09,122.18,Luis Quispe,Maestro de Obra,Cayma,Tarjeta
+2,2025-10-01,Electricidad,Cable THW #12,24,21.56,517.44,Ana Huamán,Contratista,Socabaya,Efectivo
+3,2025-10-01,Electricidad,Foco LED 9W,21,43.52,913.92,Miguel Condori,Contratista,Yanahuara,Yape
+4,2025-10-02,Plomería,"Llave de Paso 1/2""",8,73.18,585.44,Carmen Chávez,Particular,Socabaya,Tarjeta
+5,2025-10-02,Materiales de Construcción,Cemento Sol 42.5kg,3,45.49,136.47,Gabriela Condori,Particular,Paucarpata,Yape
+6,2025-10-03,Electricidad,Cable THW #12,16,6.55,104.8,Carmen Flores,Particular,Yanahuara,Efectivo
+7,2025-10-04,Plomería,"Llave de Paso 1/2""",4,21.49,85.96,María Mamani,Maestro de Obra,Miraflores,Tarjeta
+8,2025-10-04,Electricidad,Foco LED 9W,40,76.19,3047.6,María Vargas,Contratista,Miraflores,Tarjeta
+9,2025-10-04,Pintura,Brocha 3 pulgadas,5,59.93,299.65,Carmen Chávez,Particular,Paucarpata,Tarjeta
+10,2025-10-05,Plomería,"Llave de Paso 1/2""",10,24.59,245.9,Sofía Torres,Particular,Cerro Colorado,Efectivo
+11,2025-10-05,Plomería,"Llave de Paso 1/2""",9,8.06,72.54,Jorge Zegarra,Maestro de Obra,Cerro Colorado,Efectivo
+12,2025-10-07,Electricidad,Interruptor Simple,43,3.94,169.42,José Torres,Contratista,Miraflores,Efectivo
+13,2025-10-07,Pintura,Esmalte Sintético 1/4 Galón,8,9.81,78.48,Luis Rodríguez,Particular,Cayma,Tarjeta
+14,2025-10-07,Pintura,Pintura Látex 1 Galón,7,64.42,450.94,Miguel Rodríguez,Maestro de Obra,José Luis Bustamante y Rivero,Tarjeta
+15,2025-10-07,Electricidad,Interruptor Simple,22,24.31,534.82,Rosa Rodríguez,Particular,José Luis Bustamante y Rivero,Efectivo
+16,2025-10-07,Plomería,"Codo PVC 1/2""",1,88.64,88.64,Milagros Chávez,Particular,Cercado,Efectivo
+17,2025-10-09,Plomería,Cinta Teflón,2,65.07,130.14,Andrés Flores,Contratista,Cayma,Yape
+18,2025-10-12,Herramientas,Taladro Eléctrico,10,88.68,886.8,Rosa Mamani,Maestro de Obra,Paucarpata,Efectivo
+19,2025-10-12,Materiales de Construcción,Ladrillo King Kong (millar),8,44.42,355.36,Ana Quispe,Particular,Cayma,Efectivo
+20,2025-10-12,Herramientas,Martillo 16oz,9,63.96,575.64,Milagros Flores,Particular,Socabaya,Efectivo
+21,2025-10-13,Herramientas,Martillo 16oz,10,65.32,653.2,Ana Condori,Contratista,Cerro Colorado,Tarjeta
+22,2025-10-13,Materiales de Construcción,Ladrillo King Kong (millar),10,62.09,620.9,Andrés Chávez,Contratista,Cercado,Efectivo
+23,2025-10-13,Materiales de Construcción,"Fierro Corrugado 1/2""",2,22.03,44.06,Pedro Mamani,Contratista,Miraflores,Tarjeta
+24,2025-10-14,Materiales de Construcción,Ladrillo King Kong (millar),4,81.41,325.64,Miguel Mamani,Maestro de Obra,Yanahuara,Tarjeta
+25,2025-10-15,Herramientas,Llave Francesa,9,77.42,696.78,Luis Vargas,Particular,Miraflores,Efectivo
+26,2025-10-15,Materiales de Construcción,Cemento Sol 42.5kg,10,41.72,417.2,Sofía Torres,Particular,Miraflores,Tarjeta
+27,2025-10-16,Herramientas,Juego de Destornilladores,3,4.26,12.78,Ana Flores,Particular,Cayma,Yape
+28,2025-10-16,Pintura,Brocha 3 pulgadas,7,88.99,622.93,Sofía Torres,Contratista,Socabaya,Efectivo
+29,2025-10-17,Plomería,"Llave de Paso 1/2""",9,8.76,78.84,Ana Huamán,Contratista,Miraflores,Efectivo
+30,2025-10-19,Pintura,Pintura Látex 1 Galón,7,68.4,478.8,Andrés Vargas,Particular,Yanahuara,Efectivo
+31,2025-10-19,Plomería,"Llave de Paso 1/2""",4,29.5,118.0,Milagros Rodríguez,Contratista,Miraflores,Yape
+32,2025-10-20,Pintura,Brocha 3 pulgadas,2,14.63,29.26,Ricardo Vargas,Contratista,Yanahuara,Tarjeta
+33,2025-10-21,Materiales de Construcción,Cemento Sol 42.5kg,9,3.47,31.23,José Zegarra,Particular,Cerro Colorado,Tarjeta
+34,2025-10-21,Plomería,"Tubo PVC 2"" (3m)",4,45.05,180.2,Jorge Chávez,Contratista,Miraflores,Efectivo
+35,2025-10-21,Pintura,Thinner 1L,1,59.23,59.23,Patricia Vargas,Contratista,Socabaya,Tarjeta
+36,2025-10-23,Materiales de Construcción,Arena Gruesa (m3),2,19.46,38.92,Gabriela Condori,Maestro de Obra,José Luis Bustamante y Rivero,Efectivo
+37,2025-10-23,Materiales de Construcción,Cemento Sol 42.5kg,5,24.24,121.2,Miguel Vargas,Particular,Cercado,Efectivo
+38,2025-10-23,Materiales de Construcción,Arena Gruesa (m3),5,35.43,177.15,Carlos Vargas,Particular,Socabaya,Tarjeta
+39,2025-10-23,Herramientas,Sierra Manual,1,78.02,78.02,Milagros Quispe,Particular,Yanahuara,Tarjeta
+40,2025-10-24,Herramientas,Juego de Destornilladores,8,84.62,676.96,Elena Vargas,Maestro de Obra,Cercado,Efectivo
+41,2025-10-26,Materiales de Construcción,Ladrillo King Kong (millar),3,24.22,72.66,José Zegarra,Maestro de Obra,Cercado,Efectivo
+42,2025-10-26,Plomería,Cinta Teflón,10,53.63,536.3,Carmen Vargas,Contratista,Miraflores,Tarjeta
+43,2025-10-26,Materiales de Construcción,"Fierro Corrugado 1/2""",5,55.53,277.65,Carmen Huamán,Maestro de Obra,Cercado,Efectivo
+44,2025-10-26,Plomería,Cinta Teflón,2,12.32,24.64,Sofía Vargas,Maestro de Obra,Socabaya,Efectivo
+45,2025-10-27,Materiales de Construcción,Cemento Sol 42.5kg,5,60.14,300.7,Ana Vargas,Contratista,Miraflores,Efectivo
+46,2025-10-28,Plomería,"Codo PVC 1/2""",1,59.45,59.45,Rosa Zegarra,Contratista,Yanahuara,Efectivo
+47,2025-10-28,Electricidad,Cable THW #12,7,83.32,583.24,Fernando Condori,Contratista,Cercado,Tarjeta
+48,2025-10-28,Pintura,Pintura Látex 1 Galón,10,64.24,642.4,María Torres,Maestro de Obra,Miraflores,Plin
+49,2025-10-29,Plomería,"Codo PVC 1/2""",8,66.48,531.84,Luis Condori,Particular,Paucarpata,Yape
+50,2025-10-29,Plomería,Cinta Teflón,3,52.8,158.4,Gabriela Flores,Particular,José Luis Bustamante y Rivero,Yape
+51,2025-10-29,Materiales de Construcción,Cemento Sol 42.5kg,8,53.45,427.6,Pedro Torres,Particular,Socabaya,Tarjeta
+52,2025-10-30,Materiales de Construcción,Cemento Sol 42.5kg,9,48.45,436.05,Sofía Condori,Maestro de Obra,Paucarpata,Efectivo
+53,2025-10-30,Pintura,Pintura Látex 1 Galón,8,3.49,27.92,Fernando Vargas,Particular,Cayma,Efectivo
+54,2025-10-30,Materiales de Construcción,Arena Gruesa (m3),9,47.52,427.68,Carlos Huamán,Particular,Cercado,Efectivo
+55,2025-10-31,Plomería,"Codo PVC 1/2""",9,46.76,420.84,Rosa Chávez,Maestro de Obra,Miraflores,Tarjeta
+56,2025-10-31,Plomería,"Codo PVC 1/2""",7,77.41,541.87,Pedro Zegarra,Particular,Miraflores,Plin
+57,2025-10-31,Herramientas,Llave Francesa,8,51.39,411.12,María Chávez,Particular,Paucarpata,Yape
+58,2025-11-01,Materiales de Construcción,"Fierro Corrugado 1/2""",2,20.53,41.06,Miguel Zegarra,Maestro de Obra,José Luis Bustamante y Rivero,Plin
+59,2025-11-01,Plomería,"Llave de Paso 1/2""",9,67.12,604.08,Carlos Rodríguez,Particular,Socabaya,Tarjeta
+60,2025-11-01,Electricidad,Tomacorriente Doble,22,35.1,772.2,Gabriela Mamani,Maestro de Obra,Yanahuara,Efectivo
+61,2025-11-01,Pintura,Pintura Látex 1 Galón,6,78.07,468.42,Patricia Huamán,Contratista,Cayma,Efectivo
+62,2025-11-02,Materiales de Construcción,Cemento Sol 42.5kg,9,84.68,762.12,Jorge Chávez,Particular,Paucarpata,Efectivo
+63,2025-11-05,Plomería,"Tubo PVC 2"" (3m)",1,22.78,22.78,Carmen Quispe,Particular,José Luis Bustamante y Rivero,Efectivo
+64,2025-11-05,Plomería,"Codo PVC 1/2""",10,47.55,475.5,Elena Torres,Particular,Paucarpata,Efectivo
+65,2025-11-06,Herramientas,Llave Francesa,8,55.89,447.12,Fernando Rodríguez,Particular,Socabaya,Tarjeta
+66,2025-11-06,Electricidad,Tomacorriente Doble,35,59.39,2078.65,Jorge Huamán,Particular,José Luis Bustamante y Rivero,Efectivo
+67,2025-11-06,Pintura,Pintura Látex 1 Galón,10,63.61,636.1,Raúl Quispe,Particular,Socabaya,Efectivo
+68,2025-11-06,Plomería,"Codo PVC 1/2""",6,62.73,376.38,Gabriela Zegarra,Contratista,Cerro Colorado,Efectivo
+69,2025-11-06,Materiales de Construcción,Arena Gruesa (m3),3,43.36,130.08,Jorge Rodríguez,Particular,Cerro Colorado,Tarjeta
+70,2025-11-08,Herramientas,Sierra Manual,9,76.79,691.11,María Chávez,Particular,Miraflores,Efectivo
+71,2025-11-09,Pintura,Thinner 1L,8,88.31,706.48,Sofía Quispe,Particular,Cerro Colorado,Efectivo
+72,2025-11-11,Plomería,"Llave de Paso 1/2""",5,32.42,162.1,Jorge Mamani,Contratista,José Luis Bustamante y Rivero,Yape
+73,2025-11-12,Herramientas,Taladro Eléctrico,1,82.11,82.11,Miguel Huamán,Contratista,Paucarpata,Plin
+74,2025-11-14,Electricidad,Tomacorriente Doble,15,54.71,820.65,Milagros Vargas,Contratista,Miraflores,Efectivo
+75,2025-11-14,Herramientas,Taladro Eléctrico,2,64.92,129.84,Sofía Condori,Maestro de Obra,Socabaya,Yape
+76,2025-11-14,Electricidad,Foco LED 9W,33,48.49,1600.17,Carlos Rodríguez,Contratista,Miraflores,Efectivo
+77,2025-11-16,Plomería,"Codo PVC 1/2""",1,55.16,55.16,Jorge Mamani,Particular,José Luis Bustamante y Rivero,Tarjeta
+78,2025-11-17,Electricidad,Cable THW #12,47,72.02,3384.94,Patricia Mamani,Particular,Cerro Colorado,Tarjeta
+79,2025-11-17,Electricidad,Interruptor Simple,2,36.49,72.98,Fernando Quispe,Contratista,Cayma,Tarjeta
+80,2025-11-18,Pintura,Esmalte Sintético 1/4 Galón,1,56.96,56.96,Jorge Quispe,Contratista,Paucarpata,Efectivo
+81,2025-11-18,Materiales de Construcción,Arena Gruesa (m3),9,88.46,796.14,José Chávez,Particular,Cerro Colorado,Efectivo
+82,2025-11-19,Materiales de Construcción,"Fierro Corrugado 1/2""",8,53.6,428.8,Ricardo Rodríguez,Particular,Cayma,Efectivo
+83,2025-11-19,Herramientas,Juego de Destornilladores,8,57.62,460.96,Patricia Flores,Maestro de Obra,Miraflores,Plin
+84,2025-11-19,Herramientas,Juego de Destornilladores,6,82.56,495.36,Raúl Flores,Particular,Cerro Colorado,Efectivo
+85,2025-11-19,Electricidad,Foco LED 9W,39,16.56,645.84,Ricardo Flores,Maestro de Obra,José Luis Bustamante y Rivero,Efectivo
+86,2025-11-19,Plomería,"Tubo PVC 2"" (3m)",10,78.16,781.6,Carmen Vargas,Maestro de Obra,José Luis Bustamante y Rivero,Yape
+87,2025-11-20,Materiales de Construcción,Arena Gruesa (m3),9,20.45,184.05,Carmen Chávez,Contratista,Cayma,Efectivo
+88,2025-11-20,Materiales de Construcción,Arena Gruesa (m3),7,62.29,436.03,Sofía Rodríguez,Contratista,Cerro Colorado,Efectivo
+89,2025-11-21,Plomería,"Codo PVC 1/2""",9,84.02,756.18,María Huamán,Maestro de Obra,Cercado,Efectivo
+90,2025-11-21,Herramientas,Taladro Eléctrico,8,32.47,259.76,Raúl Torres,Particular,Paucarpata,Efectivo
+91,2025-11-24,Electricidad,Cable THW #12,16,41.46,663.36,José Chávez,Contratista,Cercado,Tarjeta
+92,2025-11-25,Plomería,"Tubo PVC 2"" (3m)",5,68.88,344.4,Ana Zegarra,Particular,Paucarpata,Efectivo
+93,2025-11-27,Herramientas,Sierra Manual,8,70.67,565.36,Jorge Chávez,Particular,Miraflores,Efectivo
+94,2025-11-28,Electricidad,Cable THW #12,7,86.51,605.57,Fernando Condori,Particular,Cayma,Yape
+95,2025-11-29,Pintura,Thinner 1L,5,36.77,183.85,Andrés Flores,Contratista,Paucarpata,Tarjeta
+96,2025-11-29,Materiales de Construcción,"Fierro Corrugado 1/2""",1,10.12,10.12,Pedro Huamán,Particular,Miraflores,Efectivo
+97,2025-11-30,Plomería,"Tubo PVC 2"" (3m)",9,42.5,382.5,Jorge Vargas,Particular,Miraflores,Tarjeta
+98,2025-11-30,Plomería,"Tubo PVC 2"" (3m)",6,29.01,174.06,Raúl Torres,Maestro de Obra,Cercado,Efectivo
+99,2025-12-01,Plomería,Cinta Teflón,10,88.33,883.3,Lucía Vargas,Particular,Paucarpata,Efectivo
+100,2025-12-01,Herramientas,Martillo 16oz,7,31.98,223.86,Raúl Torres,Contratista,Socabaya,Yape
+101,2025-12-03,Pintura,Pintura Látex 1 Galón,8,80.77,646.16,Sofía Zegarra,Particular,Cayma,Efectivo
+102,2025-12-03,Herramientas,Martillo 16oz,7,9.34,65.38,Ricardo Quispe,Maestro de Obra,Miraflores,Yape
+103,2025-12-05,Plomería,"Codo PVC 1/2""",9,3.34,30.06,Ana Chávez,Particular,Paucarpata,Efectivo
+104,2025-12-07,Pintura,Esmalte Sintético 1/4 Galón,6,13.87,83.22,Sofía Chávez,Particular,Cercado,Yape
+105,2025-12-08,Herramientas,Llave Francesa,9,73.32,659.88,Patricia Vargas,Particular,Cercado,Efectivo
+106,2025-12-09,Plomería,Cinta Teflón,4,35.56,142.24,Luis Flores,Maestro de Obra,José Luis Bustamante y Rivero,Tarjeta
+107,2025-12-10,Electricidad,Interruptor Simple,21,6.88,144.48,Carlos Chávez,Particular,Yanahuara,Tarjeta
+108,2025-12-11,Herramientas,Taladro Eléctrico,8,55.06,440.48,Gabriela Quispe,Maestro de Obra,Cerro Colorado,Efectivo
+109,2025-12-11,Herramientas,Llave Francesa,4,53.71,214.84,Patricia Condori,Particular,Miraflores,Efectivo
+110,2025-12-11,Pintura,Pintura Látex 1 Galón,7,57.05,399.35,Sofía Vargas,Maestro de Obra,Cerro Colorado,Efectivo
+111,2025-12-12,Materiales de Construcción,Arena Gruesa (m3),2,27.78,55.56,Elena Mamani,Particular,José Luis Bustamante y Rivero,Efectivo
+112,2025-12-13,Materiales de Construcción,Arena Gruesa (m3),3,76.29,228.87,Sofía Quispe,Contratista,Socabaya,Efectivo
+113,2025-12-15,Pintura,Pintura Látex 1 Galón,4,11.6,46.4,Gabriela Vargas,Particular,Paucarpata,Tarjeta
+114,2025-12-15,Materiales de Construcción,Arena Gruesa (m3),3,49.74,149.22,Pedro Flores,Particular,Yanahuara,Efectivo
+115,2025-12-16,Materiales de Construcción,Cemento Sol 42.5kg,3,6.96,20.88,Rosa Huamán,Particular,Cerro Colorado,Efectivo
+116,2025-12-17,Plomería,"Codo PVC 1/2""",10,66.56,665.6,Gabriela Quispe,Contratista,Cercado,Efectivo
+117,2025-12-18,Herramientas,Taladro Eléctrico,5,69.44,347.2,Pedro Mamani,Contratista,Socabaya,Tarjeta
+118,2025-12-20,Plomería,Cinta Teflón,3,83.05,249.15,Fernando Flores,Maestro de Obra,Socabaya,Efectivo
+119,2025-12-20,Plomería,"Llave de Paso 1/2""",6,24.0,144.0,Patricia Vargas,Particular,Socabaya,Yape
+120,2025-12-20,Herramientas,Sierra Manual,9,88.51,796.59,Carmen Rodríguez,Particular,José Luis Bustamante y Rivero,Efectivo
+121,2025-12-20,Plomería,"Codo PVC 1/2""",8,16.7,133.6,Ricardo Chávez,Contratista,Yanahuara,Efectivo
+122,2025-12-21,Plomería,"Codo PVC 1/2""",8,67.38,539.04,Raúl Flores,Contratista,José Luis Bustamante y Rivero,Yape
+123,2025-12-21,Herramientas,Juego de Destornilladores,5,15.23,76.15,Pedro Torres,Particular,Cercado,Efectivo
+124,2025-12-22,Plomería,"Tubo PVC 2"" (3m)",3,79.01,237.03,Lucía Quispe,Contratista,Cayma,Efectivo
+125,2025-12-22,Electricidad,Foco LED 9W,4,53.22,212.88,Raúl Vargas,Particular,Yanahuara,Efectivo
+126,2025-12-24,Electricidad,Cable THW #12,22,31.06,683.32,Elena Flores,Particular,Cercado,Yape
+127,2025-12-25,Herramientas,Sierra Manual,10,36.1,361.0,Patricia Quispe,Particular,Cercado,Yape
+128,2025-12-25,Materiales de Construcción,Cemento Sol 42.5kg,5,46.61,233.05,José Mamani,Contratista,Paucarpata,Yape
+129,2025-12-25,Electricidad,Cable THW #12,8,65.69,525.52,Andrés Rodríguez,Contratista,Yanahuara,Tarjeta
+130,2025-12-26,Materiales de Construcción,"Fierro Corrugado 1/2""",6,81.07,486.42,Milagros Quispe,Particular,José Luis Bustamante y Rivero,Efectivo
+131,2025-12-26,Electricidad,Foco LED 9W,9,17.58,158.22,Gabriela Condori,Particular,Miraflores,Efectivo
+132,2025-12-26,Electricidad,Tomacorriente Doble,42,73.46,3085.32,Elena Chávez,Contratista,Cayma,Plin
+133,2025-12-26,Pintura,Thinner 1L,9,26.38,237.42,Fernando Zegarra,Particular,Cercado,Yape
+134,2025-12-26,Pintura,Esmalte Sintético 1/4 Galón,2,10.26,20.52,Carmen Rodríguez,Maestro de Obra,Cercado,Efectivo
+135,2025-12-27,Materiales de Construcción,Cemento Sol 42.5kg,10,22.15,221.5,Jorge Zegarra,Maestro de Obra,Cayma,Efectivo
+136,2025-12-28,Pintura,Esmalte Sintético 1/4 Galón,10,17.13,171.3,Sofía Mamani,Particular,Cayma,Tarjeta
+137,2025-12-28,Materiales de Construcción,"Fierro Corrugado 1/2""",8,85.23,681.84,Luis Zegarra,Contratista,Miraflores,Tarjeta
+138,2025-12-28,Plomería,"Llave de Paso 1/2""",8,16.76,134.08,Gabriela Huamán,Maestro de Obra,Cayma,Plin
+139,2025-12-29,Plomería,"Codo PVC 1/2""",8,11.37,90.96,Fernando Flores,Particular,Cayma,Tarjeta
+140,2025-12-29,Pintura,Thinner 1L,1,27.29,27.29,María Mamani,Contratista,Cayma,Tarjeta
+141,2025-12-29,Materiales de Construcción,"Fierro Corrugado 1/2""",7,8.78,61.46,Pedro Mamani,Maestro de Obra,Cayma,Yape
+142,2025-12-31,Pintura,Brocha 3 pulgadas,2,36.99,73.98,Gabriela Condori,Contratista,Paucarpata,Tarjeta
+143,2025-12-31,Herramientas,Juego de Destornilladores,9,37.52,337.68,Gabriela Rodríguez,Contratista,Socabaya,Efectivo
+144,2026-01-02,Plomería,Cinta Teflón,6,17.01,102.06,Lucía Condori,Particular,Socabaya,Efectivo
+145,2026-01-03,Pintura,Esmalte Sintético 1/4 Galón,6,82.88,497.28,Miguel Rodríguez,Particular,Yanahuara,Efectivo
+146,2026-01-03,Herramientas,Taladro Eléctrico,8,85.96,687.68,Ricardo Rodríguez,Particular,Socabaya,Efectivo
+147,2026-01-03,Electricidad,Interruptor Simple,25,82.8,2070.0,Jorge Condori,Contratista,Paucarpata,Efectivo
+148,2026-01-04,Electricidad,Tomacorriente Doble,13,15.41,200.33,Andrés Mamani,Particular,Cerro Colorado,Efectivo
+149,2026-01-04,Pintura,Esmalte Sintético 1/4 Galón,3,56.09,168.27,Luis Huamán,Contratista,Cercado,Plin
+150,2026-01-04,Materiales de Construcción,Arena Gruesa (m3),9,86.8,781.2,Fernando Zegarra,Particular,Yanahuara,Tarjeta
+151,2026-01-05,Electricidad,Cable THW #12,32,49.72,1591.04,Carlos Vargas,Particular,Cayma,Yape
+152,2026-01-05,Electricidad,Interruptor Simple,45,88.74,3993.3,Rosa Quispe,Contratista,Cercado,Yape
+153,2026-01-05,Herramientas,Juego de Destornilladores,5,66.43,332.15,Gabriela Torres,Particular,Cercado,Yape
+154,2026-01-06,Electricidad,Cable THW #12,28,83.45,2336.6,Jorge Chávez,Particular,Miraflores,Efectivo
+155,2026-01-06,Electricidad,Tomacorriente Doble,45,15.86,713.7,Ricardo Flores,Contratista,Cayma,Yape
+156,2026-01-06,Plomería,"Tubo PVC 2"" (3m)",7,22.56,157.92,Lucía Mamani,Particular,Yanahuara,Efectivo
+157,2026-01-07,Plomería,"Tubo PVC 2"" (3m)",5,84.14,420.7,Ricardo Vargas,Particular,José Luis Bustamante y Rivero,Efectivo
+158,2026-01-07,Materiales de Construcción,Ladrillo King Kong (millar),4,37.15,148.6,Luis Zegarra,Particular,Cercado,Yape
+159,2026-01-08,Plomería,"Llave de Paso 1/2""",9,36.82,331.38,Luis Rodríguez,Contratista,Socabaya,Efectivo
+160,2026-01-08,Herramientas,Juego de Destornilladores,8,8.07,64.56,Miguel Vargas,Particular,Cayma,Efectivo
+161,2026-01-10,Plomería,"Codo PVC 1/2""",10,51.69,516.9,Carmen Condori,Particular,José Luis Bustamante y Rivero,Yape
+162,2026-01-11,Herramientas,Taladro Eléctrico,2,31.21,62.42,Carmen Torres,Particular,Paucarpata,Efectivo
+163,2026-01-11,Materiales de Construcción,"Fierro Corrugado 1/2""",4,32.03,128.12,Miguel Condori,Particular,Miraflores,Efectivo
+164,2026-01-13,Plomería,"Llave de Paso 1/2""",5,17.68,88.4,Lucía Huamán,Contratista,Paucarpata,Yape
+165,2026-01-14,Herramientas,Taladro Eléctrico,6,2.42,14.52,Andrés Vargas,Particular,José Luis Bustamante y Rivero,Yape
+166,2026-01-14,Electricidad,Foco LED 9W,24,23.35,560.4,Carlos Huamán,Maestro de Obra,Cayma,Efectivo
+167,2026-01-14,Materiales de Construcción,Arena Gruesa (m3),1,43.22,43.22,Jorge Mamani,Particular,Paucarpata,Efectivo
+168,2026-01-14,Pintura,Pintura Látex 1 Galón,10,67.94,679.4,Sofía Zegarra,Particular,Yanahuara,Efectivo
+169,2026-01-14,Plomería,Cinta Teflón,5,82.61,413.05,Raúl Condori,Contratista,Cerro Colorado,Efectivo
+170,2026-01-14,Pintura,Pintura Látex 1 Galón,4,31.62,126.48,Jorge Vargas,Contratista,Paucarpata,Efectivo
+171,2026-01-16,Electricidad,Foco LED 9W,36,85.68,3084.48,Raúl Vargas,Particular,José Luis Bustamante y Rivero,Tarjeta
+172,2026-01-17,Electricidad,Tomacorriente Doble,44,14.04,617.76,Patricia Flores,Maestro de Obra,Cerro Colorado,Yape
+173,2026-01-18,Electricidad,Interruptor Simple,7,64.15,449.05,Ana Zegarra,Particular,Cayma,Tarjeta
+174,2026-01-19,Herramientas,Taladro Eléctrico,2,49.86,99.72,Carmen Flores,Contratista,Cerro Colorado,Plin
+175,2026-01-19,Herramientas,Juego de Destornilladores,4,74.69,298.76,Miguel Chávez,Contratista,Cerro Colorado,Yape
+176,2026-01-20,Plomería,"Codo PVC 1/2""",6,21.46,128.76,Fernando Condori,Particular,Yanahuara,Plin
+177,2026-01-20,Pintura,Esmalte Sintético 1/4 Galón,7,82.87,580.09,Carmen Torres,Particular,Socabaya,Tarjeta
+178,2026-01-20,Electricidad,Interruptor Simple,37,18.43,681.91,Pedro Condori,Particular,Yanahuara,Tarjeta
+179,2026-01-21,Herramientas,Taladro Eléctrico,6,76.7,460.2,Elena Torres,Particular,Yanahuara,Tarjeta
+180,2026-01-23,Pintura,Brocha 3 pulgadas,7,70.45,493.15,Ricardo Vargas,Particular,José Luis Bustamante y Rivero,Tarjeta
+181,2026-01-24,Materiales de Construcción,"Fierro Corrugado 1/2""",10,11.32,113.2,Jorge Mamani,Contratista,Paucarpata,Efectivo
+182,2026-01-25,Herramientas,Llave Francesa,6,55.33,331.98,Carlos Rodríguez,Contratista,Cayma,Yape
+183,2026-01-26,Pintura,Esmalte Sintético 1/4 Galón,3,71.52,214.56,Ana Chávez,Maestro de Obra,Cercado,Efectivo
+184,2026-01-26,Pintura,Pintura Látex 1 Galón,10,79.28,792.8,Andrés Flores,Particular,Cayma,Efectivo
+185,2026-01-27,Pintura,Pintura Látex 1 Galón,8,17.86,142.88,Ricardo Quispe,Particular,Cercado,Yape
+186,2026-01-28,Plomería,"Codo PVC 1/2""",5,30.56,152.8,Elena Zegarra,Particular,Yanahuara,Efectivo
+187,2026-01-28,Materiales de Construcción,Arena Gruesa (m3),5,86.69,433.45,José Condori,Particular,Paucarpata,Yape
+188,2026-01-28,Plomería,"Codo PVC 1/2""",4,44.27,177.08,María Mamani,Particular,Paucarpata,Yape
+189,2026-01-29,Electricidad,Cable THW #12,8,66.39,531.12,Elena Quispe,Contratista,Miraflores,Plin
+190,2026-01-29,Herramientas,Sierra Manual,1,82.58,82.58,Rosa Mamani,Contratista,José Luis Bustamante y Rivero,Efectivo
+191,2026-01-30,Electricidad,Interruptor Simple,5,84.18,420.9,Luis Flores,Particular,Miraflores,Efectivo
+192,2026-01-30,Plomería,Cinta Teflón,9,31.93,287.37,Miguel Torres,Contratista,Paucarpata,Efectivo
+193,2026-01-31,Materiales de Construcción,Ladrillo King Kong (millar),8,8.95,71.6,Pedro Torres,Particular,José Luis Bustamante y Rivero,Efectivo
+194,2026-01-31,Herramientas,Llave Francesa,7,77.4,541.8,Rosa Mamani,Particular,Miraflores,Efectivo
+195,2026-02-01,Materiales de Construcción,Ladrillo King Kong (millar),5,11.26,56.3,Rosa Mamani,Maestro de Obra,Socabaya,Efectivo
+196,2026-02-01,Pintura,Thinner 1L,1,69.97,69.97,Carlos Mamani,Contratista,Miraflores,Tarjeta
+197,2026-02-03,Electricidad,Foco LED 9W,48,64.46,3094.08,Lucía Torres,Contratista,Cerro Colorado,Tarjeta
+198,2026-02-04,Plomería,"Codo PVC 1/2""",3,49.13,147.39,Sofía Vargas,Particular,Cercado,Efectivo
+199,2026-02-04,Electricidad,Interruptor Simple,46,60.89,2800.94,José Vargas,Particular,Cercado,Plin
+200,2026-02-05,Materiales de Construcción,Ladrillo King Kong (millar),7,61.46,430.22,Gabriela Vargas,Maestro de Obra,Yanahuara,Efectivo
+201,2026-02-05,Pintura,Thinner 1L,4,16.08,64.32,Fernando Flores,Contratista,Yanahuara,Efectivo
+202,2026-02-05,Electricidad,Interruptor Simple,17,76.97,1308.49,Luis Quispe,Maestro de Obra,Paucarpata,Yape
+203,2026-02-06,Herramientas,Llave Francesa,2,16.08,32.16,Raúl Zegarra,Particular,Socabaya,Efectivo
+204,2026-02-06,Materiales de Construcción,"Fierro Corrugado 1/2""",5,73.39,366.95,Luis Zegarra,Contratista,José Luis Bustamante y Rivero,Efectivo
+205,2026-02-06,Pintura,Pintura Látex 1 Galón,6,46.77,280.62,Elena Condori,Particular,Miraflores,Tarjeta
+206,2026-02-06,Electricidad,Tomacorriente Doble,13,19.51,253.63,Carlos Vargas,Contratista,Paucarpata,Yape
+207,2026-02-07,Herramientas,Martillo 16oz,8,67.41,539.28,Rosa Torres,Particular,Yanahuara,Tarjeta
+208,2026-02-07,Herramientas,Sierra Manual,7,63.37,443.59,Carlos Vargas,Maestro de Obra,Cercado,Efectivo
+209,2026-02-08,Electricidad,Interruptor Simple,9,34.89,314.01,Gabriela Zegarra,Maestro de Obra,Cerro Colorado,Plin
+210,2026-02-08,Materiales de Construcción,Ladrillo King Kong (millar),5,67.55,337.75,Carmen Flores,Contratista,Miraflores,Efectivo
+211,2026-02-08,Pintura,Pintura Látex 1 Galón,6,32.12,192.72,Ana Torres,Particular,Socabaya,Yape
+212,2026-02-08,Materiales de Construcción,Arena Gruesa (m3),2,38.38,76.76,Sofía Flores,Contratista,Paucarpata,Tarjeta
+213,2026-02-09,Plomería,"Codo PVC 1/2""",2,28.7,57.4,Lucía Condori,Contratista,Socabaya,Tarjeta
+214,2026-02-09,Materiales de Construcción,Arena Gruesa (m3),8,17.4,139.2,Fernando Flores,Contratista,Miraflores,Efectivo
+215,2026-02-10,Electricidad,Interruptor Simple,24,15.43,370.32,Ana Torres,Particular,Cerro Colorado,Tarjeta
+216,2026-02-10,Electricidad,Cable THW #12,28,23.13,647.64,Sofía Rodríguez,Particular,Miraflores,Efectivo
+217,2026-02-14,Pintura,Pintura Látex 1 Galón,6,59.77,358.62,Pedro Flores,Particular,Cayma,Efectivo
+218,2026-02-15,Plomería,"Codo PVC 1/2""",7,82.39,576.73,Rosa Flores,Maestro de Obra,Cayma,Plin
+219,2026-02-16,Plomería,Cinta Teflón,1,66.57,66.57,Luis Mamani,Particular,Paucarpata,Plin
+220,2026-02-18,Herramientas,Taladro Eléctrico,1,36.95,36.95,Rosa Chávez,Particular,Yanahuara,Efectivo
+221,2026-02-18,Pintura,Esmalte Sintético 1/4 Galón,8,67.36,538.88,Carlos Huamán,Particular,Cayma,Tarjeta
+222,2026-02-19,Herramientas,Llave Francesa,3,14.63,43.89,Carmen Chávez,Maestro de Obra,Cerro Colorado,Efectivo
+223,2026-02-19,Plomería,Cinta Teflón,6,7.89,47.34,Pedro Torres,Particular,Cercado,Efectivo
+224,2026-02-19,Materiales de Construcción,"Fierro Corrugado 1/2""",5,35.89,179.45,Pedro Rodríguez,Particular,José Luis Bustamante y Rivero,Tarjeta
+225,2026-02-19,Pintura,Pintura Látex 1 Galón,10,7.17,71.7,Andrés Vargas,Particular,José Luis Bustamante y Rivero,Efectivo
+226,2026-02-21,Electricidad,Interruptor Simple,22,54.97,1209.34,Raúl Condori,Particular,Cayma,Yape
+227,2026-02-21,Herramientas,Juego de Destornilladores,3,11.01,33.03,Pedro Chávez,Contratista,Miraflores,Efectivo
+228,2026-02-21,Pintura,Pintura Látex 1 Galón,8,12.93,103.44,Jorge Flores,Maestro de Obra,Yanahuara,Tarjeta
+229,2026-02-21,Electricidad,Cable THW #12,29,81.98,2377.42,Ricardo Zegarra,Particular,José Luis Bustamante y Rivero,Yape
+230,2026-02-22,Pintura,Brocha 3 pulgadas,1,63.43,63.43,Carlos Zegarra,Particular,Yanahuara,Yape
+231,2026-02-23,Pintura,Thinner 1L,10,22.21,222.1,Fernando Mamani,Particular,Cayma,Efectivo
+232,2026-02-24,Plomería,"Llave de Paso 1/2""",10,66.02,660.2,Ana Vargas,Particular,Cerro Colorado,Efectivo
+233,2026-02-25,Materiales de Construcción,"Fierro Corrugado 1/2""",4,43.47,173.88,Pedro Mamani,Particular,José Luis Bustamante y Rivero,Yape
+234,2026-02-25,Herramientas,Juego de Destornilladores,10,2.63,26.3,Lucía Zegarra,Particular,José Luis Bustamante y Rivero,Efectivo
+235,2026-02-25,Plomería,"Tubo PVC 2"" (3m)",1,61.32,61.32,Raúl Zegarra,Contratista,Cayma,Tarjeta
+236,2026-02-27,Electricidad,Tomacorriente Doble,24,75.65,1815.6,Fernando Zegarra,Particular,Miraflores,Yape
+237,2026-02-28,Plomería,Cinta Teflón,9,78.13,703.17,Ricardo Zegarra,Contratista,Cerro Colorado,Yape
+238,2026-02-28,Herramientas,Llave Francesa,1,57.32,57.32,Patricia Rodríguez,Particular,Miraflores,Efectivo
+239,2026-03-01,Pintura,Pintura Látex 1 Galón,8,26.81,214.48,Raúl Huamán,Particular,Cercado,Tarjeta
+240,2026-03-02,Electricidad,Tomacorriente Doble,45,4.37,196.65,Lucía Mamani,Maestro de Obra,Cerro Colorado,Yape
+241,2026-03-02,Plomería,"Codo PVC 1/2""",6,34.78,208.68,Carmen Huamán,Particular,Miraflores,Yape
+242,2026-03-02,Plomería,Cinta Teflón,2,85.94,171.88,José Condori,Maestro de Obra,Yanahuara,Tarjeta
+243,2026-03-03,Materiales de Construcción,Cemento Sol 42.5kg,7,39.82,278.74,Ana Quispe,Contratista,Cerro Colorado,Efectivo
+244,2026-03-03,Pintura,Brocha 3 pulgadas,3,50.59,151.77,Raúl Flores,Contratista,Yanahuara,Efectivo
+245,2026-03-03,Electricidad,Foco LED 9W,19,49.09,932.71,Ana Huamán,Maestro de Obra,Miraflores,Efectivo
+246,2026-03-04,Materiales de Construcción,Ladrillo King Kong (millar),6,66.91,401.46,Carlos Chávez,Particular,José Luis Bustamante y Rivero,Tarjeta
+247,2026-03-05,Pintura,Brocha 3 pulgadas,7,4.85,33.95,Andrés Condori,Maestro de Obra,Paucarpata,Efectivo
+248,2026-03-05,Materiales de Construcción,Ladrillo King Kong (millar),2,30.82,61.64,María Mamani,Particular,Yanahuara,Yape
+249,2026-03-06,Plomería,Cinta Teflón,5,26.12,130.6,Rosa Huamán,Maestro de Obra,Cercado,Efectivo
+250,2026-03-07,Herramientas,Sierra Manual,10,43.67,436.7,Luis Mamani,Contratista,Cercado,Efectivo
+251,2026-03-08,Herramientas,Taladro Eléctrico,9,4.06,36.54,Carmen Vargas,Particular,Socabaya,Yape
+252,2026-03-09,Pintura,Pintura Látex 1 Galón,6,39.02,234.12,Miguel Rodríguez,Particular,Socabaya,Efectivo
+253,2026-03-11,Plomería,"Llave de Paso 1/2""",4,31.87,127.48,Patricia Torres,Particular,Cercado,Efectivo
+254,2026-03-12,Materiales de Construcción,"Fierro Corrugado 1/2""",4,14.89,59.56,Raúl Condori,Particular,Miraflores,Efectivo
+255,2026-03-12,Herramientas,Sierra Manual,10,30.4,304.0,Andrés Quispe,Maestro de Obra,Socabaya,Tarjeta
+256,2026-03-12,Plomería,"Codo PVC 1/2""",9,70.16,631.44,María Mamani,Particular,Paucarpata,Efectivo
+257,2026-03-13,Electricidad,Interruptor Simple,20,50.44,1008.8,Andrés Mamani,Particular,Socabaya,Efectivo
+258,2026-03-14,Plomería,"Codo PVC 1/2""",2,10.07,20.14,Rosa Condori,Particular,José Luis Bustamante y Rivero,Plin
+259,2026-03-15,Materiales de Construcción,Arena Gruesa (m3),1,80.28,80.28,Raúl Mamani,Contratista,Paucarpata,Tarjeta
+260,2026-03-15,Pintura,Brocha 3 pulgadas,1,66.2,66.2,Elena Condori,Particular,Cerro Colorado,Efectivo
+261,2026-03-15,Herramientas,Taladro Eléctrico,2,42.46,84.92,Sofía Zegarra,Particular,Yanahuara,Tarjeta
+262,2026-03-16,Plomería,Cinta Teflón,2,53.59,107.18,Ricardo Condori,Maestro de Obra,Paucarpata,Efectivo
+263,2026-03-16,Electricidad,Interruptor Simple,32,20.32,650.24,Gabriela Zegarra,Contratista,Socabaya,Tarjeta
+264,2026-03-18,Materiales de Construcción,"Fierro Corrugado 1/2""",7,59.79,418.53,Elena Quispe,Particular,José Luis Bustamante y Rivero,Yape
+265,2026-03-18,Herramientas,Llave Francesa,2,49.8,99.6,Lucía Condori,Contratista,Cayma,Efectivo
+266,2026-03-18,Herramientas,Sierra Manual,8,78.52,628.16,Jorge Torres,Particular,Paucarpata,Efectivo
+267,2026-03-18,Herramientas,Juego de Destornilladores,2,63.05,126.1,Lucía Quispe,Particular,Cerro Colorado,Yape
+268,2026-03-19,Materiales de Construcción,"Fierro Corrugado 1/2""",4,40.13,160.52,Ricardo Mamani,Particular,Socabaya,Efectivo
+269,2026-03-21,Materiales de Construcción,Ladrillo King Kong (millar),2,13.28,26.56,Rosa Condori,Particular,Cerro Colorado,Efectivo
+270,2026-03-21,Pintura,Brocha 3 pulgadas,3,76.33,228.99,Ana Flores,Particular,Paucarpata,Yape
+271,2026-03-21,Electricidad,Cable THW #12,5,67.67,338.35,Sofía Flores,Particular,Miraflores,Yape
+272,2026-03-22,Materiales de Construcción,"Fierro Corrugado 1/2""",6,26.72,160.32,Carmen Chávez,Particular,Yanahuara,Tarjeta
+273,2026-03-22,Herramientas,Sierra Manual,8,40.43,323.44,Lucía Huamán,Maestro de Obra,Yanahuara,Efectivo
+274,2026-03-22,Herramientas,Taladro Eléctrico,5,87.69,438.45,Miguel Rodríguez,Particular,Cayma,Yape
+275,2026-03-24,Materiales de Construcción,Ladrillo King Kong (millar),2,35.65,71.3,Patricia Condori,Particular,Socabaya,Yape
+276,2026-03-24,Herramientas,Juego de Destornilladores,8,30.22,241.76,Jorge Vargas,Maestro de Obra,Cerro Colorado,Yape
+277,2026-03-24,Plomería,Cinta Teflón,7,18.94,132.58,Rosa Rodríguez,Particular,Cerro Colorado,Efectivo
+278,2026-03-25,Plomería,"Codo PVC 1/2""",2,23.84,47.68,Luis Huamán,Particular,Socabaya,Plin
+279,2026-03-25,Materiales de Construcción,Arena Gruesa (m3),6,52.73,316.38,Ricardo Torres,Particular,Cayma,Efectivo
+280,2026-03-25,Plomería,Cinta Teflón,5,82.27,411.35,Miguel Vargas,Contratista,Yanahuara,Efectivo
+281,2026-03-25,Herramientas,Juego de Destornilladores,7,79.58,557.06,Milagros Vargas,Particular,José Luis Bustamante y Rivero,Tarjeta
+282,2026-03-26,Pintura,Esmalte Sintético 1/4 Galón,1,37.27,37.27,Lucía Mamani,Particular,Cayma,Efectivo
+283,2026-03-26,Electricidad,Interruptor Simple,6,75.08,450.48,Rosa Mamani,Particular,José Luis Bustamante y Rivero,Efectivo
+284,2026-03-26,Materiales de Construcción,Cemento Sol 42.5kg,10,13.8,138.0,María Quispe,Particular,Yanahuara,Efectivo
+285,2026-03-28,Materiales de Construcción,"Fierro Corrugado 1/2""",8,24.42,195.36,Patricia Vargas,Particular,Paucarpata,Efectivo
+286,2026-03-28,Pintura,Esmalte Sintético 1/4 Galón,3,48.17,144.51,Jorge Vargas,Contratista,Yanahuara,Efectivo
+287,2026-03-30,Electricidad,Interruptor Simple,34,43.92,1493.28,Andrés Rodríguez,Particular,Cerro Colorado,Efectivo
+288,2026-03-30,Pintura,Brocha 3 pulgadas,8,22.44,179.52,Carmen Condori,Particular,José Luis Bustamante y Rivero,Yape
+289,2026-03-30,Pintura,Pintura Látex 1 Galón,6,54.25,325.5,Ricardo Flores,Maestro de Obra,Miraflores,Plin
+290,2026-03-31,Materiales de Construcción,Cemento Sol 42.5kg,3,78.89,236.67,Elena Vargas,Contratista,Cercado,Tarjeta

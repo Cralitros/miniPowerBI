@@ -1,0 +1,271 @@
+id_venta,fecha,categoria,producto,cantidad,precio_unitario,total_soles,cliente,requiere_receta,distrito,metodo_pago
+1,2025-10-01,Medicamentos,Omeprazol 20mg,4,25.06,100.24,Carlos Zegarra,No,Socabaya,Plin
+2,2025-10-02,Higiene,Mascarillas (caja x50),2,16.37,32.74,Pedro Condori,No,Cercado,Tarjeta
+3,2025-10-04,Medicamentos,Ibuprofeno 400mg,6,43.75,262.5,Fernando Mamani,Sí,Socabaya,Yape
+4,2025-10-04,Higiene,Toallas Húmedas,1,7.83,7.83,Ricardo Vargas,No,Socabaya,Yape
+5,2025-10-05,Medicamentos,Loratadina 10mg,4,3.73,14.92,Carmen Rodríguez,Sí,Cerro Colorado,Yape
+6,2025-10-06,Suplementos,Vitamina C 1g,6,5.56,33.36,Milagros Chávez,No,Cerro Colorado,Yape
+7,2025-10-06,Higiene,Jabón Líquido Antibacterial,4,17.77,71.08,Carmen Vargas,No,Cercado,Yape
+8,2025-10-06,Cuidado Personal,Cepillo Dental,5,9.36,46.8,Elena Flores,No,Yanahuara,Efectivo
+9,2025-10-08,Higiene,Toallas Húmedas,4,21.65,86.6,Carmen Quispe,No,Miraflores,Yape
+10,2025-10-10,Suplementos,Omega 3,1,9.53,9.53,Elena Vargas,No,Cerro Colorado,Efectivo
+11,2025-10-11,Medicamentos,Omeprazol 20mg,1,11.05,11.05,Rosa Zegarra,Sí,Socabaya,Plin
+12,2025-10-11,Suplementos,Vitamina C 1g,5,39.83,199.15,Lucía Huamán,No,Cerro Colorado,Yape
+13,2025-10-11,Medicamentos,Amoxicilina 500mg,4,26.84,107.36,Luis Flores,No,Cayma,Yape
+14,2025-10-12,Higiene,Alcohol en Gel 250ml,5,3.36,16.8,Lucía Mamani,No,Cerro Colorado,Yape
+15,2025-10-13,Cuidado Personal,Crema Hidratante,2,15.21,30.42,Raúl Zegarra,No,Socabaya,Efectivo
+16,2025-10-14,Cuidado Personal,Enjuague Bucal,3,38.9,116.7,Milagros Huamán,No,Cayma,Yape
+17,2025-10-14,Cuidado Personal,Cepillo Dental,2,28.19,56.38,Luis Quispe,No,Cerro Colorado,Efectivo
+18,2025-10-15,Medicamentos,Ibuprofeno 400mg,2,6.09,12.18,Ana Huamán,No,Cerro Colorado,Efectivo
+19,2025-10-15,Suplementos,Complejo B,1,15.53,15.53,María Chávez,No,Cayma,Efectivo
+20,2025-10-15,Suplementos,Complejo B,6,3.49,20.94,Jorge Huamán,No,Paucarpata,Efectivo
+21,2025-10-16,Higiene,Mascarillas (caja x50),3,17.11,51.33,Fernando Condori,No,Paucarpata,Efectivo
+22,2025-10-17,Cuidado Personal,Enjuague Bucal,2,16.85,33.7,Pedro Flores,No,Socabaya,Tarjeta
+23,2025-10-17,Medicamentos,Paracetamol 500mg,3,42.53,127.59,Fernando Mamani,Sí,Paucarpata,Tarjeta
+24,2025-10-17,Higiene,Toallas Húmedas,4,20.38,81.52,Pedro Flores,No,Cerro Colorado,Yape
+25,2025-10-18,Suplementos,Complejo B,3,30.64,91.92,Miguel Vargas,No,Cercado,Efectivo
+26,2025-10-18,Medicamentos,Omeprazol 20mg,2,18.06,36.12,Gabriela Huamán,No,Socabaya,Yape
+27,2025-10-18,Cuidado Personal,Protector Solar FPS50,1,15.0,15.0,Ana Flores,No,Cayma,Efectivo
+28,2025-10-18,Medicamentos,Loratadina 10mg,2,11.13,22.26,Elena Rodríguez,Sí,Cayma,Efectivo
+29,2025-10-19,Cuidado Personal,Crema Hidratante,2,13.48,26.96,José Rodríguez,No,Cayma,Efectivo
+30,2025-10-19,Higiene,Jabón Líquido Antibacterial,5,31.32,156.6,María Quispe,No,Cayma,Yape
+31,2025-10-20,Cuidado Personal,Protector Solar FPS50,1,18.09,18.09,Gabriela Rodríguez,No,Cayma,Tarjeta
+32,2025-10-20,Suplementos,Multivitamínico,6,40.77,244.62,Luis Zegarra,No,Cercado,Efectivo
+33,2025-10-20,Medicamentos,Omeprazol 20mg,3,20.18,60.54,Ana Vargas,Sí,Yanahuara,Yape
+34,2025-10-21,Higiene,Toallas Húmedas,4,5.2,20.8,Fernando Chávez,No,Paucarpata,Plin
+35,2025-10-21,Higiene,Jabón Líquido Antibacterial,6,23.34,140.04,Raúl Huamán,No,Miraflores,Efectivo
+36,2025-10-23,Higiene,Jabón Líquido Antibacterial,2,35.02,70.04,Fernando Quispe,No,José Luis Bustamante y Rivero,Plin
+37,2025-10-23,Medicamentos,Paracetamol 500mg,6,24.84,149.04,Gabriela Vargas,No,Cerro Colorado,Yape
+38,2025-10-23,Higiene,Jabón Líquido Antibacterial,6,3.45,20.7,María Condori,No,Miraflores,Efectivo
+39,2025-10-24,Higiene,Mascarillas (caja x50),1,24.36,24.36,Luis Mamani,No,Cayma,Tarjeta
+40,2025-10-24,Suplementos,Complejo B,6,27.0,162.0,Elena Huamán,No,Socabaya,Efectivo
+41,2025-10-27,Cuidado Personal,Enjuague Bucal,4,27.6,110.4,Miguel Huamán,No,Cercado,Efectivo
+42,2025-10-27,Higiene,Toallas Húmedas,4,44.29,177.16,Milagros Chávez,No,Paucarpata,Yape
+43,2025-10-28,Higiene,Alcohol en Gel 250ml,3,26.44,79.32,Fernando Rodríguez,No,Cayma,Plin
+44,2025-10-28,Medicamentos,Amoxicilina 500mg,6,4.65,27.9,Luis Rodríguez,No,Paucarpata,Efectivo
+45,2025-10-29,Cuidado Personal,Crema Hidratante,6,43.6,261.6,Gabriela Torres,No,Yanahuara,Efectivo
+46,2025-10-29,Higiene,Mascarillas (caja x50),3,14.09,42.27,Fernando Quispe,No,Cayma,Tarjeta
+47,2025-10-30,Higiene,Alcohol en Gel 250ml,1,26.39,26.39,Ricardo Flores,No,Cerro Colorado,Tarjeta
+48,2025-10-30,Medicamentos,Omeprazol 20mg,1,26.72,26.72,Sofía Huamán,No,Socabaya,Yape
+49,2025-10-31,Cuidado Personal,Crema Hidratante,3,17.79,53.37,María Mamani,No,Cayma,Tarjeta
+50,2025-10-31,Higiene,Alcohol en Gel 250ml,4,20.69,82.76,Jorge Rodríguez,No,Yanahuara,Plin
+51,2025-10-31,Medicamentos,Ibuprofeno 400mg,4,22.7,90.8,Ana Flores,Sí,Cayma,Efectivo
+52,2025-11-01,Higiene,Toallas Húmedas,2,35.09,70.18,Andrés Rodríguez,No,Socabaya,Plin
+53,2025-11-01,Cuidado Personal,Cepillo Dental,2,6.79,13.58,Gabriela Zegarra,No,Cayma,Plin
+54,2025-11-02,Cuidado Personal,Crema Hidratante,1,32.21,32.21,Elena Condori,No,Cayma,Yape
+55,2025-11-02,Higiene,Alcohol en Gel 250ml,1,37.76,37.76,Carlos Huamán,No,Miraflores,Yape
+56,2025-11-03,Medicamentos,Ibuprofeno 400mg,3,16.18,48.54,Sofía Vargas,No,Cayma,Yape
+57,2025-11-03,Medicamentos,Amoxicilina 500mg,5,42.8,214.0,Sofía Huamán,No,Miraflores,Efectivo
+58,2025-11-03,Higiene,Alcohol en Gel 250ml,5,23.55,117.75,Fernando Quispe,No,Cerro Colorado,Efectivo
+59,2025-11-05,Cuidado Personal,Protector Solar FPS50,2,12.11,24.22,José Rodríguez,No,Cayma,Tarjeta
+60,2025-11-05,Medicamentos,Ibuprofeno 400mg,2,26.79,53.58,Rosa Quispe,No,Cerro Colorado,Yape
+61,2025-11-06,Suplementos,Vitamina C 1g,6,36.04,216.24,Lucía Mamani,No,Yanahuara,Tarjeta
+62,2025-11-06,Higiene,Jabón Líquido Antibacterial,3,32.6,97.8,Gabriela Torres,No,Yanahuara,Efectivo
+63,2025-11-07,Medicamentos,Paracetamol 500mg,3,39.36,118.08,Milagros Zegarra,No,Cayma,Plin
+64,2025-11-07,Medicamentos,Ibuprofeno 400mg,6,38.14,228.84,Milagros Rodríguez,No,Cayma,Tarjeta
+65,2025-11-08,Suplementos,Multivitamínico,1,6.99,6.99,Pedro Quispe,No,Miraflores,Yape
+66,2025-11-08,Cuidado Personal,Protector Solar FPS50,5,18.02,90.1,Rosa Zegarra,No,Cerro Colorado,Yape
+67,2025-11-08,Higiene,Toallas Húmedas,4,16.05,64.2,Patricia Huamán,No,Cayma,Yape
+68,2025-11-09,Cuidado Personal,Protector Solar FPS50,1,11.63,11.63,Rosa Rodríguez,No,Yanahuara,Efectivo
+69,2025-11-11,Cuidado Personal,Protector Solar FPS50,2,33.89,67.78,Raúl Rodríguez,No,Cercado,Efectivo
+70,2025-11-11,Cuidado Personal,Crema Hidratante,4,38.21,152.84,María Chávez,No,José Luis Bustamante y Rivero,Tarjeta
+71,2025-11-13,Suplementos,Vitamina C 1g,5,8.9,44.5,Elena Huamán,No,José Luis Bustamante y Rivero,Yape
+72,2025-11-14,Medicamentos,Ibuprofeno 400mg,6,17.17,103.02,Carmen Vargas,No,Yanahuara,Efectivo
+73,2025-11-15,Medicamentos,Omeprazol 20mg,4,28.47,113.88,Raúl Chávez,No,Paucarpata,Efectivo
+74,2025-11-15,Medicamentos,Paracetamol 500mg,4,7.46,29.84,Lucía Quispe,No,Cercado,Yape
+75,2025-11-16,Higiene,Alcohol en Gel 250ml,5,27.19,135.95,Pedro Flores,No,Socabaya,Plin
+76,2025-11-17,Cuidado Personal,Cepillo Dental,2,39.05,78.1,Jorge Chávez,No,Paucarpata,Yape
+77,2025-11-17,Medicamentos,Paracetamol 500mg,4,5.56,22.24,Carlos Condori,Sí,José Luis Bustamante y Rivero,Yape
+78,2025-11-18,Suplementos,Omega 3,2,30.89,61.78,Ricardo Rodríguez,No,Paucarpata,Tarjeta
+79,2025-11-18,Medicamentos,Omeprazol 20mg,4,38.36,153.44,Pedro Chávez,Sí,Yanahuara,Efectivo
+80,2025-11-18,Higiene,Mascarillas (caja x50),1,17.9,17.9,Patricia Huamán,No,Cerro Colorado,Efectivo
+81,2025-11-18,Cuidado Personal,Protector Solar FPS50,5,23.43,117.15,Carmen Huamán,No,Socabaya,Efectivo
+82,2025-11-19,Cuidado Personal,Protector Solar FPS50,5,43.15,215.75,Lucía Huamán,No,José Luis Bustamante y Rivero,Tarjeta
+83,2025-11-23,Suplementos,Omega 3,1,37.89,37.89,Luis Rodríguez,No,José Luis Bustamante y Rivero,Efectivo
+84,2025-11-23,Higiene,Alcohol en Gel 250ml,4,14.21,56.84,Sofía Huamán,No,Cerro Colorado,Yape
+85,2025-11-24,Suplementos,Omega 3,2,24.68,49.36,Ricardo Quispe,No,Miraflores,Yape
+86,2025-11-24,Cuidado Personal,Crema Hidratante,4,14.73,58.92,Carlos Flores,No,Yanahuara,Plin
+87,2025-11-27,Medicamentos,Omeprazol 20mg,2,6.7,13.4,Rosa Flores,No,José Luis Bustamante y Rivero,Plin
+88,2025-11-30,Cuidado Personal,Protector Solar FPS50,6,40.12,240.72,Sofía Vargas,No,Yanahuara,Tarjeta
+89,2025-12-01,Medicamentos,Omeprazol 20mg,2,19.17,38.34,Sofía Chávez,No,Cerro Colorado,Efectivo
+90,2025-12-01,Cuidado Personal,Protector Solar FPS50,5,38.67,193.35,Luis Chávez,No,Cercado,Tarjeta
+91,2025-12-02,Medicamentos,Loratadina 10mg,4,12.17,48.68,Lucía Zegarra,Sí,Yanahuara,Efectivo
+92,2025-12-03,Suplementos,Omega 3,3,23.99,71.97,Jorge Rodríguez,No,Cercado,Yape
+93,2025-12-04,Cuidado Personal,Cepillo Dental,2,16.04,32.08,Carlos Quispe,No,Cayma,Efectivo
+94,2025-12-07,Cuidado Personal,Crema Hidratante,2,42.15,84.3,Milagros Condori,No,Socabaya,Tarjeta
+95,2025-12-07,Suplementos,Omega 3,4,16.85,67.4,Lucía Flores,No,Yanahuara,Efectivo
+96,2025-12-08,Higiene,Jabón Líquido Antibacterial,6,39.97,239.82,Miguel Rodríguez,No,Cercado,Tarjeta
+97,2025-12-08,Medicamentos,Ibuprofeno 400mg,6,31.96,191.76,Pedro Zegarra,No,Cayma,Tarjeta
+98,2025-12-09,Medicamentos,Amoxicilina 500mg,2,25.1,50.2,Elena Torres,No,Miraflores,Yape
+99,2025-12-10,Higiene,Mascarillas (caja x50),6,26.02,156.12,Jorge Mamani,No,Cerro Colorado,Tarjeta
+100,2025-12-10,Cuidado Personal,Cepillo Dental,3,17.51,52.53,Pedro Mamani,No,Cercado,Yape
+101,2025-12-10,Suplementos,Omega 3,5,8.92,44.6,Milagros Mamani,No,Miraflores,Yape
+102,2025-12-11,Cuidado Personal,Enjuague Bucal,5,25.4,127.0,Patricia Torres,No,José Luis Bustamante y Rivero,Efectivo
+103,2025-12-11,Cuidado Personal,Protector Solar FPS50,3,32.56,97.68,Ana Quispe,No,Cercado,Efectivo
+104,2025-12-12,Medicamentos,Loratadina 10mg,6,27.34,164.04,Ana Torres,No,Cercado,Yape
+105,2025-12-12,Medicamentos,Paracetamol 500mg,4,7.47,29.88,María Chávez,Sí,Socabaya,Tarjeta
+106,2025-12-13,Cuidado Personal,Crema Hidratante,6,30.59,183.54,Patricia Rodríguez,No,Miraflores,Yape
+107,2025-12-14,Suplementos,Complejo B,6,22.55,135.3,Ricardo Flores,No,Socabaya,Yape
+108,2025-12-15,Suplementos,Omega 3,2,23.63,47.26,Ricardo Huamán,No,Cerro Colorado,Efectivo
+109,2025-12-16,Medicamentos,Omeprazol 20mg,4,38.43,153.72,Carlos Torres,No,Cayma,Yape
+110,2025-12-16,Medicamentos,Paracetamol 500mg,6,28.98,173.88,Pedro Chávez,Sí,Cercado,Efectivo
+111,2025-12-16,Medicamentos,Loratadina 10mg,6,31.45,188.7,José Chávez,No,Paucarpata,Tarjeta
+112,2025-12-17,Medicamentos,Paracetamol 500mg,5,10.68,53.4,Luis Rodríguez,No,Yanahuara,Tarjeta
+113,2025-12-19,Higiene,Jabón Líquido Antibacterial,3,43.12,129.36,Lucía Chávez,No,Cayma,Efectivo
+114,2025-12-20,Cuidado Personal,Enjuague Bucal,6,34.16,204.96,Gabriela Zegarra,No,Cercado,Yape
+115,2025-12-20,Cuidado Personal,Crema Hidratante,3,35.8,107.4,Pedro Zegarra,No,José Luis Bustamante y Rivero,Efectivo
+116,2025-12-21,Higiene,Jabón Líquido Antibacterial,1,24.6,24.6,Fernando Rodríguez,No,Cercado,Yape
+117,2025-12-21,Suplementos,Vitamina C 1g,1,5.37,5.37,Pedro Flores,No,Socabaya,Yape
+118,2025-12-22,Higiene,Alcohol en Gel 250ml,4,19.51,78.04,Sofía Huamán,No,Cayma,Yape
+119,2025-12-23,Medicamentos,Ibuprofeno 400mg,6,11.23,67.38,Rosa Chávez,No,José Luis Bustamante y Rivero,Efectivo
+120,2025-12-23,Cuidado Personal,Protector Solar FPS50,3,31.51,94.53,Carlos Huamán,No,Paucarpata,Tarjeta
+121,2025-12-25,Suplementos,Complejo B,6,17.21,103.26,Carlos Flores,No,Socabaya,Plin
+122,2025-12-26,Suplementos,Multivitamínico,1,25.85,25.85,José Quispe,No,Cayma,Yape
+123,2025-12-26,Suplementos,Vitamina C 1g,1,19.85,19.85,Miguel Torres,No,Yanahuara,Tarjeta
+124,2025-12-26,Suplementos,Multivitamínico,6,36.35,218.1,Patricia Mamani,No,Yanahuara,Tarjeta
+125,2025-12-27,Medicamentos,Paracetamol 500mg,5,7.72,38.6,Sofía Zegarra,No,Miraflores,Efectivo
+126,2025-12-27,Medicamentos,Amoxicilina 500mg,5,33.55,167.75,Raúl Zegarra,Sí,José Luis Bustamante y Rivero,Efectivo
+127,2025-12-27,Cuidado Personal,Enjuague Bucal,4,15.13,60.52,Luis Torres,No,Paucarpata,Tarjeta
+128,2025-12-28,Suplementos,Vitamina C 1g,6,17.59,105.54,Sofía Flores,No,Cerro Colorado,Tarjeta
+129,2025-12-28,Suplementos,Omega 3,1,25.26,25.26,Gabriela Torres,No,Miraflores,Efectivo
+130,2025-12-29,Suplementos,Complejo B,1,11.98,11.98,Elena Rodríguez,No,Cerro Colorado,Tarjeta
+131,2025-12-29,Cuidado Personal,Crema Hidratante,4,9.0,36.0,Gabriela Flores,No,Miraflores,Yape
+132,2025-12-31,Medicamentos,Amoxicilina 500mg,5,18.5,92.5,Rosa Mamani,No,Socabaya,Tarjeta
+133,2026-01-01,Cuidado Personal,Enjuague Bucal,1,20.25,20.25,Gabriela Mamani,No,Cerro Colorado,Yape
+134,2026-01-02,Higiene,Toallas Húmedas,6,6.85,41.1,Patricia Chávez,No,Cayma,Yape
+135,2026-01-02,Higiene,Mascarillas (caja x50),2,21.14,42.28,Ricardo Mamani,No,Miraflores,Yape
+136,2026-01-02,Cuidado Personal,Cepillo Dental,4,24.61,98.44,Patricia Vargas,No,Miraflores,Tarjeta
+137,2026-01-02,Cuidado Personal,Protector Solar FPS50,4,24.76,99.04,Elena Condori,No,Yanahuara,Yape
+138,2026-01-02,Cuidado Personal,Cepillo Dental,5,21.71,108.55,Andrés Flores,No,Miraflores,Efectivo
+139,2026-01-03,Cuidado Personal,Cepillo Dental,4,16.04,64.16,Andrés Chávez,No,José Luis Bustamante y Rivero,Efectivo
+140,2026-01-04,Medicamentos,Loratadina 10mg,1,39.3,39.3,Andrés Condori,No,Cercado,Efectivo
+141,2026-01-04,Suplementos,Vitamina C 1g,4,15.14,60.56,Rosa Chávez,No,José Luis Bustamante y Rivero,Plin
+142,2026-01-05,Suplementos,Vitamina C 1g,6,15.28,91.68,Andrés Mamani,No,José Luis Bustamante y Rivero,Yape
+143,2026-01-05,Cuidado Personal,Cepillo Dental,6,31.29,187.74,María Mamani,No,Miraflores,Tarjeta
+144,2026-01-06,Higiene,Alcohol en Gel 250ml,1,10.59,10.59,Luis Torres,No,José Luis Bustamante y Rivero,Efectivo
+145,2026-01-06,Cuidado Personal,Crema Hidratante,2,35.39,70.78,Milagros Zegarra,No,José Luis Bustamante y Rivero,Efectivo
+146,2026-01-06,Medicamentos,Paracetamol 500mg,3,41.61,124.83,Carmen Quispe,No,Cayma,Efectivo
+147,2026-01-09,Cuidado Personal,Enjuague Bucal,1,15.33,15.33,Milagros Condori,No,Socabaya,Efectivo
+148,2026-01-09,Medicamentos,Omeprazol 20mg,3,18.37,55.11,Sofía Huamán,No,Paucarpata,Tarjeta
+149,2026-01-09,Medicamentos,Omeprazol 20mg,2,32.45,64.9,José Zegarra,No,Cercado,Plin
+150,2026-01-10,Higiene,Jabón Líquido Antibacterial,4,31.68,126.72,Sofía Rodríguez,No,Paucarpata,Efectivo
+151,2026-01-11,Suplementos,Complejo B,4,3.57,14.28,Carmen Vargas,No,Miraflores,Plin
+152,2026-01-11,Suplementos,Vitamina C 1g,6,25.1,150.6,Milagros Vargas,No,Paucarpata,Tarjeta
+153,2026-01-11,Cuidado Personal,Enjuague Bucal,6,23.35,140.1,Patricia Huamán,No,Miraflores,Tarjeta
+154,2026-01-11,Higiene,Toallas Húmedas,2,3.89,7.78,Miguel Torres,No,José Luis Bustamante y Rivero,Efectivo
+155,2026-01-12,Cuidado Personal,Enjuague Bucal,3,13.49,40.47,Luis Quispe,No,Cercado,Yape
+156,2026-01-12,Medicamentos,Loratadina 10mg,1,22.04,22.04,Gabriela Vargas,No,Cayma,Efectivo
+157,2026-01-12,Medicamentos,Omeprazol 20mg,1,20.09,20.09,Ricardo Vargas,No,Cayma,Plin
+158,2026-01-13,Higiene,Jabón Líquido Antibacterial,1,32.35,32.35,Andrés Vargas,No,José Luis Bustamante y Rivero,Efectivo
+159,2026-01-14,Cuidado Personal,Protector Solar FPS50,3,36.55,109.65,Luis Condori,No,Miraflores,Efectivo
+160,2026-01-16,Higiene,Toallas Húmedas,5,32.46,162.3,Patricia Quispe,No,José Luis Bustamante y Rivero,Efectivo
+161,2026-01-16,Suplementos,Vitamina C 1g,4,26.68,106.72,Elena Rodríguez,No,Paucarpata,Efectivo
+162,2026-01-16,Higiene,Alcohol en Gel 250ml,5,19.54,97.7,Luis Mamani,No,Miraflores,Tarjeta
+163,2026-01-18,Higiene,Jabón Líquido Antibacterial,6,28.87,173.22,Lucía Mamani,No,Cerro Colorado,Efectivo
+164,2026-01-18,Higiene,Toallas Húmedas,2,44.81,89.62,María Flores,No,Miraflores,Tarjeta
+165,2026-01-21,Medicamentos,Amoxicilina 500mg,2,23.54,47.08,Carlos Flores,Sí,Cerro Colorado,Efectivo
+166,2026-01-21,Suplementos,Vitamina C 1g,2,39.29,78.58,Raúl Flores,No,Yanahuara,Efectivo
+167,2026-01-23,Medicamentos,Loratadina 10mg,6,7.27,43.62,Andrés Quispe,No,Cercado,Efectivo
+168,2026-01-25,Medicamentos,Omeprazol 20mg,5,22.48,112.4,Ana Torres,Sí,Socabaya,Yape
+169,2026-01-26,Suplementos,Omega 3,3,19.54,58.62,Jorge Vargas,No,Socabaya,Efectivo
+170,2026-01-27,Higiene,Toallas Húmedas,4,17.71,70.84,Lucía Torres,No,José Luis Bustamante y Rivero,Efectivo
+171,2026-01-27,Medicamentos,Paracetamol 500mg,2,38.56,77.12,Ana Mamani,No,José Luis Bustamante y Rivero,Yape
+172,2026-01-27,Medicamentos,Omeprazol 20mg,4,16.31,65.24,Lucía Flores,No,Yanahuara,Plin
+173,2026-01-28,Suplementos,Omega 3,5,28.16,140.8,Rosa Condori,No,Cayma,Efectivo
+174,2026-01-28,Cuidado Personal,Enjuague Bucal,6,10.89,65.34,Gabriela Flores,No,José Luis Bustamante y Rivero,Efectivo
+175,2026-01-28,Medicamentos,Loratadina 10mg,3,43.73,131.19,José Mamani,Sí,Cerro Colorado,Efectivo
+176,2026-01-28,Suplementos,Omega 3,6,4.04,24.24,Miguel Torres,No,Cerro Colorado,Yape
+177,2026-01-29,Cuidado Personal,Protector Solar FPS50,6,41.9,251.4,María Flores,No,Socabaya,Efectivo
+178,2026-01-30,Higiene,Alcohol en Gel 250ml,2,38.08,76.16,Rosa Huamán,No,Cayma,Yape
+179,2026-01-30,Higiene,Mascarillas (caja x50),4,23.76,95.04,Raúl Vargas,No,Socabaya,Efectivo
+180,2026-01-31,Suplementos,Multivitamínico,1,33.1,33.1,José Vargas,No,José Luis Bustamante y Rivero,Plin
+181,2026-02-01,Cuidado Personal,Cepillo Dental,3,26.09,78.27,Raúl Vargas,No,Socabaya,Efectivo
+182,2026-02-02,Cuidado Personal,Cepillo Dental,1,23.47,23.47,Milagros Mamani,No,Miraflores,Yape
+183,2026-02-02,Higiene,Mascarillas (caja x50),6,15.66,93.96,Raúl Quispe,No,Paucarpata,Yape
+184,2026-02-03,Suplementos,Vitamina C 1g,2,36.37,72.74,Sofía Vargas,No,Cayma,Yape
+185,2026-02-04,Higiene,Toallas Húmedas,6,40.51,243.06,Miguel Condori,No,Cercado,Tarjeta
+186,2026-02-04,Suplementos,Complejo B,6,5.97,35.82,Ana Torres,No,Cerro Colorado,Yape
+187,2026-02-05,Higiene,Toallas Húmedas,1,10.9,10.9,Lucía Huamán,No,José Luis Bustamante y Rivero,Tarjeta
+188,2026-02-05,Cuidado Personal,Cepillo Dental,5,22.1,110.5,Sofía Mamani,No,Paucarpata,Yape
+189,2026-02-05,Cuidado Personal,Enjuague Bucal,1,20.82,20.82,Carlos Flores,No,Cercado,Efectivo
+190,2026-02-06,Medicamentos,Loratadina 10mg,1,10.91,10.91,Patricia Quispe,No,Paucarpata,Yape
+191,2026-02-06,Higiene,Mascarillas (caja x50),3,44.1,132.3,Carlos Flores,No,Miraflores,Tarjeta
+192,2026-02-06,Medicamentos,Amoxicilina 500mg,5,14.72,73.6,Ricardo Quispe,No,Cerro Colorado,Plin
+193,2026-02-06,Cuidado Personal,Cepillo Dental,3,10.09,30.27,Sofía Rodríguez,No,José Luis Bustamante y Rivero,Yape
+194,2026-02-07,Higiene,Alcohol en Gel 250ml,5,18.12,90.6,Carlos Rodríguez,No,Miraflores,Yape
+195,2026-02-07,Cuidado Personal,Enjuague Bucal,4,17.29,69.16,María Rodríguez,No,Cerro Colorado,Efectivo
+196,2026-02-07,Cuidado Personal,Cepillo Dental,3,34.41,103.23,Ana Quispe,No,Yanahuara,Efectivo
+197,2026-02-08,Medicamentos,Omeprazol 20mg,4,22.74,90.96,Gabriela Zegarra,No,Socabaya,Efectivo
+198,2026-02-09,Cuidado Personal,Protector Solar FPS50,3,40.22,120.66,Jorge Zegarra,No,Socabaya,Plin
+199,2026-02-10,Medicamentos,Loratadina 10mg,5,36.01,180.05,Miguel Quispe,Sí,Cerro Colorado,Yape
+200,2026-02-10,Cuidado Personal,Protector Solar FPS50,3,26.57,79.71,Ana Flores,No,José Luis Bustamante y Rivero,Tarjeta
+201,2026-02-10,Higiene,Alcohol en Gel 250ml,5,14.92,74.6,Rosa Zegarra,No,Paucarpata,Tarjeta
+202,2026-02-11,Medicamentos,Omeprazol 20mg,5,4.82,24.1,María Zegarra,No,Yanahuara,Efectivo
+203,2026-02-11,Medicamentos,Loratadina 10mg,4,32.93,131.72,Miguel Quispe,No,Paucarpata,Plin
+204,2026-02-11,Cuidado Personal,Protector Solar FPS50,3,16.35,49.05,Andrés Rodríguez,No,Paucarpata,Tarjeta
+205,2026-02-12,Cuidado Personal,Crema Hidratante,6,32.88,197.28,Rosa Quispe,No,Cayma,Yape
+206,2026-02-12,Suplementos,Complejo B,5,43.14,215.7,Raúl Chávez,No,Paucarpata,Tarjeta
+207,2026-02-12,Higiene,Toallas Húmedas,3,35.48,106.44,Gabriela Condori,No,Cayma,Efectivo
+208,2026-02-13,Suplementos,Complejo B,2,11.65,23.3,Andrés Mamani,No,Miraflores,Yape
+209,2026-02-13,Higiene,Jabón Líquido Antibacterial,6,18.86,113.16,Luis Rodríguez,No,Cerro Colorado,Efectivo
+210,2026-02-15,Higiene,Mascarillas (caja x50),3,23.22,69.66,José Quispe,No,Cercado,Yape
+211,2026-02-15,Medicamentos,Omeprazol 20mg,4,33.66,134.64,María Huamán,Sí,Cerro Colorado,Efectivo
+212,2026-02-16,Medicamentos,Amoxicilina 500mg,6,41.07,246.42,Luis Vargas,No,José Luis Bustamante y Rivero,Efectivo
+213,2026-02-17,Suplementos,Multivitamínico,2,29.54,59.08,Miguel Mamani,No,José Luis Bustamante y Rivero,Efectivo
+214,2026-02-17,Higiene,Jabón Líquido Antibacterial,2,34.48,68.96,José Huamán,No,Cercado,Yape
+215,2026-02-18,Medicamentos,Omeprazol 20mg,6,27.36,164.16,Lucía Quispe,No,Miraflores,Yape
+216,2026-02-19,Higiene,Toallas Húmedas,2,19.13,38.26,María Chávez,No,Miraflores,Efectivo
+217,2026-02-19,Medicamentos,Omeprazol 20mg,2,6.29,12.58,María Torres,No,Cayma,Efectivo
+218,2026-02-19,Cuidado Personal,Cepillo Dental,3,41.43,124.29,Rosa Mamani,No,Cayma,Tarjeta
+219,2026-02-19,Medicamentos,Loratadina 10mg,3,42.52,127.56,Sofía Flores,No,Cayma,Yape
+220,2026-02-22,Medicamentos,Ibuprofeno 400mg,4,41.53,166.12,Andrés Flores,No,Yanahuara,Efectivo
+221,2026-02-22,Suplementos,Complejo B,1,9.88,9.88,Sofía Rodríguez,No,Yanahuara,Yape
+222,2026-02-22,Higiene,Toallas Húmedas,3,40.46,121.38,Gabriela Chávez,No,José Luis Bustamante y Rivero,Efectivo
+223,2026-02-26,Higiene,Jabón Líquido Antibacterial,6,9.04,54.24,Sofía Quispe,No,Cayma,Efectivo
+224,2026-02-26,Cuidado Personal,Crema Hidratante,1,6.17,6.17,Gabriela Torres,No,José Luis Bustamante y Rivero,Yape
+225,2026-02-26,Cuidado Personal,Cepillo Dental,2,32.43,64.86,Miguel Mamani,No,Cayma,Yape
+226,2026-02-27,Cuidado Personal,Crema Hidratante,5,24.35,121.75,Raúl Quispe,No,Socabaya,Tarjeta
+227,2026-02-28,Suplementos,Omega 3,2,15.99,31.98,Milagros Quispe,No,Cercado,Tarjeta
+228,2026-02-28,Higiene,Alcohol en Gel 250ml,5,9.53,47.65,Miguel Vargas,No,Paucarpata,Efectivo
+229,2026-02-28,Higiene,Jabón Líquido Antibacterial,4,8.52,34.08,Ricardo Condori,No,Cerro Colorado,Efectivo
+230,2026-02-28,Suplementos,Complejo B,4,10.26,41.04,Ana Condori,No,José Luis Bustamante y Rivero,Yape
+231,2026-03-02,Suplementos,Vitamina C 1g,3,29.38,88.14,Andrés Huamán,No,Cercado,Efectivo
+232,2026-03-02,Higiene,Jabón Líquido Antibacterial,2,40.61,81.22,Ana Quispe,No,Yanahuara,Yape
+233,2026-03-02,Suplementos,Complejo B,2,26.31,52.62,Elena Mamani,No,Cercado,Efectivo
+234,2026-03-03,Suplementos,Vitamina C 1g,1,39.89,39.89,Sofía Torres,No,Socabaya,Efectivo
+235,2026-03-07,Medicamentos,Ibuprofeno 400mg,2,43.99,87.98,Miguel Zegarra,No,José Luis Bustamante y Rivero,Yape
+236,2026-03-07,Suplementos,Vitamina C 1g,2,17.65,35.3,María Chávez,No,Socabaya,Efectivo
+237,2026-03-08,Higiene,Alcohol en Gel 250ml,5,14.66,73.3,Fernando Condori,No,Socabaya,Efectivo
+238,2026-03-08,Higiene,Mascarillas (caja x50),5,23.03,115.15,Carmen Chávez,No,Miraflores,Tarjeta
+239,2026-03-09,Suplementos,Complejo B,6,38.23,229.38,Jorge Quispe,No,Cercado,Efectivo
+240,2026-03-09,Suplementos,Complejo B,4,42.88,171.52,Carlos Huamán,No,Cayma,Yape
+241,2026-03-09,Suplementos,Multivitamínico,1,27.12,27.12,Miguel Rodríguez,No,José Luis Bustamante y Rivero,Efectivo
+242,2026-03-12,Medicamentos,Paracetamol 500mg,5,27.86,139.3,Gabriela Chávez,No,Paucarpata,Tarjeta
+243,2026-03-13,Suplementos,Vitamina C 1g,5,12.13,60.65,Pedro Quispe,No,Cayma,Yape
+244,2026-03-13,Medicamentos,Paracetamol 500mg,3,39.86,119.58,Ricardo Zegarra,Sí,José Luis Bustamante y Rivero,Yape
+245,2026-03-14,Medicamentos,Ibuprofeno 400mg,1,36.21,36.21,Gabriela Condori,No,Yanahuara,Tarjeta
+246,2026-03-14,Suplementos,Omega 3,6,10.98,65.88,Fernando Huamán,No,Cercado,Yape
+247,2026-03-15,Medicamentos,Paracetamol 500mg,5,35.57,177.85,Rosa Condori,Sí,Socabaya,Tarjeta
+248,2026-03-16,Medicamentos,Loratadina 10mg,2,39.0,78.0,Gabriela Flores,No,Cerro Colorado,Yape
+249,2026-03-16,Cuidado Personal,Cepillo Dental,5,34.86,174.3,Jorge Torres,No,Yanahuara,Yape
+250,2026-03-19,Cuidado Personal,Enjuague Bucal,2,28.74,57.48,Pedro Huamán,No,Paucarpata,Plin
+251,2026-03-19,Medicamentos,Omeprazol 20mg,1,30.14,30.14,Fernando Vargas,No,Miraflores,Efectivo
+252,2026-03-20,Suplementos,Omega 3,1,3.98,3.98,Elena Quispe,No,Yanahuara,Yape
+253,2026-03-20,Suplementos,Vitamina C 1g,5,42.73,213.65,Carlos Chávez,No,Yanahuara,Tarjeta
+254,2026-03-21,Cuidado Personal,Enjuague Bucal,2,19.77,39.54,Ricardo Rodríguez,No,Socabaya,Efectivo
+255,2026-03-23,Medicamentos,Paracetamol 500mg,2,17.2,34.4,Patricia Zegarra,No,Socabaya,Tarjeta
+256,2026-03-23,Medicamentos,Ibuprofeno 400mg,3,36.51,109.53,Ricardo Huamán,Sí,Yanahuara,Efectivo
+257,2026-03-23,Cuidado Personal,Enjuague Bucal,3,44.66,133.98,Carlos Quispe,No,Miraflores,Efectivo
+258,2026-03-24,Suplementos,Omega 3,5,21.54,107.7,Elena Flores,No,Miraflores,Efectivo
+259,2026-03-25,Higiene,Alcohol en Gel 250ml,1,18.03,18.03,Luis Rodríguez,No,Cercado,Yape
+260,2026-03-25,Suplementos,Vitamina C 1g,1,36.68,36.68,Jorge Vargas,No,Miraflores,Tarjeta
+261,2026-03-26,Higiene,Mascarillas (caja x50),3,32.29,96.87,Rosa Rodríguez,No,Yanahuara,Yape
+262,2026-03-26,Suplementos,Multivitamínico,3,41.88,125.64,Carlos Flores,No,Miraflores,Yape
+263,2026-03-27,Higiene,Mascarillas (caja x50),6,32.9,197.4,Ricardo Mamani,No,Socabaya,Efectivo
+264,2026-03-27,Medicamentos,Omeprazol 20mg,1,25.14,25.14,Milagros Flores,No,José Luis Bustamante y Rivero,Plin
+265,2026-03-27,Higiene,Jabón Líquido Antibacterial,4,29.19,116.76,José Rodríguez,No,Paucarpata,Efectivo
+266,2026-03-28,Suplementos,Omega 3,6,44.39,266.34,Fernando Zegarra,No,Cerro Colorado,Efectivo
+267,2026-03-28,Suplementos,Omega 3,4,36.24,144.96,Fernando Quispe,No,Paucarpata,Plin
+268,2026-03-29,Medicamentos,Amoxicilina 500mg,2,8.32,16.64,José Zegarra,No,Cayma,Yape
+269,2026-03-30,Cuidado Personal,Crema Hidratante,4,10.79,43.16,Luis Mamani,No,Miraflores,Efectivo
+270,2026-03-30,Cuidado Personal,Protector Solar FPS50,4,22.0,88.0,Milagros Vargas,No,Cayma,Efectivo

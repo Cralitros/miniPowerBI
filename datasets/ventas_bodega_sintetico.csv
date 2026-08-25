@@ -1,0 +1,301 @@
+id_venta,fecha,categoria,producto,cantidad,precio_unitario,total_soles,cliente,distrito,canal_venta,metodo_pago
+1,2025-10-01,Bebidas,Agua Mineral 625ml,9,2.29,20.61,Lucía Vargas,Socabaya,Mostrador,Efectivo
+2,2025-10-02,Lácteos,Queso Fresco 500g,11,8.88,97.68,Gabriela Rodríguez,Miraflores,Mostrador,Yape
+3,2025-10-03,Lácteos,Mantequilla 200g,15,6.76,101.4,Andrés Huamán,Cayma,Mostrador,Yape
+4,2025-10-04,Limpieza,Lejía 1L,6,4.33,25.98,Gabriela Flores,Cerro Colorado,Mostrador,Efectivo
+5,2025-10-05,Panadería,Queque Inglés,14,1.93,27.02,Gabriela Quispe,José Luis Bustamante y Rivero,Mostrador,Efectivo
+6,2025-10-05,Abarrotes,Menestra Frejol 1kg,12,5.53,66.36,Ricardo Chávez,Miraflores,Mostrador,Yape
+7,2025-10-07,Lácteos,Mantequilla 200g,11,10.43,114.73,Milagros Condori,Cercado,Mostrador,Plin
+8,2025-10-09,Cuidado Personal,Shampoo 400ml,4,4.15,16.6,Pedro Mamani,Paucarpata,Mostrador,Yape
+9,2025-10-10,Cuidado Personal,Jabón de Tocador,13,5.48,71.24,Elena Vargas,Yanahuara,Delivery,Yape
+10,2025-10-10,Lácteos,Queso Fresco 500g,9,4.4,39.6,Luis Chávez,Socabaya,Mostrador,Efectivo
+11,2025-10-11,Lácteos,Queso Fresco 500g,14,13.24,185.36,María Mamani,Cercado,WhatsApp,Plin
+12,2025-10-12,Abarrotes,Atún en Lata,7,18.84,131.88,María Chávez,Yanahuara,Delivery,Efectivo
+13,2025-10-12,Cuidado Personal,Desodorante,9,14.34,129.06,Carmen Torres,Cercado,Mostrador,Efectivo
+14,2025-10-12,Cuidado Personal,Jabón de Tocador,3,14.0,42.0,Raúl Torres,José Luis Bustamante y Rivero,WhatsApp,Yape
+15,2025-10-12,Cuidado Personal,Desodorante,6,4.14,24.84,Carlos Quispe,José Luis Bustamante y Rivero,Delivery,Yape
+16,2025-10-14,Limpieza,Escoba de Paja,10,3.1,31.0,Luis Flores,Cercado,Delivery,Efectivo
+17,2025-10-15,Panadería,Galleta Soda,9,4.3,38.7,Luis Rodríguez,Cerro Colorado,Mostrador,Tarjeta
+18,2025-10-16,Panadería,Alfajor,14,15.35,214.9,Luis Rodríguez,Paucarpata,Mostrador,Tarjeta
+19,2025-10-16,Limpieza,Detergente 1kg,15,9.33,139.95,Gabriela Rodríguez,Paucarpata,Mostrador,Efectivo
+20,2025-10-16,Lácteos,Yogurt 1L,7,7.01,49.07,Gabriela Zegarra,Yanahuara,Delivery,Yape
+21,2025-10-17,Panadería,Alfajor,2,4.84,9.68,Pedro Quispe,Paucarpata,Mostrador,Efectivo
+22,2025-10-17,Cuidado Personal,Desodorante,9,4.93,44.37,Patricia Vargas,José Luis Bustamante y Rivero,Mostrador,Efectivo
+23,2025-10-17,Limpieza,Jabón de Barra,5,8.41,42.05,Ana Torres,Cerro Colorado,Mostrador,Yape
+24,2025-10-19,Cuidado Personal,Jabón de Tocador,12,17.61,211.32,Carmen Condori,Paucarpata,Mostrador,Yape
+25,2025-10-20,Panadería,Galleta Soda,5,8.6,43.0,Ricardo Rodríguez,Cayma,Mostrador,Tarjeta
+26,2025-10-20,Bebidas,Jugo de Durazno 1L,6,5.41,32.46,Raúl Flores,José Luis Bustamante y Rivero,Mostrador,Yape
+27,2025-10-20,Cuidado Personal,Shampoo 400ml,9,3.58,32.22,José Quispe,Miraflores,Mostrador,Yape
+28,2025-10-21,Abarrotes,Atún en Lata,4,17.8,71.2,Carmen Mamani,Miraflores,Mostrador,Yape
+29,2025-10-21,Bebidas,Jugo de Durazno 1L,10,5.7,57.0,Fernando Condori,José Luis Bustamante y Rivero,Mostrador,Plin
+30,2025-10-21,Bebidas,Energizante 500ml,5,4.87,24.35,Pedro Condori,Cerro Colorado,Mostrador,Plin
+31,2025-10-21,Limpieza,Escoba de Paja,15,5.69,85.35,Miguel Huamán,Cerro Colorado,Mostrador,Efectivo
+32,2025-10-21,Bebidas,Cerveza Lager 620ml,1,4.52,4.52,Sofía Vargas,Cerro Colorado,Delivery,Efectivo
+33,2025-10-21,Panadería,Galleta Soda,13,17.8,231.4,Andrés Chávez,Cercado,Mostrador,Efectivo
+34,2025-10-22,Bebidas,Jugo de Durazno 1L,2,2.46,4.92,Rosa Torres,Cayma,Delivery,Yape
+35,2025-10-22,Panadería,Galleta Soda,10,12.9,129.0,Elena Rodríguez,Miraflores,Delivery,Efectivo
+36,2025-10-24,Abarrotes,Menestra Frejol 1kg,7,4.09,28.63,Jorge Huamán,Cercado,Mostrador,Plin
+37,2025-10-25,Limpieza,Papel Higiénico x4,7,7.41,51.87,Pedro Torres,José Luis Bustamante y Rivero,Delivery,Yape
+38,2025-10-26,Limpieza,Lejía 1L,12,3.17,38.04,Carlos Vargas,Yanahuara,Delivery,Tarjeta
+39,2025-10-26,Lácteos,Yogurt 1L,11,6.33,69.63,Lucía Chávez,Socabaya,Mostrador,Plin
+40,2025-10-27,Lácteos,Mantequilla 200g,14,10.27,143.78,Elena Zegarra,Cayma,Delivery,Yape
+41,2025-10-27,Limpieza,Papel Higiénico x4,6,11.9,71.4,Luis Mamani,Yanahuara,Mostrador,Yape
+42,2025-10-28,Cuidado Personal,Shampoo 400ml,15,15.77,236.55,Lucía Huamán,Yanahuara,Delivery,Yape
+43,2025-10-29,Lácteos,Queso Fresco 500g,5,5.93,29.65,Pedro Flores,Socabaya,Delivery,Plin
+44,2025-10-30,Cuidado Personal,Shampoo 400ml,15,5.28,79.2,Carlos Rodríguez,Yanahuara,Mostrador,Yape
+45,2025-10-30,Abarrotes,Aceite Vegetal 1L,14,13.79,193.06,Miguel Zegarra,Paucarpata,Delivery,Plin
+46,2025-10-31,Lácteos,Yogurt 1L,11,12.6,138.6,Ana Rodríguez,Miraflores,Mostrador,Plin
+47,2025-11-01,Limpieza,Escoba de Paja,6,10.62,63.72,Elena Rodríguez,Cerro Colorado,Delivery,Efectivo
+48,2025-11-01,Panadería,Pan Francés (kg),9,4.86,43.74,Ricardo Flores,Socabaya,Delivery,Tarjeta
+49,2025-11-01,Lácteos,Yogurt 1L,12,12.46,149.52,Elena Mamani,Yanahuara,Mostrador,Tarjeta
+50,2025-11-02,Panadería,Alfajor,11,9.55,105.05,Gabriela Zegarra,Yanahuara,Delivery,Efectivo
+51,2025-11-03,Panadería,Pan Francés (kg),4,5.17,20.68,Elena Vargas,Socabaya,Mostrador,Tarjeta
+52,2025-11-04,Limpieza,Escoba de Paja,4,4.85,19.4,Patricia Flores,Socabaya,Delivery,Yape
+53,2025-11-05,Lácteos,Queso Fresco 500g,6,6.19,37.14,Andrés Vargas,Cayma,Delivery,Tarjeta
+54,2025-11-05,Panadería,Queque Inglés,11,7.65,84.15,José Quispe,Cerro Colorado,WhatsApp,Efectivo
+55,2025-11-05,Abarrotes,Fideos Espagueti 500g,11,5.26,57.86,Patricia Chávez,Paucarpata,Mostrador,Yape
+56,2025-11-06,Cuidado Personal,Pasta Dental,15,7.52,112.8,Rosa Quispe,Yanahuara,Delivery,Yape
+57,2025-11-06,Limpieza,Jabón de Barra,6,2.08,12.48,Raúl Torres,Cayma,Mostrador,Yape
+58,2025-11-07,Bebidas,Cerveza Lager 620ml,4,9.97,39.88,María Quispe,Paucarpata,WhatsApp,Yape
+59,2025-11-07,Bebidas,Energizante 500ml,1,4.41,4.41,Luis Rodríguez,Cerro Colorado,Delivery,Efectivo
+60,2025-11-09,Abarrotes,Fideos Espagueti 500g,2,15.48,30.96,Patricia Condori,Cerro Colorado,Mostrador,Yape
+61,2025-11-09,Lácteos,Yogurt 1L,14,5.24,73.36,Elena Flores,Yanahuara,Mostrador,Plin
+62,2025-11-10,Panadería,Alfajor,4,17.35,69.4,Pedro Zegarra,José Luis Bustamante y Rivero,Mostrador,Efectivo
+63,2025-11-10,Bebidas,Agua Mineral 625ml,9,3.33,29.97,Pedro Rodríguez,Miraflores,WhatsApp,Efectivo
+64,2025-11-11,Cuidado Personal,Pasta Dental,3,9.36,28.08,Gabriela Rodríguez,Cercado,Mostrador,Yape
+65,2025-11-11,Panadería,Queque Inglés,6,12.23,73.38,Pedro Torres,Socabaya,Mostrador,Tarjeta
+66,2025-11-11,Cuidado Personal,Desodorante,15,4.31,64.65,Raúl Huamán,Miraflores,Delivery,Yape
+67,2025-11-12,Limpieza,Escoba de Paja,9,13.88,124.92,Miguel Vargas,Cerro Colorado,Delivery,Efectivo
+68,2025-11-13,Lácteos,Queso Fresco 500g,13,13.01,169.13,Rosa Condori,José Luis Bustamante y Rivero,Mostrador,Tarjeta
+69,2025-11-13,Abarrotes,Fideos Espagueti 500g,1,21.37,21.37,Milagros Vargas,José Luis Bustamante y Rivero,Mostrador,Plin
+70,2025-11-13,Panadería,Pan Francés (kg),11,0.67,7.37,Rosa Vargas,Miraflores,Delivery,Efectivo
+71,2025-11-15,Limpieza,Escoba de Paja,10,10.56,105.6,Pedro Quispe,Paucarpata,Mostrador,Plin
+72,2025-11-16,Limpieza,Detergente 1kg,8,13.06,104.48,Patricia Huamán,José Luis Bustamante y Rivero,Delivery,Efectivo
+73,2025-11-16,Lácteos,Mantequilla 200g,8,13.16,105.28,Raúl Torres,Socabaya,WhatsApp,Yape
+74,2025-11-17,Panadería,Galleta Soda,10,7.21,72.1,Patricia Rodríguez,Yanahuara,Mostrador,Yape
+75,2025-11-18,Lácteos,Mantequilla 200g,12,8.87,106.44,Elena Huamán,Cercado,Mostrador,Yape
+76,2025-11-18,Panadería,Pan Francés (kg),7,16.24,113.68,Miguel Quispe,Miraflores,Mostrador,Tarjeta
+77,2025-11-18,Bebidas,Jugo de Durazno 1L,6,3.13,18.78,Carlos Quispe,Miraflores,Delivery,Tarjeta
+78,2025-11-18,Lácteos,Mantequilla 200g,1,12.74,12.74,Raúl Rodríguez,Paucarpata,Mostrador,Tarjeta
+79,2025-11-18,Limpieza,Jabón de Barra,15,2.2,33.0,Carlos Vargas,Paucarpata,Delivery,Plin
+80,2025-11-20,Bebidas,Agua Mineral 625ml,2,3.04,6.08,Ana Zegarra,Yanahuara,Delivery,Yape
+81,2025-11-21,Panadería,Pan Francés (kg),5,4.03,20.15,José Chávez,Cerro Colorado,Mostrador,Tarjeta
+82,2025-11-21,Panadería,Queque Inglés,2,16.81,33.62,Raúl Rodríguez,Yanahuara,Delivery,Yape
+83,2025-11-22,Limpieza,Escoba de Paja,8,3.51,28.08,Raúl Vargas,Cayma,WhatsApp,Yape
+84,2025-11-24,Abarrotes,Menestra Frejol 1kg,15,4.29,64.35,Raúl Vargas,Cerro Colorado,Mostrador,Efectivo
+85,2025-11-25,Abarrotes,Fideos Espagueti 500g,5,18.6,93.0,Raúl Mamani,Cercado,Mostrador,Plin
+86,2025-11-26,Bebidas,Jugo de Durazno 1L,2,11.44,22.88,Ricardo Chávez,Cercado,Mostrador,Yape
+87,2025-11-27,Abarrotes,Fideos Espagueti 500g,2,6.1,12.2,Fernando Rodríguez,José Luis Bustamante y Rivero,Mostrador,Yape
+88,2025-11-27,Bebidas,Cerveza Lager 620ml,13,6.61,85.93,Luis Flores,Cayma,Mostrador,Plin
+89,2025-11-27,Cuidado Personal,Pasta Dental,13,9.15,118.95,Carlos Huamán,Yanahuara,Mostrador,Yape
+90,2025-11-28,Panadería,Queque Inglés,5,14.86,74.3,Carmen Quispe,Paucarpata,Mostrador,Efectivo
+91,2025-11-30,Abarrotes,Arroz Extra 5kg,15,17.44,261.6,Ana Torres,Socabaya,Mostrador,Tarjeta
+92,2025-11-30,Bebidas,Gaseosa Cola 1.5L,10,2.21,22.1,Fernando Mamani,Paucarpata,Mostrador,Efectivo
+93,2025-11-30,Abarrotes,Azúcar Rubia 1kg,1,10.13,10.13,Raúl Chávez,Cercado,Mostrador,Efectivo
+94,2025-11-30,Abarrotes,Fideos Espagueti 500g,14,21.89,306.46,Jorge Zegarra,José Luis Bustamante y Rivero,WhatsApp,Yape
+95,2025-12-02,Cuidado Personal,Shampoo 400ml,1,15.61,15.61,Carmen Flores,Cayma,Delivery,Tarjeta
+96,2025-12-03,Cuidado Personal,Desodorante,3,7.5,22.5,Gabriela Rodríguez,Cerro Colorado,Delivery,Yape
+97,2025-12-03,Cuidado Personal,Shampoo 400ml,13,3.53,45.89,Jorge Quispe,Yanahuara,Mostrador,Yape
+98,2025-12-03,Cuidado Personal,Jabón de Tocador,10,11.23,112.3,Miguel Rodríguez,Cerro Colorado,Mostrador,Tarjeta
+99,2025-12-04,Lácteos,Yogurt 1L,8,4.88,39.04,Pedro Mamani,Miraflores,WhatsApp,Plin
+100,2025-12-05,Abarrotes,Menestra Frejol 1kg,4,12.1,48.4,Sofía Flores,Cayma,Delivery,Efectivo
+101,2025-12-05,Bebidas,Jugo de Durazno 1L,11,4.17,45.87,María Vargas,Cerro Colorado,Delivery,Efectivo
+102,2025-12-05,Lácteos,Yogurt 1L,15,4.79,71.85,Jorge Flores,Miraflores,Mostrador,Efectivo
+103,2025-12-07,Limpieza,Papel Higiénico x4,3,7.9,23.7,Andrés Flores,Cayma,WhatsApp,Efectivo
+104,2025-12-07,Cuidado Personal,Jabón de Tocador,4,14.69,58.76,Andrés Vargas,Cerro Colorado,WhatsApp,Plin
+105,2025-12-07,Limpieza,Lejía 1L,10,14.51,145.1,José Mamani,Miraflores,Mostrador,Plin
+106,2025-12-07,Cuidado Personal,Pasta Dental,2,10.98,21.96,Pedro Zegarra,Miraflores,Delivery,Tarjeta
+107,2025-12-07,Limpieza,Jabón de Barra,4,7.95,31.8,Patricia Rodríguez,José Luis Bustamante y Rivero,Mostrador,Yape
+108,2025-12-08,Bebidas,Gaseosa Cola 1.5L,13,4.81,62.53,Rosa Huamán,José Luis Bustamante y Rivero,Mostrador,Yape
+109,2025-12-08,Panadería,Queque Inglés,15,14.29,214.35,María Condori,Cerro Colorado,Delivery,Yape
+110,2025-12-08,Abarrotes,Aceite Vegetal 1L,4,12.13,48.52,Ricardo Huamán,Yanahuara,Mostrador,Efectivo
+111,2025-12-09,Lácteos,Queso Fresco 500g,15,9.62,144.3,Luis Mamani,Paucarpata,Mostrador,Yape
+112,2025-12-11,Cuidado Personal,Desodorante,4,10.64,42.56,María Flores,Miraflores,Mostrador,Efectivo
+113,2025-12-11,Limpieza,Lejía 1L,14,14.15,198.1,Ricardo Huamán,Socabaya,Mostrador,Yape
+114,2025-12-12,Panadería,Galleta Soda,6,7.02,42.12,Fernando Torres,José Luis Bustamante y Rivero,Delivery,Efectivo
+115,2025-12-12,Bebidas,Energizante 500ml,6,2.01,12.06,Patricia Zegarra,Socabaya,Mostrador,Efectivo
+116,2025-12-12,Panadería,Galleta Soda,9,6.13,55.17,Fernando Vargas,José Luis Bustamante y Rivero,Mostrador,Yape
+117,2025-12-13,Panadería,Alfajor,1,1.5,1.5,Rosa Mamani,Miraflores,Mostrador,Yape
+118,2025-12-14,Cuidado Personal,Desodorante,12,6.56,78.72,Rosa Torres,Socabaya,Mostrador,Efectivo
+119,2025-12-16,Limpieza,Papel Higiénico x4,3,10.73,32.19,Ricardo Chávez,Cayma,Mostrador,Yape
+120,2025-12-16,Lácteos,Mantequilla 200g,8,11.09,88.72,Patricia Quispe,José Luis Bustamante y Rivero,Mostrador,Efectivo
+121,2025-12-16,Bebidas,Gaseosa Cola 1.5L,13,1.74,22.62,Ricardo Rodríguez,Miraflores,Mostrador,Plin
+122,2025-12-18,Abarrotes,Aceite Vegetal 1L,15,21.73,325.95,Carmen Quispe,Paucarpata,WhatsApp,Tarjeta
+123,2025-12-18,Limpieza,Jabón de Barra,12,7.9,94.8,Miguel Huamán,Cayma,Delivery,Efectivo
+124,2025-12-18,Cuidado Personal,Pasta Dental,6,5.0,30.0,Carlos Flores,José Luis Bustamante y Rivero,Delivery,Yape
+125,2025-12-19,Limpieza,Detergente 1kg,10,2.33,23.3,Raúl Torres,Miraflores,WhatsApp,Efectivo
+126,2025-12-20,Abarrotes,Fideos Espagueti 500g,15,4.94,74.1,Raúl Torres,Miraflores,Delivery,Yape
+127,2025-12-21,Cuidado Personal,Desodorante,2,16.78,33.56,Sofía Mamani,Cerro Colorado,WhatsApp,Tarjeta
+128,2025-12-21,Limpieza,Escoba de Paja,3,6.06,18.18,Sofía Torres,Yanahuara,Delivery,Yape
+129,2025-12-21,Lácteos,Yogurt 1L,6,13.31,79.86,Ana Torres,Cerro Colorado,Mostrador,Yape
+130,2025-12-22,Abarrotes,Menestra Frejol 1kg,1,19.95,19.95,Milagros Condori,Cercado,Mostrador,Tarjeta
+131,2025-12-23,Bebidas,Agua Mineral 625ml,13,4.18,54.34,Carlos Quispe,Socabaya,Delivery,Efectivo
+132,2025-12-25,Abarrotes,Atún en Lata,5,7.84,39.2,Pedro Rodríguez,Cayma,Mostrador,Efectivo
+133,2025-12-26,Cuidado Personal,Shampoo 400ml,1,9.84,9.84,Carlos Huamán,Paucarpata,Mostrador,Yape
+134,2025-12-27,Panadería,Pan Francés (kg),13,16.23,210.99,Rosa Rodríguez,Yanahuara,Mostrador,Plin
+135,2025-12-30,Bebidas,Gaseosa Cola 1.5L,2,8.42,16.84,Lucía Torres,Socabaya,WhatsApp,Efectivo
+136,2025-12-30,Panadería,Pan Francés (kg),5,11.01,55.05,Carlos Zegarra,Paucarpata,Mostrador,Yape
+137,2025-12-30,Bebidas,Jugo de Durazno 1L,6,6.19,37.14,Milagros Torres,Cerro Colorado,Delivery,Plin
+138,2025-12-30,Panadería,Alfajor,3,13.32,39.96,Ana Flores,Socabaya,Mostrador,Tarjeta
+139,2025-12-30,Bebidas,Agua Mineral 625ml,10,7.03,70.3,Miguel Torres,Cayma,Mostrador,Yape
+140,2025-12-30,Lácteos,Queso Fresco 500g,2,4.26,8.52,Gabriela Mamani,José Luis Bustamante y Rivero,WhatsApp,Efectivo
+141,2025-12-31,Limpieza,Detergente 1kg,2,6.94,13.88,Sofía Zegarra,Cerro Colorado,Delivery,Plin
+142,2025-12-31,Abarrotes,Aceite Vegetal 1L,13,4.54,59.02,Sofía Torres,Yanahuara,Mostrador,Yape
+143,2025-12-31,Panadería,Pan Francés (kg),4,7.17,28.68,Raúl Condori,Cerro Colorado,Mostrador,Plin
+144,2026-01-01,Cuidado Personal,Desodorante,9,3.63,32.67,Gabriela Zegarra,Cayma,Mostrador,Efectivo
+145,2026-01-02,Abarrotes,Arroz Extra 5kg,11,15.29,168.19,Andrés Flores,Cercado,Mostrador,Yape
+146,2026-01-02,Abarrotes,Fideos Espagueti 500g,3,19.83,59.49,Fernando Chávez,Cercado,Mostrador,Yape
+147,2026-01-03,Abarrotes,Aceite Vegetal 1L,9,11.42,102.78,Rosa Rodríguez,José Luis Bustamante y Rivero,Mostrador,Yape
+148,2026-01-03,Bebidas,Energizante 500ml,3,5.58,16.74,Gabriela Torres,Yanahuara,WhatsApp,Yape
+149,2026-01-03,Panadería,Alfajor,5,1.07,5.35,Jorge Vargas,Socabaya,WhatsApp,Tarjeta
+150,2026-01-03,Cuidado Personal,Jabón de Tocador,5,5.12,25.6,Lucía Torres,Socabaya,WhatsApp,Yape
+151,2026-01-03,Limpieza,Detergente 1kg,15,7.85,117.75,Rosa Rodríguez,Paucarpata,Mostrador,Yape
+152,2026-01-04,Limpieza,Lejía 1L,7,14.93,104.51,Carmen Quispe,José Luis Bustamante y Rivero,WhatsApp,Plin
+153,2026-01-05,Abarrotes,Arroz Extra 5kg,12,13.31,159.72,Lucía Vargas,José Luis Bustamante y Rivero,Mostrador,Efectivo
+154,2026-01-05,Panadería,Alfajor,4,6.73,26.92,Lucía Flores,Miraflores,Mostrador,Yape
+155,2026-01-05,Limpieza,Lejía 1L,12,7.5,90.0,Rosa Vargas,Socabaya,Mostrador,Yape
+156,2026-01-06,Abarrotes,Aceite Vegetal 1L,12,12.25,147.0,Fernando Flores,Socabaya,WhatsApp,Efectivo
+157,2026-01-06,Cuidado Personal,Desodorante,6,19.88,119.28,Ricardo Torres,Miraflores,Mostrador,Tarjeta
+158,2026-01-06,Bebidas,Gaseosa Cola 1.5L,2,4.31,8.62,Luis Torres,José Luis Bustamante y Rivero,Mostrador,Efectivo
+159,2026-01-06,Abarrotes,Fideos Espagueti 500g,6,19.07,114.42,Pedro Vargas,José Luis Bustamante y Rivero,Mostrador,Plin
+160,2026-01-07,Panadería,Galleta Soda,8,10.15,81.2,Jorge Zegarra,Yanahuara,WhatsApp,Efectivo
+161,2026-01-07,Bebidas,Cerveza Lager 620ml,9,4.53,40.77,Andrés Vargas,Cerro Colorado,Delivery,Yape
+162,2026-01-08,Abarrotes,Azúcar Rubia 1kg,7,3.54,24.78,Miguel Vargas,Cerro Colorado,Mostrador,Tarjeta
+163,2026-01-09,Lácteos,Yogurt 1L,3,13.75,41.25,Sofía Chávez,José Luis Bustamante y Rivero,Delivery,Efectivo
+164,2026-01-13,Cuidado Personal,Desodorante,9,9.98,89.82,Raúl Mamani,Yanahuara,WhatsApp,Yape
+165,2026-01-14,Bebidas,Agua Mineral 625ml,13,10.01,130.13,María Flores,José Luis Bustamante y Rivero,Delivery,Yape
+166,2026-01-14,Abarrotes,Atún en Lata,14,13.54,189.56,José Huamán,José Luis Bustamante y Rivero,Delivery,Yape
+167,2026-01-15,Cuidado Personal,Pasta Dental,12,6.64,79.68,Lucía Chávez,Socabaya,Mostrador,Efectivo
+168,2026-01-15,Bebidas,Gaseosa Cola 1.5L,15,4.6,69.0,Ana Huamán,Yanahuara,Delivery,Tarjeta
+169,2026-01-15,Cuidado Personal,Desodorante,8,13.32,106.56,Miguel Huamán,Cayma,Mostrador,Efectivo
+170,2026-01-15,Panadería,Pan Francés (kg),9,7.72,69.48,Gabriela Rodríguez,Yanahuara,Mostrador,Efectivo
+171,2026-01-15,Panadería,Alfajor,7,12.48,87.36,Ricardo Vargas,Yanahuara,Mostrador,Efectivo
+172,2026-01-16,Cuidado Personal,Jabón de Tocador,9,5.16,46.44,Fernando Flores,Cerro Colorado,Mostrador,Plin
+173,2026-01-16,Limpieza,Papel Higiénico x4,14,13.59,190.26,Gabriela Rodríguez,Paucarpata,Mostrador,Efectivo
+174,2026-01-17,Panadería,Queque Inglés,10,5.74,57.4,Miguel Vargas,Cerro Colorado,Mostrador,Yape
+175,2026-01-17,Bebidas,Energizante 500ml,2,8.28,16.56,Andrés Chávez,Cercado,Mostrador,Efectivo
+176,2026-01-19,Panadería,Galleta Soda,3,11.71,35.13,Fernando Quispe,Paucarpata,Mostrador,Yape
+177,2026-01-21,Lácteos,Queso Fresco 500g,14,5.0,70.0,Carlos Rodríguez,Socabaya,Mostrador,Efectivo
+178,2026-01-21,Bebidas,Energizante 500ml,13,10.98,142.74,José Torres,José Luis Bustamante y Rivero,Delivery,Efectivo
+179,2026-01-23,Panadería,Queque Inglés,13,13.6,176.8,Carmen Rodríguez,Paucarpata,Mostrador,Plin
+180,2026-01-25,Abarrotes,Aceite Vegetal 1L,7,9.56,66.92,Pedro Chávez,Miraflores,Mostrador,Tarjeta
+181,2026-01-25,Abarrotes,Fideos Espagueti 500g,3,13.0,39.0,Raúl Quispe,Socabaya,Delivery,Efectivo
+182,2026-01-25,Cuidado Personal,Pasta Dental,6,8.3,49.8,Jorge Rodríguez,Socabaya,Mostrador,Efectivo
+183,2026-01-26,Panadería,Alfajor,6,17.24,103.44,Gabriela Chávez,José Luis Bustamante y Rivero,Delivery,Tarjeta
+184,2026-01-26,Lácteos,Yogurt 1L,6,7.52,45.12,Milagros Flores,Cerro Colorado,WhatsApp,Yape
+185,2026-01-27,Limpieza,Lejía 1L,14,12.13,169.82,Patricia Flores,Yanahuara,Mostrador,Plin
+186,2026-01-29,Lácteos,Mantequilla 200g,9,4.2,37.8,José Torres,José Luis Bustamante y Rivero,Mostrador,Efectivo
+187,2026-01-29,Lácteos,Yogurt 1L,15,12.94,194.1,José Condori,Miraflores,Mostrador,Efectivo
+188,2026-01-29,Panadería,Alfajor,2,14.55,29.1,Pedro Huamán,José Luis Bustamante y Rivero,Mostrador,Efectivo
+189,2026-01-30,Bebidas,Cerveza Lager 620ml,11,7.61,83.71,Gabriela Rodríguez,José Luis Bustamante y Rivero,Mostrador,Plin
+190,2026-01-30,Limpieza,Papel Higiénico x4,3,11.81,35.43,Carmen Huamán,Cerro Colorado,WhatsApp,Efectivo
+191,2026-01-31,Cuidado Personal,Jabón de Tocador,1,3.85,3.85,Andrés Rodríguez,Yanahuara,Mostrador,Yape
+192,2026-01-31,Bebidas,Gaseosa Cola 1.5L,5,11.38,56.9,Carlos Mamani,Miraflores,Mostrador,Yape
+193,2026-02-01,Cuidado Personal,Pasta Dental,4,6.68,26.72,Miguel Zegarra,Cerro Colorado,WhatsApp,Plin
+194,2026-02-01,Cuidado Personal,Pasta Dental,6,19.96,119.76,Carlos Condori,Miraflores,WhatsApp,Efectivo
+195,2026-02-02,Cuidado Personal,Desodorante,6,13.66,81.96,Gabriela Quispe,Cayma,Mostrador,Yape
+196,2026-02-03,Lácteos,Yogurt 1L,12,8.76,105.12,Ricardo Quispe,Cayma,Mostrador,Yape
+197,2026-02-03,Limpieza,Lejía 1L,11,13.29,146.19,Carlos Quispe,Cerro Colorado,Mostrador,Yape
+198,2026-02-03,Panadería,Alfajor,7,12.51,87.57,Ricardo Mamani,Cayma,Mostrador,Efectivo
+199,2026-02-03,Panadería,Galleta Soda,10,5.5,55.0,Jorge Mamani,Yanahuara,WhatsApp,Yape
+200,2026-02-03,Limpieza,Jabón de Barra,12,11.03,132.36,Raúl Huamán,José Luis Bustamante y Rivero,Mostrador,Plin
+201,2026-02-04,Bebidas,Gaseosa Cola 1.5L,14,5.67,79.38,Ana Condori,Cercado,Mostrador,Yape
+202,2026-02-05,Bebidas,Gaseosa Cola 1.5L,1,9.22,9.22,Andrés Torres,Cayma,Mostrador,Efectivo
+203,2026-02-05,Lácteos,Queso Fresco 500g,8,12.79,102.32,María Mamani,Miraflores,Mostrador,Tarjeta
+204,2026-02-07,Lácteos,Yogurt 1L,2,9.38,18.76,Miguel Flores,José Luis Bustamante y Rivero,WhatsApp,Tarjeta
+205,2026-02-07,Abarrotes,Atún en Lata,3,3.67,11.01,Ricardo Chávez,Cercado,Delivery,Yape
+206,2026-02-08,Abarrotes,Leche Evaporada,5,10.0,50.0,Fernando Rodríguez,José Luis Bustamante y Rivero,WhatsApp,Efectivo
+207,2026-02-08,Abarrotes,Menestra Frejol 1kg,11,5.61,61.71,Jorge Chávez,José Luis Bustamante y Rivero,Delivery,Plin
+208,2026-02-10,Bebidas,Jugo de Durazno 1L,12,6.72,80.64,Miguel Mamani,Miraflores,Mostrador,Yape
+209,2026-02-10,Abarrotes,Arroz Extra 5kg,5,7.61,38.05,Gabriela Zegarra,Paucarpata,Mostrador,Yape
+210,2026-02-11,Abarrotes,Fideos Espagueti 500g,11,14.3,157.3,Pedro Condori,Paucarpata,Delivery,Efectivo
+211,2026-02-11,Lácteos,Mantequilla 200g,13,10.18,132.34,Fernando Vargas,Socabaya,Mostrador,Yape
+212,2026-02-12,Lácteos,Mantequilla 200g,14,11.39,159.46,José Chávez,Yanahuara,Mostrador,Efectivo
+213,2026-02-14,Abarrotes,Atún en Lata,8,18.6,148.8,Luis Flores,Socabaya,WhatsApp,Efectivo
+214,2026-02-15,Cuidado Personal,Jabón de Tocador,10,16.74,167.4,Patricia Vargas,Miraflores,Delivery,Yape
+215,2026-02-15,Cuidado Personal,Desodorante,14,5.53,77.42,Patricia Chávez,José Luis Bustamante y Rivero,Mostrador,Yape
+216,2026-02-15,Bebidas,Cerveza Lager 620ml,1,4.39,4.39,Elena Flores,Socabaya,Mostrador,Plin
+217,2026-02-16,Lácteos,Mantequilla 200g,7,13.64,95.48,Jorge Condori,Miraflores,WhatsApp,Yape
+218,2026-02-17,Limpieza,Jabón de Barra,3,7.7,23.1,Elena Zegarra,Cercado,Delivery,Yape
+219,2026-02-17,Panadería,Pan Francés (kg),10,2.5,25.0,Sofía Rodríguez,Cercado,Delivery,Yape
+220,2026-02-18,Bebidas,Cerveza Lager 620ml,10,8.15,81.5,Pedro Torres,Cerro Colorado,Mostrador,Yape
+221,2026-02-19,Lácteos,Yogurt 1L,15,7.79,116.85,Elena Zegarra,José Luis Bustamante y Rivero,Mostrador,Plin
+222,2026-02-19,Lácteos,Yogurt 1L,12,5.58,66.96,María Rodríguez,Miraflores,Mostrador,Tarjeta
+223,2026-02-19,Bebidas,Energizante 500ml,4,2.22,8.88,Jorge Zegarra,Paucarpata,Delivery,Efectivo
+224,2026-02-19,Limpieza,Escoba de Paja,10,6.8,68.0,Luis Zegarra,Cayma,Mostrador,Yape
+225,2026-02-20,Cuidado Personal,Jabón de Tocador,2,8.6,17.2,Fernando Condori,Cerro Colorado,Delivery,Yape
+226,2026-02-21,Cuidado Personal,Desodorante,9,15.0,135.0,María Mamani,Cayma,WhatsApp,Yape
+227,2026-02-21,Bebidas,Energizante 500ml,1,7.66,7.66,Gabriela Chávez,Cayma,Mostrador,Tarjeta
+228,2026-02-21,Panadería,Alfajor,13,1.98,25.74,Carmen Zegarra,Yanahuara,Delivery,Efectivo
+229,2026-02-22,Lácteos,Yogurt 1L,15,7.94,119.1,María Mamani,Miraflores,Mostrador,Yape
+230,2026-02-22,Cuidado Personal,Shampoo 400ml,3,5.54,16.62,Elena Mamani,Paucarpata,Mostrador,Plin
+231,2026-02-23,Abarrotes,Atún en Lata,6,18.13,108.78,Jorge Flores,Miraflores,Delivery,Yape
+232,2026-02-24,Lácteos,Yogurt 1L,12,13.36,160.32,Raúl Vargas,Paucarpata,Delivery,Plin
+233,2026-02-24,Cuidado Personal,Shampoo 400ml,8,18.45,147.6,Jorge Chávez,Socabaya,Mostrador,Tarjeta
+234,2026-02-24,Panadería,Galleta Soda,6,12.37,74.22,Ricardo Vargas,Cerro Colorado,Delivery,Yape
+235,2026-02-24,Panadería,Queque Inglés,6,5.78,34.68,María Condori,José Luis Bustamante y Rivero,Delivery,Efectivo
+236,2026-02-25,Abarrotes,Fideos Espagueti 500g,7,19.89,139.23,Jorge Torres,Socabaya,Mostrador,Efectivo
+237,2026-02-25,Lácteos,Mantequilla 200g,1,10.32,10.32,Carmen Flores,Cerro Colorado,Mostrador,Yape
+238,2026-02-26,Limpieza,Jabón de Barra,4,7.59,30.36,Milagros Chávez,Socabaya,Mostrador,Yape
+239,2026-02-26,Bebidas,Jugo de Durazno 1L,8,9.42,75.36,Ricardo Zegarra,José Luis Bustamante y Rivero,WhatsApp,Yape
+240,2026-02-27,Bebidas,Energizante 500ml,1,10.26,10.26,Gabriela Flores,Miraflores,Mostrador,Efectivo
+241,2026-02-27,Lácteos,Mantequilla 200g,4,11.21,44.84,Patricia Flores,Miraflores,Mostrador,Yape
+242,2026-02-27,Bebidas,Agua Mineral 625ml,1,4.24,4.24,Raúl Torres,Cerro Colorado,Mostrador,Efectivo
+243,2026-03-01,Lácteos,Yogurt 1L,9,10.41,93.69,Raúl Flores,Yanahuara,Delivery,Plin
+244,2026-03-02,Bebidas,Agua Mineral 625ml,13,8.65,112.45,Rosa Torres,Miraflores,Mostrador,Yape
+245,2026-03-02,Abarrotes,Azúcar Rubia 1kg,4,4.74,18.96,José Vargas,Cercado,Mostrador,Efectivo
+246,2026-03-02,Abarrotes,Aceite Vegetal 1L,10,17.73,177.3,Fernando Chávez,Cercado,Delivery,Plin
+247,2026-03-04,Panadería,Galleta Soda,14,3.99,55.86,Luis Condori,Cercado,Delivery,Tarjeta
+248,2026-03-06,Lácteos,Queso Fresco 500g,13,12.91,167.83,Andrés Torres,Socabaya,WhatsApp,Plin
+249,2026-03-06,Panadería,Queque Inglés,10,11.37,113.7,Carlos Huamán,Paucarpata,Mostrador,Efectivo
+250,2026-03-06,Cuidado Personal,Pasta Dental,3,5.98,17.94,Fernando Zegarra,Paucarpata,Mostrador,Yape
+251,2026-03-08,Abarrotes,Atún en Lata,4,12.22,48.88,Gabriela Chávez,Paucarpata,Delivery,Yape
+252,2026-03-08,Limpieza,Lejía 1L,13,9.44,122.72,María Vargas,Cerro Colorado,Delivery,Efectivo
+253,2026-03-08,Bebidas,Agua Mineral 625ml,6,10.34,62.04,José Chávez,Cercado,Mostrador,Efectivo
+254,2026-03-10,Cuidado Personal,Pasta Dental,11,4.65,51.15,José Condori,Socabaya,Mostrador,Yape
+255,2026-03-10,Abarrotes,Aceite Vegetal 1L,4,17.06,68.24,Carlos Zegarra,José Luis Bustamante y Rivero,Mostrador,Yape
+256,2026-03-10,Abarrotes,Aceite Vegetal 1L,5,20.97,104.85,Patricia Zegarra,Paucarpata,Mostrador,Efectivo
+257,2026-03-11,Bebidas,Jugo de Durazno 1L,2,6.42,12.84,Elena Condori,Cercado,Mostrador,Efectivo
+258,2026-03-12,Panadería,Pan Francés (kg),7,17.31,121.17,Ricardo Flores,Miraflores,Mostrador,Yape
+259,2026-03-12,Bebidas,Energizante 500ml,13,5.2,67.6,Jorge Zegarra,Cerro Colorado,Delivery,Plin
+260,2026-03-13,Panadería,Alfajor,5,17.82,89.1,Gabriela Huamán,José Luis Bustamante y Rivero,Delivery,Plin
+261,2026-03-13,Panadería,Alfajor,5,13.66,68.3,Miguel Rodríguez,Socabaya,Delivery,Efectivo
+262,2026-03-13,Panadería,Pan Francés (kg),11,4.21,46.31,Milagros Quispe,Cercado,Delivery,Efectivo
+263,2026-03-13,Limpieza,Detergente 1kg,1,5.1,5.1,Milagros Vargas,Cayma,Mostrador,Tarjeta
+264,2026-03-14,Abarrotes,Aceite Vegetal 1L,5,11.91,59.55,Gabriela Rodríguez,Socabaya,WhatsApp,Efectivo
+265,2026-03-15,Abarrotes,Atún en Lata,6,13.57,81.42,Sofía Quispe,Miraflores,Mostrador,Tarjeta
+266,2026-03-15,Lácteos,Queso Fresco 500g,5,4.37,21.85,Jorge Condori,José Luis Bustamante y Rivero,WhatsApp,Efectivo
+267,2026-03-15,Panadería,Pan Francés (kg),3,1.68,5.04,Sofía Chávez,Miraflores,WhatsApp,Efectivo
+268,2026-03-16,Limpieza,Detergente 1kg,15,11.99,179.85,Raúl Huamán,Cercado,WhatsApp,Efectivo
+269,2026-03-17,Abarrotes,Leche Evaporada,12,5.62,67.44,Gabriela Huamán,Miraflores,Mostrador,Efectivo
+270,2026-03-17,Abarrotes,Menestra Frejol 1kg,15,6.42,96.3,Patricia Vargas,Paucarpata,Delivery,Efectivo
+271,2026-03-17,Bebidas,Jugo de Durazno 1L,2,9.23,18.46,Carmen Condori,Cercado,Mostrador,Efectivo
+272,2026-03-18,Lácteos,Yogurt 1L,10,4.43,44.3,Andrés Condori,Socabaya,Delivery,Efectivo
+273,2026-03-19,Lácteos,Yogurt 1L,6,4.82,28.92,Luis Chávez,Cerro Colorado,WhatsApp,Yape
+274,2026-03-20,Abarrotes,Aceite Vegetal 1L,4,16.12,64.48,Carlos Chávez,Miraflores,WhatsApp,Plin
+275,2026-03-20,Panadería,Alfajor,13,9.91,128.83,Jorge Huamán,Cayma,Mostrador,Yape
+276,2026-03-21,Limpieza,Lejía 1L,6,6.62,39.72,Miguel Mamani,Yanahuara,Mostrador,Efectivo
+277,2026-03-21,Lácteos,Mantequilla 200g,12,13.4,160.8,Jorge Chávez,Miraflores,Mostrador,Yape
+278,2026-03-21,Panadería,Galleta Soda,9,10.28,92.52,Sofía Mamani,Miraflores,WhatsApp,Efectivo
+279,2026-03-21,Bebidas,Energizante 500ml,7,3.47,24.29,Rosa Rodríguez,José Luis Bustamante y Rivero,Mostrador,Yape
+280,2026-03-21,Panadería,Pan Francés (kg),6,16.98,101.88,Fernando Rodríguez,José Luis Bustamante y Rivero,Delivery,Yape
+281,2026-03-22,Lácteos,Mantequilla 200g,1,14.0,14.0,Miguel Zegarra,Cercado,Delivery,Efectivo
+282,2026-03-22,Limpieza,Escoba de Paja,2,7.91,15.82,Miguel Zegarra,Miraflores,Delivery,Tarjeta
+283,2026-03-22,Lácteos,Queso Fresco 500g,10,9.98,99.8,Pedro Huamán,Cerro Colorado,WhatsApp,Tarjeta
+284,2026-03-23,Panadería,Pan Francés (kg),7,6.38,44.66,Fernando Flores,Socabaya,WhatsApp,Tarjeta
+285,2026-03-23,Cuidado Personal,Jabón de Tocador,5,5.07,25.35,Gabriela Torres,Miraflores,Delivery,Tarjeta
+286,2026-03-24,Limpieza,Escoba de Paja,14,14.25,199.5,Carlos Rodríguez,Cerro Colorado,Delivery,Efectivo
+287,2026-03-25,Panadería,Queque Inglés,1,10.4,10.4,José Zegarra,Socabaya,Delivery,Tarjeta
+288,2026-03-25,Abarrotes,Fideos Espagueti 500g,5,6.45,32.25,Andrés Condori,Cayma,Delivery,Tarjeta
+289,2026-03-25,Panadería,Galleta Soda,8,10.14,81.12,Pedro Condori,Socabaya,WhatsApp,Yape
+290,2026-03-25,Lácteos,Yogurt 1L,12,6.26,75.12,Rosa Quispe,Cayma,Mostrador,Yape
+291,2026-03-26,Lácteos,Queso Fresco 500g,8,5.24,41.92,Elena Torres,Cerro Colorado,Mostrador,Yape
+292,2026-03-26,Bebidas,Jugo de Durazno 1L,5,6.26,31.3,José Flores,Socabaya,Mostrador,Yape
+293,2026-03-26,Panadería,Queque Inglés,13,16.23,210.99,María Zegarra,Socabaya,Mostrador,Yape
+294,2026-03-27,Cuidado Personal,Pasta Dental,5,8.45,42.25,Jorge Vargas,José Luis Bustamante y Rivero,Mostrador,Yape
+295,2026-03-28,Panadería,Alfajor,15,13.97,209.55,María Zegarra,Miraflores,Mostrador,Tarjeta
+296,2026-03-28,Panadería,Queque Inglés,14,3.8,53.2,Carmen Zegarra,Miraflores,Mostrador,Plin
+297,2026-03-28,Limpieza,Escoba de Paja,5,2.22,11.1,Lucía Flores,Cayma,WhatsApp,Yape
+298,2026-03-29,Cuidado Personal,Pasta Dental,5,5.71,28.55,Carlos Torres,Cercado,WhatsApp,Efectivo
+299,2026-03-30,Limpieza,Jabón de Barra,12,4.69,56.28,Patricia Chávez,Socabaya,Mostrador,Tarjeta
+300,2026-03-30,Abarrotes,Atún en Lata,4,7.31,29.24,Rosa Zegarra,Cayma,Delivery,Yape

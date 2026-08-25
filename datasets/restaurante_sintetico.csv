@@ -1,0 +1,281 @@
+id_pedido,fecha,categoria,plato,cantidad,precio_unitario,total_soles,cliente,tipo_servicio,distrito,metodo_pago,propina_soles
+1,2025-10-01,Bebidas,Gaseosa Personal,4,4.54,18.16,Milagros Vargas,Local,Socabaya,Plin,2
+2,2025-10-01,Entradas,Ceviche Mixto,4,22.11,88.44,Elena Rodríguez,Local,Cerro Colorado,Yape,0
+3,2025-10-03,Bebidas,Chicha Morada 1/2L,4,6.99,27.96,Sofía Mamani,Delivery,Cayma,Yape,0
+4,2025-10-03,Entradas,Ceviche Mixto,3,26.53,79.59,Rosa Rodríguez,Local,Miraflores,Yape,2
+5,2025-10-04,Entradas,Ceviche Mixto,1,22.11,22.11,Milagros Mamani,Local,Cerro Colorado,Plin,0
+6,2025-10-05,Bebidas,Gaseosa Personal,1,6.17,6.17,Pedro Rodríguez,Local,Cercado,Yape,3
+7,2025-10-05,Platos de Fondo,Arroz con Pollo,1,21.62,21.62,Elena Vargas,Local,Socabaya,Tarjeta,2
+8,2025-10-06,Platos de Fondo,Arroz con Pollo,4,18.9,75.6,Milagros Torres,Delivery,Yanahuara,Tarjeta,0
+9,2025-10-06,Postres,Suspiro a la Limeña,4,8.45,33.8,Patricia Mamani,Local,Cerro Colorado,Efectivo,3
+10,2025-10-07,Bebidas,Gaseosa Personal,4,4.74,18.96,Miguel Zegarra,Delivery,José Luis Bustamante y Rivero,Plin,0
+11,2025-10-08,Bebidas,Chicha Morada 1/2L,2,6.13,12.26,José Quispe,Delivery,Socabaya,Yape,0
+12,2025-10-10,Bebidas,Cerveza Cusqueña,3,11.51,34.53,Milagros Mamani,Local,Cercado,Yape,0
+13,2025-10-11,Entradas,Ceviche Mixto,4,22.85,91.4,María Flores,Local,Cercado,Yape,0
+14,2025-10-11,Bebidas,Chicha Morada 1/2L,1,7.35,7.35,Fernando Rodríguez,Para llevar,Cercado,Yape,0
+15,2025-10-11,Entradas,Papa a la Huancaína,2,10.24,20.48,María Zegarra,Para llevar,Socabaya,Efectivo,5
+16,2025-10-12,Postres,Torta Tres Leches,2,10.21,20.42,Patricia Chávez,Local,Miraflores,Efectivo,5
+17,2025-10-12,Postres,Suspiro a la Limeña,2,11.61,23.22,José Rodríguez,Local,Yanahuara,Efectivo,0
+18,2025-10-13,Entradas,Papa a la Huancaína,4,13.78,55.12,Miguel Mamani,Local,Cerro Colorado,Yape,0
+19,2025-10-13,Platos de Fondo,Arroz con Pollo,1,20.61,20.61,Sofía Vargas,Delivery,Cayma,Efectivo,3
+20,2025-10-14,Platos de Fondo,Ají de Gallina,4,24.93,99.72,Luis Quispe,Local,Cerro Colorado,Yape,0
+21,2025-10-16,Postres,Mazamorra Morada,4,8.42,33.68,María Zegarra,Local,Paucarpata,Yape,0
+22,2025-10-16,Platos de Fondo,Rocoto Relleno,3,19.5,58.5,Ana Chávez,Local,Cayma,Efectivo,0
+23,2025-10-17,Postres,Suspiro a la Limeña,1,10.64,10.64,Patricia Condori,Delivery,Cerro Colorado,Efectivo,0
+24,2025-10-17,Postres,Suspiro a la Limeña,1,9.03,9.03,Milagros Chávez,Local,José Luis Bustamante y Rivero,Tarjeta,3
+25,2025-10-17,Entradas,Ceviche Mixto,4,30.91,123.64,Ricardo Quispe,Delivery,Yanahuara,Tarjeta,0
+26,2025-10-19,Bebidas,Chicha Morada 1/2L,4,6.95,27.8,Gabriela Mamani,Local,Cercado,Tarjeta,0
+27,2025-10-19,Bebidas,Chicha Morada 1/2L,2,6.28,12.56,Miguel Quispe,Delivery,Cerro Colorado,Efectivo,0
+28,2025-10-19,Bebidas,Chicha Morada 1/2L,4,7.65,30.6,Miguel Zegarra,Local,Cayma,Yape,5
+29,2025-10-19,Bebidas,Cerveza Cusqueña,4,12.87,51.48,Carlos Chávez,Delivery,José Luis Bustamante y Rivero,Plin,2
+30,2025-10-20,Platos de Fondo,Chicharrón de Chancho,4,26.76,107.04,Patricia Condori,Delivery,Paucarpata,Efectivo,0
+31,2025-10-22,Entradas,Papa a la Huancaína,3,14.0,42.0,Carlos Torres,Delivery,Paucarpata,Yape,0
+32,2025-10-22,Platos de Fondo,Chicharrón de Chancho,4,24.39,97.56,Patricia Huamán,Para llevar,Cercado,Yape,0
+33,2025-10-22,Platos de Fondo,Arroz con Pollo,4,18.08,72.32,Gabriela Rodríguez,Local,Miraflores,Efectivo,5
+34,2025-10-23,Entradas,Papa a la Huancaína,4,14.46,57.84,Lucía Quispe,Local,Cerro Colorado,Efectivo,3
+35,2025-10-23,Platos de Fondo,Arroz con Pollo,1,18.34,18.34,Ana Huamán,Local,Cayma,Efectivo,0
+36,2025-10-23,Bebidas,Chicha Morada 1/2L,1,7.16,7.16,Carmen Condori,Local,Miraflores,Efectivo,2
+37,2025-10-24,Entradas,Ceviche Mixto,3,31.79,95.37,Miguel Rodríguez,Local,Yanahuara,Yape,0
+38,2025-10-24,Entradas,Ceviche Mixto,2,29.14,58.28,Raúl Condori,Local,Cercado,Yape,0
+39,2025-10-24,Platos de Fondo,Ají de Gallina,1,22.74,22.74,Gabriela Condori,Delivery,Miraflores,Efectivo,5
+40,2025-10-26,Entradas,Causa Rellena,2,13.66,27.32,Andrés Vargas,Delivery,Cayma,Yape,3
+41,2025-10-26,Entradas,Ceviche Mixto,3,24.5,73.5,Raúl Flores,Para llevar,Yanahuara,Plin,0
+42,2025-10-27,Entradas,Ceviche Mixto,4,23.75,95.0,Miguel Huamán,Delivery,Cayma,Yape,5
+43,2025-10-28,Postres,Torta Tres Leches,3,10.77,32.31,María Mamani,Local,José Luis Bustamante y Rivero,Yape,0
+44,2025-10-28,Entradas,Papa a la Huancaína,4,14.54,58.16,José Condori,Delivery,Yanahuara,Plin,0
+45,2025-10-29,Platos de Fondo,Arroz con Pollo,4,20.19,80.76,Carlos Mamani,Local,Paucarpata,Yape,0
+46,2025-10-29,Bebidas,Chicha Morada 1/2L,2,6.49,12.98,Rosa Vargas,Delivery,Cayma,Yape,0
+47,2025-10-29,Bebidas,Chicha Morada 1/2L,3,6.54,19.62,Elena Chávez,Delivery,Miraflores,Yape,3
+48,2025-10-30,Bebidas,Cerveza Cusqueña,3,10.9,32.7,Patricia Vargas,Local,Cerro Colorado,Efectivo,0
+49,2025-10-30,Entradas,Papa a la Huancaína,4,12.81,51.24,Pedro Rodríguez,Para llevar,José Luis Bustamante y Rivero,Yape,0
+50,2025-10-31,Platos de Fondo,Rocoto Relleno,4,23.01,92.04,Miguel Huamán,Para llevar,Miraflores,Tarjeta,0
+51,2025-11-01,Postres,Suspiro a la Limeña,2,9.57,19.14,Milagros Chávez,Delivery,Cerro Colorado,Efectivo,2
+52,2025-11-01,Bebidas,Cerveza Cusqueña,1,12.3,12.3,Carmen Chávez,Delivery,José Luis Bustamante y Rivero,Plin,0
+53,2025-11-02,Platos de Fondo,Chicharrón de Chancho,4,20.86,83.44,Sofía Torres,Local,Socabaya,Yape,5
+54,2025-11-02,Platos de Fondo,Chicharrón de Chancho,2,27.55,55.1,Gabriela Zegarra,Delivery,Cercado,Yape,0
+55,2025-11-03,Postres,Torta Tres Leches,3,12.58,37.74,Patricia Huamán,Delivery,Cercado,Efectivo,0
+56,2025-11-03,Platos de Fondo,Chicharrón de Chancho,4,21.7,86.8,Rosa Huamán,Local,Paucarpata,Plin,0
+57,2025-11-03,Entradas,Causa Rellena,2,17.22,34.44,Patricia Quispe,Local,Paucarpata,Yape,5
+58,2025-11-03,Entradas,Papa a la Huancaína,2,11.21,22.42,Rosa Huamán,Local,Yanahuara,Yape,2
+59,2025-11-04,Bebidas,Gaseosa Personal,3,5.86,17.58,María Vargas,Local,Cerro Colorado,Tarjeta,0
+60,2025-11-04,Entradas,Papa a la Huancaína,1,14.0,14.0,Andrés Rodríguez,Delivery,Cayma,Yape,5
+61,2025-11-05,Entradas,Ceviche Mixto,3,29.84,89.52,Andrés Chávez,Delivery,Cercado,Plin,0
+62,2025-11-06,Platos de Fondo,Ají de Gallina,1,22.07,22.07,Andrés Condori,Para llevar,Yanahuara,Yape,5
+63,2025-11-06,Entradas,Causa Rellena,2,14.07,28.14,María Quispe,Local,Cercado,Plin,5
+64,2025-11-07,Bebidas,Cerveza Cusqueña,4,9.22,36.88,Pedro Quispe,Para llevar,Cerro Colorado,Yape,2
+65,2025-11-07,Platos de Fondo,Rocoto Relleno,2,23.17,46.34,Raúl Vargas,Delivery,Yanahuara,Tarjeta,0
+66,2025-11-07,Platos de Fondo,Lomo Saltado,1,28.2,28.2,Elena Chávez,Local,Yanahuara,Efectivo,5
+67,2025-11-08,Entradas,Ceviche Mixto,3,30.23,90.69,Milagros Huamán,Local,José Luis Bustamante y Rivero,Yape,3
+68,2025-11-10,Entradas,Ceviche Mixto,2,25.92,51.84,Carmen Torres,Local,Cercado,Yape,3
+69,2025-11-10,Entradas,Papa a la Huancaína,3,11.34,34.02,Raúl Quispe,Local,Yanahuara,Plin,3
+70,2025-11-10,Entradas,Papa a la Huancaína,2,13.99,27.98,Carmen Mamani,Para llevar,José Luis Bustamante y Rivero,Tarjeta,0
+71,2025-11-11,Postres,Mazamorra Morada,3,7.38,22.14,Luis Quispe,Local,Yanahuara,Yape,2
+72,2025-11-11,Platos de Fondo,Lomo Saltado,4,24.32,97.28,José Condori,Local,Cercado,Yape,3
+73,2025-11-11,Platos de Fondo,Lomo Saltado,4,22.32,89.28,Lucía Huamán,Delivery,Yanahuara,Yape,0
+74,2025-11-12,Bebidas,Cerveza Cusqueña,1,12.99,12.99,Pedro Huamán,Local,Socabaya,Efectivo,5
+75,2025-11-12,Platos de Fondo,Ají de Gallina,4,23.54,94.16,Milagros Zegarra,Para llevar,Cayma,Plin,3
+76,2025-11-12,Bebidas,Chicha Morada 1/2L,3,6.04,18.12,Carlos Quispe,Delivery,Cerro Colorado,Efectivo,3
+77,2025-11-13,Entradas,Ceviche Mixto,3,29.37,88.11,Luis Chávez,Local,Yanahuara,Tarjeta,0
+78,2025-11-15,Postres,Mazamorra Morada,2,8.81,17.62,María Chávez,Delivery,José Luis Bustamante y Rivero,Tarjeta,0
+79,2025-11-16,Platos de Fondo,Lomo Saltado,4,28.65,114.6,Miguel Condori,Local,Miraflores,Yape,3
+80,2025-11-16,Platos de Fondo,Lomo Saltado,2,24.1,48.2,Jorge Condori,Delivery,Paucarpata,Efectivo,3
+81,2025-11-16,Platos de Fondo,Arroz con Pollo,3,16.22,48.66,Fernando Flores,Delivery,Cerro Colorado,Plin,2
+82,2025-11-16,Bebidas,Cerveza Cusqueña,2,9.55,19.1,Andrés Huamán,Delivery,Paucarpata,Yape,0
+83,2025-11-16,Postres,Torta Tres Leches,3,9.46,28.38,Jorge Rodríguez,Delivery,Paucarpata,Tarjeta,0
+84,2025-11-18,Platos de Fondo,Arroz con Pollo,4,19.07,76.28,Sofía Torres,Para llevar,Miraflores,Tarjeta,3
+85,2025-11-18,Bebidas,Chicha Morada 1/2L,2,5.98,11.96,Miguel Mamani,Local,Cayma,Efectivo,0
+86,2025-11-18,Bebidas,Chicha Morada 1/2L,2,6.0,12.0,Andrés Rodríguez,Local,Miraflores,Efectivo,0
+87,2025-11-18,Bebidas,Cerveza Cusqueña,2,11.02,22.04,Lucía Flores,Local,Cayma,Yape,5
+88,2025-11-18,Platos de Fondo,Chicharrón de Chancho,2,23.92,47.84,José Rodríguez,Local,Yanahuara,Tarjeta,5
+89,2025-11-19,Bebidas,Cerveza Cusqueña,2,11.45,22.9,Carmen Torres,Delivery,Paucarpata,Efectivo,2
+90,2025-11-19,Bebidas,Gaseosa Personal,4,4.42,17.68,Carmen Mamani,Local,Cayma,Yape,0
+91,2025-11-19,Postres,Mazamorra Morada,3,6.17,18.51,Patricia Torres,Local,Paucarpata,Plin,0
+92,2025-11-19,Bebidas,Gaseosa Personal,2,4.57,9.14,Rosa Flores,Delivery,Cerro Colorado,Yape,3
+93,2025-11-19,Entradas,Papa a la Huancaína,4,12.72,50.88,Raúl Vargas,Delivery,Yanahuara,Yape,3
+94,2025-11-20,Platos de Fondo,Ají de Gallina,4,22.3,89.2,Patricia Flores,Delivery,Cercado,Yape,3
+95,2025-11-20,Platos de Fondo,Arroz con Pollo,3,18.61,55.83,Carlos Mamani,Local,Miraflores,Yape,0
+96,2025-11-21,Entradas,Causa Rellena,2,12.85,25.7,Andrés Zegarra,Delivery,Miraflores,Plin,0
+97,2025-11-21,Bebidas,Gaseosa Personal,2,5.95,11.9,Gabriela Chávez,Local,Cerro Colorado,Yape,2
+98,2025-11-21,Platos de Fondo,Chicharrón de Chancho,1,24.97,24.97,Raúl Mamani,Para llevar,José Luis Bustamante y Rivero,Efectivo,5
+99,2025-11-22,Bebidas,Gaseosa Personal,2,6.88,13.76,Lucía Quispe,Local,Cerro Colorado,Yape,2
+100,2025-11-23,Postres,Suspiro a la Limeña,2,8.27,16.54,Ricardo Flores,Local,Cercado,Efectivo,3
+101,2025-11-26,Entradas,Ceviche Mixto,4,22.5,90.0,José Rodríguez,Para llevar,Cerro Colorado,Yape,3
+102,2025-11-26,Entradas,Ceviche Mixto,3,23.43,70.29,José Flores,Delivery,Yanahuara,Yape,0
+103,2025-11-27,Entradas,Ceviche Mixto,4,28.1,112.4,Patricia Torres,Para llevar,Cercado,Tarjeta,0
+104,2025-11-28,Bebidas,Gaseosa Personal,1,4.66,4.66,Patricia Huamán,Local,Socabaya,Yape,3
+105,2025-11-28,Bebidas,Cerveza Cusqueña,1,9.45,9.45,Carlos Mamani,Local,Cercado,Tarjeta,0
+106,2025-11-28,Bebidas,Cerveza Cusqueña,2,11.26,22.52,Raúl Vargas,Delivery,Cerro Colorado,Tarjeta,5
+107,2025-11-28,Platos de Fondo,Arroz con Pollo,1,16.85,16.85,Ana Flores,Local,Miraflores,Efectivo,0
+108,2025-11-28,Entradas,Causa Rellena,3,16.25,48.75,Gabriela Vargas,Local,Cayma,Plin,3
+109,2025-11-29,Entradas,Causa Rellena,4,17.3,69.2,Ricardo Chávez,Local,Cerro Colorado,Efectivo,0
+110,2025-11-29,Entradas,Ceviche Mixto,3,29.72,89.16,Fernando Zegarra,Delivery,Cerro Colorado,Tarjeta,3
+111,2025-11-30,Entradas,Ceviche Mixto,1,23.7,23.7,Jorge Flores,Delivery,José Luis Bustamante y Rivero,Efectivo,2
+112,2025-11-30,Platos de Fondo,Ají de Gallina,4,22.69,90.76,Carmen Quispe,Delivery,Socabaya,Efectivo,5
+113,2025-12-01,Entradas,Causa Rellena,4,14.51,58.04,Rosa Rodríguez,Local,Cayma,Tarjeta,5
+114,2025-12-02,Platos de Fondo,Arroz con Pollo,1,18.38,18.38,Andrés Rodríguez,Local,Cayma,Plin,0
+115,2025-12-02,Postres,Suspiro a la Limeña,2,8.06,16.12,Luis Vargas,Local,Yanahuara,Tarjeta,0
+116,2025-12-03,Platos de Fondo,Chicharrón de Chancho,3,20.98,62.94,Jorge Quispe,Para llevar,Cercado,Plin,0
+117,2025-12-03,Bebidas,Cerveza Cusqueña,4,12.91,51.64,Fernando Torres,Delivery,Paucarpata,Plin,0
+118,2025-12-04,Platos de Fondo,Arroz con Pollo,3,20.82,62.46,José Quispe,Local,Paucarpata,Yape,0
+119,2025-12-04,Platos de Fondo,Arroz con Pollo,4,18.05,72.2,Gabriela Quispe,Delivery,Cerro Colorado,Yape,2
+120,2025-12-05,Bebidas,Chicha Morada 1/2L,2,5.52,11.04,Sofía Quispe,Para llevar,Cercado,Plin,0
+121,2025-12-06,Bebidas,Gaseosa Personal,3,5.12,15.36,Jorge Vargas,Local,Paucarpata,Efectivo,0
+122,2025-12-06,Platos de Fondo,Arroz con Pollo,3,18.02,54.06,María Chávez,Local,Cerro Colorado,Efectivo,0
+123,2025-12-06,Postres,Mazamorra Morada,2,8.83,17.66,Milagros Vargas,Delivery,José Luis Bustamante y Rivero,Yape,2
+124,2025-12-10,Bebidas,Chicha Morada 1/2L,3,7.69,23.07,Ricardo Flores,Local,Socabaya,Efectivo,0
+125,2025-12-11,Bebidas,Cerveza Cusqueña,1,12.96,12.96,Patricia Condori,Local,José Luis Bustamante y Rivero,Yape,5
+126,2025-12-11,Entradas,Causa Rellena,3,17.98,53.94,Pedro Huamán,Local,Paucarpata,Yape,0
+127,2025-12-11,Postres,Mazamorra Morada,2,6.78,13.56,Lucía Mamani,Para llevar,Yanahuara,Efectivo,0
+128,2025-12-12,Platos de Fondo,Ají de Gallina,4,20.9,83.6,Elena Condori,Delivery,Cerro Colorado,Yape,0
+129,2025-12-13,Platos de Fondo,Chicharrón de Chancho,3,25.67,77.01,Ricardo Vargas,Local,Cayma,Tarjeta,3
+130,2025-12-13,Entradas,Papa a la Huancaína,4,13.46,53.84,Sofía Condori,Local,Miraflores,Yape,0
+131,2025-12-14,Postres,Suspiro a la Limeña,2,10.85,21.7,Miguel Chávez,Local,Miraflores,Tarjeta,3
+132,2025-12-14,Bebidas,Gaseosa Personal,4,5.71,22.84,Ana Rodríguez,Local,Cercado,Yape,2
+133,2025-12-15,Bebidas,Cerveza Cusqueña,4,10.87,43.48,Gabriela Flores,Delivery,Socabaya,Yape,0
+134,2025-12-15,Platos de Fondo,Chicharrón de Chancho,1,24.09,24.09,Lucía Zegarra,Local,Paucarpata,Plin,5
+135,2025-12-16,Entradas,Papa a la Huancaína,3,14.62,43.86,María Zegarra,Para llevar,Cayma,Efectivo,0
+136,2025-12-17,Platos de Fondo,Lomo Saltado,1,29.17,29.17,Jorge Mamani,Delivery,Socabaya,Tarjeta,0
+137,2025-12-19,Postres,Torta Tres Leches,4,10.73,42.92,María Flores,Local,Socabaya,Tarjeta,2
+138,2025-12-19,Entradas,Causa Rellena,4,17.82,71.28,Jorge Huamán,Local,Cerro Colorado,Plin,0
+139,2025-12-19,Platos de Fondo,Chicharrón de Chancho,3,26.15,78.45,Lucía Mamani,Local,Socabaya,Efectivo,3
+140,2025-12-19,Platos de Fondo,Rocoto Relleno,2,19.01,38.02,Miguel Rodríguez,Delivery,Cercado,Efectivo,5
+141,2025-12-20,Entradas,Causa Rellena,2,12.49,24.98,Andrés Mamani,Local,Miraflores,Plin,0
+142,2025-12-20,Platos de Fondo,Ají de Gallina,1,21.18,21.18,Miguel Mamani,Para llevar,Paucarpata,Plin,5
+143,2025-12-22,Postres,Suspiro a la Limeña,1,8.64,8.64,Ricardo Zegarra,Local,Cerro Colorado,Plin,0
+144,2025-12-26,Entradas,Papa a la Huancaína,1,12.27,12.27,Gabriela Torres,Para llevar,Cerro Colorado,Yape,0
+145,2025-12-28,Postres,Torta Tres Leches,3,12.49,37.47,Jorge Vargas,Delivery,José Luis Bustamante y Rivero,Efectivo,5
+146,2025-12-28,Postres,Mazamorra Morada,1,7.56,7.56,Pedro Condori,Delivery,Socabaya,Efectivo,2
+147,2025-12-28,Entradas,Causa Rellena,3,13.26,39.78,Rosa Torres,Delivery,Miraflores,Tarjeta,3
+148,2025-12-29,Entradas,Ceviche Mixto,3,25.4,76.2,Milagros Vargas,Delivery,Socabaya,Efectivo,0
+149,2025-12-29,Platos de Fondo,Rocoto Relleno,1,21.64,21.64,Ricardo Quispe,Delivery,Socabaya,Yape,0
+150,2025-12-30,Platos de Fondo,Ají de Gallina,4,20.36,81.44,Luis Huamán,Delivery,Cerro Colorado,Plin,3
+151,2026-01-01,Entradas,Papa a la Huancaína,3,12.87,38.61,Luis Rodríguez,Delivery,Paucarpata,Efectivo,0
+152,2026-01-01,Postres,Torta Tres Leches,1,9.72,9.72,María Quispe,Delivery,José Luis Bustamante y Rivero,Plin,0
+153,2026-01-02,Platos de Fondo,Arroz con Pollo,4,16.02,64.08,Pedro Rodríguez,Local,Cercado,Tarjeta,0
+154,2026-01-03,Entradas,Causa Rellena,3,13.31,39.93,Pedro Flores,Local,Cerro Colorado,Efectivo,5
+155,2026-01-03,Postres,Mazamorra Morada,3,6.79,20.37,Raúl Flores,Local,Cayma,Yape,0
+156,2026-01-04,Platos de Fondo,Rocoto Relleno,2,23.58,47.16,Andrés Flores,Local,Cerro Colorado,Plin,5
+157,2026-01-04,Platos de Fondo,Lomo Saltado,3,25.27,75.81,Ana Zegarra,Local,Paucarpata,Efectivo,2
+158,2026-01-04,Postres,Torta Tres Leches,2,9.87,19.74,María Quispe,Delivery,Miraflores,Efectivo,0
+159,2026-01-05,Bebidas,Cerveza Cusqueña,2,10.66,21.32,Pedro Mamani,Delivery,Cercado,Yape,0
+160,2026-01-06,Platos de Fondo,Arroz con Pollo,2,16.01,32.02,Rosa Vargas,Local,Paucarpata,Efectivo,0
+161,2026-01-07,Entradas,Papa a la Huancaína,4,14.77,59.08,Miguel Torres,Delivery,Yanahuara,Tarjeta,0
+162,2026-01-08,Entradas,Papa a la Huancaína,3,11.86,35.58,Carlos Chávez,Local,Yanahuara,Yape,0
+163,2026-01-08,Entradas,Papa a la Huancaína,3,12.77,38.31,Jorge Vargas,Local,Paucarpata,Yape,0
+164,2026-01-09,Platos de Fondo,Rocoto Relleno,3,22.74,68.22,Milagros Zegarra,Local,Yanahuara,Efectivo,0
+165,2026-01-10,Postres,Mazamorra Morada,3,6.26,18.78,Ricardo Torres,Delivery,Cayma,Plin,0
+166,2026-01-10,Postres,Suspiro a la Limeña,4,8.41,33.64,Gabriela Flores,Delivery,Cayma,Plin,2
+167,2026-01-10,Entradas,Causa Rellena,2,14.52,29.04,Ricardo Quispe,Delivery,Cercado,Efectivo,5
+168,2026-01-12,Bebidas,Cerveza Cusqueña,2,10.56,21.12,Jorge Quispe,Local,Yanahuara,Yape,0
+169,2026-01-12,Platos de Fondo,Ají de Gallina,3,20.47,61.41,Fernando Zegarra,Local,Socabaya,Yape,0
+170,2026-01-14,Platos de Fondo,Lomo Saltado,1,29.47,29.47,Ricardo Zegarra,Delivery,Cerro Colorado,Yape,3
+171,2026-01-14,Bebidas,Cerveza Cusqueña,2,12.55,25.1,Fernando Torres,Delivery,Paucarpata,Yape,0
+172,2026-01-15,Bebidas,Gaseosa Personal,3,6.0,18.0,José Condori,Delivery,José Luis Bustamante y Rivero,Yape,0
+173,2026-01-15,Postres,Torta Tres Leches,2,9.14,18.28,Luis Chávez,Local,José Luis Bustamante y Rivero,Yape,3
+174,2026-01-15,Bebidas,Cerveza Cusqueña,2,11.52,23.04,Patricia Torres,Delivery,Socabaya,Tarjeta,3
+175,2026-01-16,Postres,Torta Tres Leches,1,9.47,9.47,Ana Chávez,Local,Socabaya,Yape,5
+176,2026-01-16,Platos de Fondo,Chicharrón de Chancho,1,25.57,25.57,Sofía Torres,Local,Cerro Colorado,Plin,3
+177,2026-01-16,Entradas,Causa Rellena,1,14.51,14.51,Sofía Zegarra,Local,Paucarpata,Yape,2
+178,2026-01-16,Entradas,Papa a la Huancaína,1,14.12,14.12,Raúl Torres,Local,Cercado,Plin,3
+179,2026-01-17,Platos de Fondo,Arroz con Pollo,1,18.09,18.09,Ricardo Chávez,Delivery,Socabaya,Yape,5
+180,2026-01-18,Bebidas,Cerveza Cusqueña,4,11.75,47.0,Ana Vargas,Local,Cerro Colorado,Yape,5
+181,2026-01-19,Entradas,Ceviche Mixto,2,31.08,62.16,Raúl Zegarra,Delivery,Miraflores,Plin,5
+182,2026-01-20,Bebidas,Cerveza Cusqueña,3,11.15,33.45,Andrés Rodríguez,Delivery,Miraflores,Yape,0
+183,2026-01-21,Platos de Fondo,Chicharrón de Chancho,3,21.36,64.08,Miguel Zegarra,Local,José Luis Bustamante y Rivero,Yape,5
+184,2026-01-21,Platos de Fondo,Ají de Gallina,4,21.41,85.64,Milagros Zegarra,Local,Cayma,Efectivo,0
+185,2026-01-22,Postres,Suspiro a la Limeña,4,8.49,33.96,Pedro Mamani,Delivery,Miraflores,Efectivo,5
+186,2026-01-23,Postres,Torta Tres Leches,4,9.32,37.28,Fernando Rodríguez,Local,Yanahuara,Plin,3
+187,2026-01-24,Platos de Fondo,Arroz con Pollo,1,18.26,18.26,Gabriela Quispe,Delivery,Paucarpata,Yape,0
+188,2026-01-26,Postres,Suspiro a la Limeña,2,8.53,17.06,Milagros Huamán,Delivery,Cayma,Plin,0
+189,2026-01-26,Entradas,Causa Rellena,1,16.0,16.0,Ana Mamani,Delivery,Cercado,Yape,0
+190,2026-01-27,Postres,Suspiro a la Limeña,2,10.39,20.78,Fernando Huamán,Local,Cerro Colorado,Efectivo,2
+191,2026-01-28,Platos de Fondo,Lomo Saltado,2,26.73,53.46,Luis Zegarra,Delivery,Socabaya,Plin,0
+192,2026-01-28,Platos de Fondo,Arroz con Pollo,1,20.07,20.07,Jorge Condori,Delivery,Cercado,Plin,2
+193,2026-01-30,Postres,Suspiro a la Limeña,3,9.46,28.38,María Torres,Local,Miraflores,Efectivo,0
+194,2026-01-30,Bebidas,Chicha Morada 1/2L,4,6.62,26.48,Andrés Quispe,Delivery,José Luis Bustamante y Rivero,Yape,2
+195,2026-01-30,Entradas,Causa Rellena,2,16.93,33.86,Milagros Quispe,Delivery,Miraflores,Yape,5
+196,2026-01-31,Platos de Fondo,Arroz con Pollo,4,19.05,76.2,Andrés Huamán,Delivery,Cerro Colorado,Tarjeta,0
+197,2026-01-31,Bebidas,Chicha Morada 1/2L,3,6.88,20.64,Gabriela Quispe,Local,Miraflores,Plin,2
+198,2026-02-01,Postres,Suspiro a la Limeña,3,9.82,29.46,Carlos Flores,Para llevar,Cercado,Yape,5
+199,2026-02-01,Bebidas,Cerveza Cusqueña,4,12.81,51.24,Luis Condori,Para llevar,Cercado,Plin,0
+200,2026-02-01,Entradas,Papa a la Huancaína,2,12.44,24.88,José Quispe,Local,Miraflores,Plin,0
+201,2026-02-02,Bebidas,Chicha Morada 1/2L,3,5.69,17.07,Fernando Quispe,Local,Socabaya,Plin,2
+202,2026-02-02,Platos de Fondo,Chicharrón de Chancho,3,23.19,69.57,María Huamán,Local,Yanahuara,Yape,0
+203,2026-02-03,Entradas,Causa Rellena,1,13.16,13.16,Elena Flores,Delivery,Paucarpata,Efectivo,0
+204,2026-02-03,Entradas,Causa Rellena,3,14.94,44.82,Ana Vargas,Delivery,Cerro Colorado,Yape,0
+205,2026-02-03,Platos de Fondo,Ají de Gallina,3,21.9,65.7,Miguel Condori,Para llevar,Paucarpata,Efectivo,0
+206,2026-02-04,Platos de Fondo,Rocoto Relleno,4,22.59,90.36,Luis Condori,Delivery,Yanahuara,Efectivo,5
+207,2026-02-04,Bebidas,Gaseosa Personal,2,4.74,9.48,Sofía Mamani,Local,Socabaya,Plin,0
+208,2026-02-04,Entradas,Papa a la Huancaína,1,14.77,14.77,Ricardo Rodríguez,Local,Yanahuara,Efectivo,0
+209,2026-02-04,Platos de Fondo,Lomo Saltado,3,22.98,68.94,Raúl Rodríguez,Delivery,Cayma,Efectivo,2
+210,2026-02-05,Entradas,Ceviche Mixto,1,28.19,28.19,Gabriela Torres,Delivery,Socabaya,Yape,2
+211,2026-02-05,Entradas,Ceviche Mixto,1,23.97,23.97,Gabriela Zegarra,Local,Yanahuara,Yape,2
+212,2026-02-06,Platos de Fondo,Lomo Saltado,3,23.7,71.1,Carmen Zegarra,Local,Miraflores,Plin,0
+213,2026-02-06,Bebidas,Gaseosa Personal,4,6.48,25.92,Luis Rodríguez,Local,Cercado,Tarjeta,0
+214,2026-02-07,Postres,Mazamorra Morada,2,8.73,17.46,Raúl Quispe,Delivery,Paucarpata,Efectivo,0
+215,2026-02-08,Entradas,Causa Rellena,2,15.11,30.22,Carlos Quispe,Local,Yanahuara,Tarjeta,2
+216,2026-02-10,Bebidas,Cerveza Cusqueña,1,10.38,10.38,Milagros Quispe,Local,Paucarpata,Tarjeta,3
+217,2026-02-12,Bebidas,Cerveza Cusqueña,2,10.77,21.54,Elena Flores,Local,Cercado,Tarjeta,0
+218,2026-02-13,Entradas,Causa Rellena,4,17.58,70.32,Ricardo Vargas,Local,Cayma,Efectivo,0
+219,2026-02-13,Bebidas,Chicha Morada 1/2L,4,7.08,28.32,Rosa Vargas,Delivery,Cayma,Yape,0
+220,2026-02-14,Bebidas,Gaseosa Personal,1,5.57,5.57,Carmen Torres,Delivery,Yanahuara,Efectivo,3
+221,2026-02-14,Entradas,Causa Rellena,3,13.2,39.6,Rosa Torres,Local,Paucarpata,Efectivo,0
+222,2026-02-15,Postres,Torta Tres Leches,4,10.2,40.8,Elena Flores,Local,Miraflores,Yape,0
+223,2026-02-17,Postres,Suspiro a la Limeña,4,10.63,42.52,Fernando Rodríguez,Local,Paucarpata,Tarjeta,0
+224,2026-02-19,Bebidas,Cerveza Cusqueña,1,10.06,10.06,Lucía Rodríguez,Para llevar,Cerro Colorado,Yape,0
+225,2026-02-20,Postres,Suspiro a la Limeña,2,9.89,19.78,José Vargas,Local,Yanahuara,Plin,0
+226,2026-02-21,Postres,Torta Tres Leches,1,9.22,9.22,Sofía Zegarra,Delivery,Socabaya,Yape,3
+227,2026-02-21,Entradas,Papa a la Huancaína,2,13.93,27.86,Miguel Condori,Local,Cercado,Yape,2
+228,2026-02-22,Postres,Suspiro a la Limeña,1,9.03,9.03,Carmen Mamani,Para llevar,Miraflores,Efectivo,0
+229,2026-02-22,Postres,Suspiro a la Limeña,3,8.99,26.97,Sofía Quispe,Local,José Luis Bustamante y Rivero,Yape,0
+230,2026-02-22,Postres,Suspiro a la Limeña,3,10.86,32.58,Pedro Torres,Delivery,Cercado,Yape,0
+231,2026-02-22,Entradas,Ceviche Mixto,3,31.8,95.4,Miguel Mamani,Delivery,Miraflores,Yape,3
+232,2026-02-22,Postres,Torta Tres Leches,1,10.77,10.77,Sofía Zegarra,Local,Cayma,Yape,3
+233,2026-02-23,Bebidas,Chicha Morada 1/2L,1,5.12,5.12,Fernando Quispe,Para llevar,Socabaya,Yape,5
+234,2026-02-24,Entradas,Papa a la Huancaína,4,14.81,59.24,Luis Torres,Delivery,Cerro Colorado,Tarjeta,3
+235,2026-02-25,Postres,Mazamorra Morada,1,6.95,6.95,Ricardo Vargas,Delivery,Yanahuara,Tarjeta,0
+236,2026-02-26,Postres,Mazamorra Morada,1,6.44,6.44,Sofía Rodríguez,Delivery,Miraflores,Yape,0
+237,2026-02-27,Entradas,Papa a la Huancaína,3,11.55,34.65,Pedro Quispe,Delivery,Paucarpata,Efectivo,3
+238,2026-02-27,Entradas,Papa a la Huancaína,1,14.3,14.3,Rosa Chávez,Local,Miraflores,Efectivo,0
+239,2026-02-28,Entradas,Papa a la Huancaína,1,10.72,10.72,José Torres,Local,Cerro Colorado,Yape,0
+240,2026-02-28,Bebidas,Cerveza Cusqueña,4,12.34,49.36,Miguel Rodríguez,Para llevar,Cerro Colorado,Tarjeta,0
+241,2026-03-02,Postres,Suspiro a la Limeña,2,8.09,16.18,Luis Torres,Local,Cercado,Efectivo,2
+242,2026-03-04,Postres,Mazamorra Morada,4,7.79,31.16,Andrés Quispe,Local,Cercado,Plin,0
+243,2026-03-04,Bebidas,Chicha Morada 1/2L,4,5.91,23.64,Miguel Vargas,Para llevar,Cayma,Efectivo,2
+244,2026-03-04,Bebidas,Chicha Morada 1/2L,3,6.65,19.95,Carlos Quispe,Para llevar,Paucarpata,Efectivo,0
+245,2026-03-05,Postres,Torta Tres Leches,2,12.9,25.8,Milagros Mamani,Delivery,Cercado,Plin,0
+246,2026-03-06,Bebidas,Chicha Morada 1/2L,4,6.07,24.28,Carlos Vargas,Local,Cerro Colorado,Efectivo,0
+247,2026-03-06,Postres,Torta Tres Leches,2,9.82,19.64,Jorge Zegarra,Local,Cercado,Efectivo,5
+248,2026-03-06,Postres,Torta Tres Leches,2,12.49,24.98,Andrés Mamani,Local,Paucarpata,Yape,0
+249,2026-03-07,Platos de Fondo,Rocoto Relleno,1,23.69,23.69,María Mamani,Para llevar,Miraflores,Efectivo,0
+250,2026-03-08,Entradas,Causa Rellena,2,12.85,25.7,Carlos Rodríguez,Local,Socabaya,Plin,0
+251,2026-03-08,Bebidas,Cerveza Cusqueña,4,12.41,49.64,María Torres,Local,Cayma,Yape,5
+252,2026-03-08,Postres,Mazamorra Morada,1,7.32,7.32,Carmen Huamán,Local,Yanahuara,Tarjeta,0
+253,2026-03-09,Bebidas,Gaseosa Personal,4,5.45,21.8,Rosa Chávez,Local,Cerro Colorado,Tarjeta,0
+254,2026-03-10,Entradas,Papa a la Huancaína,4,12.75,51.0,Elena Torres,Local,Paucarpata,Yape,5
+255,2026-03-10,Postres,Suspiro a la Limeña,4,11.37,45.48,Rosa Vargas,Para llevar,José Luis Bustamante y Rivero,Plin,2
+256,2026-03-10,Postres,Suspiro a la Limeña,4,9.41,37.64,Carlos Flores,Local,Cerro Colorado,Tarjeta,5
+257,2026-03-11,Bebidas,Cerveza Cusqueña,2,10.52,21.04,Gabriela Vargas,Local,Cercado,Tarjeta,2
+258,2026-03-11,Entradas,Ceviche Mixto,1,30.25,30.25,Elena Vargas,Local,Cayma,Plin,5
+259,2026-03-11,Postres,Torta Tres Leches,2,11.0,22.0,Elena Vargas,Local,Cerro Colorado,Yape,2
+260,2026-03-11,Entradas,Ceviche Mixto,4,24.69,98.76,Luis Torres,Para llevar,Cercado,Yape,3
+261,2026-03-13,Platos de Fondo,Arroz con Pollo,1,21.02,21.02,Raúl Vargas,Delivery,Socabaya,Efectivo,0
+262,2026-03-14,Bebidas,Chicha Morada 1/2L,2,7.82,15.64,Sofía Flores,Local,Yanahuara,Tarjeta,0
+263,2026-03-14,Bebidas,Gaseosa Personal,4,4.36,17.44,Ana Mamani,Local,Socabaya,Yape,2
+264,2026-03-14,Bebidas,Chicha Morada 1/2L,3,7.76,23.28,Elena Zegarra,Para llevar,Cerro Colorado,Plin,0
+265,2026-03-15,Bebidas,Cerveza Cusqueña,3,10.52,31.56,Sofía Chávez,Local,Yanahuara,Yape,0
+266,2026-03-16,Platos de Fondo,Rocoto Relleno,2,18.13,36.26,Carlos Rodríguez,Delivery,Yanahuara,Yape,0
+267,2026-03-16,Bebidas,Gaseosa Personal,3,4.18,12.54,Milagros Chávez,Para llevar,Cercado,Plin,3
+268,2026-03-17,Bebidas,Chicha Morada 1/2L,1,7.5,7.5,Elena Quispe,Para llevar,Cercado,Tarjeta,5
+269,2026-03-20,Entradas,Papa a la Huancaína,4,10.81,43.24,Carmen Flores,Delivery,Miraflores,Yape,0
+270,2026-03-21,Entradas,Ceviche Mixto,4,30.71,122.84,Elena Zegarra,Local,Cerro Colorado,Efectivo,0
+271,2026-03-23,Bebidas,Chicha Morada 1/2L,4,7.55,30.2,Miguel Torres,Local,Socabaya,Plin,0
+272,2026-03-24,Entradas,Ceviche Mixto,3,27.6,82.8,Ana Mamani,Delivery,Paucarpata,Yape,3
+273,2026-03-24,Bebidas,Cerveza Cusqueña,4,12.95,51.8,Fernando Huamán,Local,Yanahuara,Efectivo,5
+274,2026-03-24,Bebidas,Chicha Morada 1/2L,1,6.37,6.37,Gabriela Torres,Local,Miraflores,Efectivo,5
+275,2026-03-27,Bebidas,Cerveza Cusqueña,3,10.91,32.73,Ana Rodríguez,Local,José Luis Bustamante y Rivero,Efectivo,3
+276,2026-03-27,Platos de Fondo,Lomo Saltado,3,28.19,84.57,Luis Mamani,Local,Socabaya,Yape,0
+277,2026-03-28,Bebidas,Gaseosa Personal,2,6.38,12.76,Carmen Mamani,Delivery,Socabaya,Tarjeta,5
+278,2026-03-29,Bebidas,Gaseosa Personal,1,4.18,4.18,Elena Zegarra,Para llevar,Socabaya,Efectivo,2
+279,2026-03-30,Platos de Fondo,Rocoto Relleno,2,19.6,39.2,Milagros Flores,Delivery,Paucarpata,Plin,3
+280,2026-03-31,Bebidas,Cerveza Cusqueña,3,9.53,28.59,Luis Zegarra,Delivery,José Luis Bustamante y Rivero,Yape,0

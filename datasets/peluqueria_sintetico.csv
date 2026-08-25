@@ -1,0 +1,251 @@
+id_cita,fecha,categoria,servicio,duracion_min,precio_soles,cliente,estilista,distrito,metodo_pago,cliente_frecuente
+1,2025-10-01,Color,Retoque de Raíz,47,73.24,Patricia Quispe,Jhon,José Luis Bustamante y Rivero,Tarjeta,No
+2,2025-10-04,Tratamiento,Botox Capilar,103,109.69,José Rodríguez,Deysi,Cerro Colorado,Yape,No
+3,2025-10-05,Color,Tinte Completo,123,131.52,Ricardo Huamán,Katherine,Cerro Colorado,Efectivo,No
+4,2025-10-06,Tratamiento,Botox Capilar,89,138.68,Carmen Vargas,Deysi,Cercado,Yape,No
+5,2025-10-06,Color,Retoque de Raíz,47,90.08,José Quispe,Katherine,Miraflores,Plin,Sí
+6,2025-10-08,Manicure/Pedicure,Uñas Acrílicas,67,85.08,Miguel Quispe,Milagros,Miraflores,Efectivo,Sí
+7,2025-10-08,Manicure/Pedicure,Uñas Acrílicas,70,81.9,Pedro Huamán,Jhon,Cayma,Tarjeta,No
+8,2025-10-09,Color,Retoque de Raíz,59,84.28,Pedro Vargas,Katherine,Cercado,Tarjeta,No
+9,2025-10-09,Manicure/Pedicure,Pedicure Spa,42,30.38,Jorge Vargas,Deysi,Socabaya,Tarjeta,Sí
+10,2025-10-13,Tratamiento,Keratina,103,241.57,Fernando Vargas,Katherine,Cerro Colorado,Tarjeta,No
+11,2025-10-13,Color,Mechas/Balayage,127,205.81,Luis Mamani,Deysi,Socabaya,Efectivo,No
+12,2025-10-14,Color,Tinte Completo,150,81.06,Patricia Zegarra,Katherine,Paucarpata,Efectivo,Sí
+13,2025-10-14,Manicure/Pedicure,Manicure Clásico,39,22.59,Ricardo Zegarra,Katherine,Miraflores,Yape,No
+14,2025-10-15,Manicure/Pedicure,Uñas Acrílicas,87,76.98,Luis Quispe,Katherine,Socabaya,Efectivo,Sí
+15,2025-10-15,Color,Retoque de Raíz,55,65.41,Ana Huamán,Jhon,Yanahuara,Efectivo,No
+16,2025-10-15,Tratamiento,Hidratación Profunda,49,56.04,Milagros Chávez,Fiorella,Cerro Colorado,Efectivo,No
+17,2025-10-17,Tratamiento,Hidratación Profunda,51,66.94,Gabriela Mamani,Jhon,Yanahuara,Efectivo,Sí
+18,2025-10-18,Corte,Corte Niño,23,13.89,Lucía Zegarra,Milagros,Cercado,Efectivo,No
+19,2025-10-18,Corte,Corte Dama,49,25.55,Patricia Quispe,Katherine,Socabaya,Yape,Sí
+20,2025-10-18,Corte,Corte Niño,23,15.52,Patricia Vargas,Jhon,Cercado,Tarjeta,No
+21,2025-10-19,Tratamiento,Keratina,111,236.53,Rosa Vargas,Jhon,Miraflores,Yape,No
+22,2025-10-20,Corte,Corte Niño,22,14.12,Sofía Huamán,Katherine,Cayma,Efectivo,Sí
+23,2025-10-21,Tratamiento,Keratina,127,269.76,Raúl Flores,Milagros,José Luis Bustamante y Rivero,Tarjeta,Sí
+24,2025-10-21,Tratamiento,Keratina,126,196.77,Sofía Quispe,Deysi,Cayma,Efectivo,No
+25,2025-10-22,Tratamiento,Keratina,118,232.55,Luis Huamán,Deysi,José Luis Bustamante y Rivero,Efectivo,Sí
+26,2025-10-23,Tratamiento,Keratina,108,256.97,Pedro Quispe,Jhon,Paucarpata,Efectivo,No
+27,2025-10-23,Manicure/Pedicure,Uñas Acrílicas,70,61.3,Miguel Flores,Jhon,Miraflores,Yape,No
+28,2025-10-23,Color,Tinte Completo,95,81.68,Jorge Flores,Jhon,José Luis Bustamante y Rivero,Efectivo,Sí
+29,2025-10-23,Corte,Corte Caballero,34,24.44,Rosa Rodríguez,Jhon,Yanahuara,Yape,Sí
+30,2025-10-23,Corte,Corte Dama,59,28.26,Luis Torres,Katherine,Cercado,Plin,No
+31,2025-10-24,Tratamiento,Hidratación Profunda,43,71.95,Carmen Mamani,Deysi,Cercado,Efectivo,Sí
+32,2025-10-25,Corte,Corte Caballero,34,23.09,Gabriela Mamani,Katherine,Miraflores,Yape,Sí
+33,2025-10-25,Color,Mechas/Balayage,176,218.93,Ricardo Chávez,Milagros,Paucarpata,Efectivo,No
+34,2025-10-27,Tratamiento,Hidratación Profunda,54,76.46,Pedro Mamani,Katherine,José Luis Bustamante y Rivero,Plin,No
+35,2025-10-28,Manicure/Pedicure,Manicure Clásico,36,20.13,Ricardo Huamán,Milagros,Miraflores,Yape,Sí
+36,2025-10-29,Corte,Corte Dama,44,28.07,Patricia Huamán,Milagros,José Luis Bustamante y Rivero,Tarjeta,No
+37,2025-10-29,Corte,Corte Caballero,23,19.38,Ricardo Rodríguez,Jhon,Cayma,Yape,No
+38,2025-10-29,Color,Tinte Completo,136,148.32,Ricardo Zegarra,Katherine,Cerro Colorado,Plin,No
+39,2025-10-29,Corte,Corte Caballero,25,22.08,Ricardo Flores,Fiorella,Yanahuara,Efectivo,Sí
+40,2025-10-30,Color,Mechas/Balayage,145,153.32,José Chávez,Fiorella,Paucarpata,Tarjeta,No
+41,2025-10-30,Color,Tinte Completo,92,85.52,Milagros Huamán,Deysi,Miraflores,Yape,No
+42,2025-10-30,Color,Tinte Completo,146,106.35,Milagros Torres,Jhon,Cerro Colorado,Efectivo,No
+43,2025-10-31,Color,Retoque de Raíz,67,85.36,Fernando Torres,Milagros,Miraflores,Yape,No
+44,2025-10-31,Color,Tinte Completo,93,109.81,Jorge Mamani,Milagros,José Luis Bustamante y Rivero,Yape,Sí
+45,2025-11-02,Corte,Corte Caballero,35,22.95,Carlos Rodríguez,Deysi,Cerro Colorado,Yape,Sí
+46,2025-11-04,Corte,Corte Dama,45,21.81,Andrés Torres,Fiorella,Yanahuara,Efectivo,No
+47,2025-11-04,Manicure/Pedicure,Manicure Clásico,38,26.37,José Rodríguez,Katherine,Cayma,Yape,No
+48,2025-11-05,Color,Tinte Completo,138,112.04,Ricardo Condori,Deysi,Cercado,Tarjeta,No
+49,2025-11-05,Manicure/Pedicure,Pedicure Spa,52,38.43,Miguel Huamán,Deysi,Cayma,Efectivo,No
+50,2025-11-05,Corte,Corte Caballero,25,15.71,Lucía Mamani,Deysi,Miraflores,Plin,No
+51,2025-11-05,Corte,Corte Dama,53,23.15,Luis Condori,Katherine,Paucarpata,Efectivo,Sí
+52,2025-11-06,Tratamiento,Hidratación Profunda,58,67.97,Sofía Chávez,Katherine,Socabaya,Tarjeta,No
+53,2025-11-07,Manicure/Pedicure,Manicure Clásico,37,20.88,Andrés Flores,Katherine,José Luis Bustamante y Rivero,Plin,Sí
+54,2025-11-08,Manicure/Pedicure,Manicure Clásico,41,26.55,Carmen Torres,Fiorella,Cercado,Yape,Sí
+55,2025-11-08,Tratamiento,Botox Capilar,82,101.95,María Flores,Milagros,Yanahuara,Yape,Sí
+56,2025-11-08,Manicure/Pedicure,Pedicure Spa,47,43.33,Miguel Torres,Fiorella,Cercado,Yape,No
+57,2025-11-12,Corte,Corte Dama,58,32.04,Carmen Rodríguez,Milagros,Paucarpata,Yape,Sí
+58,2025-11-12,Corte,Corte Niño,17,16.24,Ana Flores,Milagros,Cercado,Yape,No
+59,2025-11-14,Manicure/Pedicure,Pedicure Spa,50,39.15,José Torres,Fiorella,Cayma,Yape,Sí
+60,2025-11-14,Manicure/Pedicure,Uñas Acrílicas,87,60.36,Carlos Huamán,Jhon,Cerro Colorado,Plin,No
+61,2025-11-15,Color,Mechas/Balayage,166,156.36,Luis Chávez,Milagros,José Luis Bustamante y Rivero,Yape,No
+62,2025-11-17,Tratamiento,Hidratación Profunda,59,74.4,Luis Mamani,Katherine,Cerro Colorado,Yape,Sí
+63,2025-11-19,Color,Tinte Completo,98,99.96,Elena Chávez,Deysi,Paucarpata,Tarjeta,No
+64,2025-11-19,Color,Retoque de Raíz,68,91.5,Patricia Mamani,Deysi,José Luis Bustamante y Rivero,Plin,Sí
+65,2025-11-20,Tratamiento,Hidratación Profunda,41,47.41,Andrés Quispe,Jhon,José Luis Bustamante y Rivero,Efectivo,Sí
+66,2025-11-21,Color,Retoque de Raíz,48,64.03,Rosa Quispe,Jhon,Paucarpata,Yape,Sí
+67,2025-11-23,Tratamiento,Keratina,99,162.15,Luis Rodríguez,Fiorella,José Luis Bustamante y Rivero,Plin,No
+68,2025-11-23,Color,Tinte Completo,142,118.96,Elena Zegarra,Deysi,Cercado,Efectivo,Sí
+69,2025-11-23,Tratamiento,Keratina,145,161.93,Miguel Zegarra,Deysi,Yanahuara,Yape,No
+70,2025-11-24,Color,Mechas/Balayage,151,218.23,Sofía Torres,Jhon,Paucarpata,Yape,No
+71,2025-11-24,Manicure/Pedicure,Manicure Clásico,33,21.38,Raúl Rodríguez,Jhon,Cercado,Efectivo,No
+72,2025-11-26,Tratamiento,Botox Capilar,107,104.58,Patricia Huamán,Deysi,Miraflores,Efectivo,No
+73,2025-11-26,Corte,Corte Dama,30,23.43,Andrés Condori,Katherine,Socabaya,Yape,No
+74,2025-11-27,Color,Tinte Completo,126,80.34,José Huamán,Fiorella,Paucarpata,Plin,Sí
+75,2025-11-28,Corte,Corte Dama,38,22.1,Raúl Condori,Fiorella,Cayma,Tarjeta,Sí
+76,2025-11-29,Corte,Corte Dama,49,22.02,Raúl Torres,Fiorella,Cercado,Efectivo,No
+77,2025-11-29,Color,Tinte Completo,120,105.19,Rosa Vargas,Milagros,Socabaya,Yape,Sí
+78,2025-11-29,Color,Mechas/Balayage,170,215.85,Lucía Mamani,Katherine,Miraflores,Yape,Sí
+79,2025-11-30,Tratamiento,Hidratación Profunda,47,62.63,Sofía Flores,Katherine,Paucarpata,Efectivo,No
+80,2025-12-01,Color,Tinte Completo,144,95.55,Andrés Mamani,Milagros,Cercado,Plin,No
+81,2025-12-02,Manicure/Pedicure,Uñas Acrílicas,60,96.16,Jorge Chávez,Jhon,Cayma,Efectivo,No
+82,2025-12-02,Color,Tinte Completo,146,145.22,Ricardo Quispe,Katherine,José Luis Bustamante y Rivero,Efectivo,No
+83,2025-12-02,Color,Retoque de Raíz,69,73.44,Jorge Huamán,Katherine,Miraflores,Yape,No
+84,2025-12-03,Tratamiento,Botox Capilar,115,151.37,Raúl Huamán,Milagros,Cerro Colorado,Yape,Sí
+85,2025-12-04,Tratamiento,Hidratación Profunda,44,53.94,Elena Chávez,Fiorella,José Luis Bustamante y Rivero,Yape,Sí
+86,2025-12-04,Color,Mechas/Balayage,134,205.76,Miguel Quispe,Katherine,Yanahuara,Tarjeta,No
+87,2025-12-05,Tratamiento,Hidratación Profunda,59,60.08,Sofía Huamán,Jhon,Yanahuara,Tarjeta,Sí
+88,2025-12-05,Corte,Corte Niño,22,17.91,Ana Rodríguez,Fiorella,Cercado,Yape,No
+89,2025-12-06,Color,Mechas/Balayage,177,219.53,Luis Flores,Fiorella,Paucarpata,Yape,Sí
+90,2025-12-07,Tratamiento,Keratina,120,233.39,María Quispe,Fiorella,Miraflores,Plin,Sí
+91,2025-12-08,Tratamiento,Keratina,142,260.3,Sofía Condori,Milagros,José Luis Bustamante y Rivero,Yape,Sí
+92,2025-12-08,Color,Mechas/Balayage,132,209.5,Jorge Zegarra,Fiorella,José Luis Bustamante y Rivero,Yape,No
+93,2025-12-10,Tratamiento,Hidratación Profunda,60,58.1,Rosa Zegarra,Fiorella,Miraflores,Yape,No
+94,2025-12-10,Manicure/Pedicure,Uñas Acrílicas,82,98.78,Ricardo Flores,Fiorella,Cerro Colorado,Yape,No
+95,2025-12-10,Corte,Corte Caballero,20,23.1,Pedro Condori,Jhon,Yanahuara,Tarjeta,Sí
+96,2025-12-11,Manicure/Pedicure,Uñas Acrílicas,80,87.71,Ricardo Chávez,Jhon,Socabaya,Tarjeta,Sí
+97,2025-12-12,Corte,Corte Niño,18,13.54,Fernando Rodríguez,Katherine,Yanahuara,Tarjeta,No
+98,2025-12-13,Corte,Corte Dama,35,33.64,Fernando Quispe,Katherine,Paucarpata,Tarjeta,No
+99,2025-12-13,Corte,Corte Dama,51,30.04,Carlos Huamán,Deysi,Cercado,Efectivo,No
+100,2025-12-14,Manicure/Pedicure,Manicure Clásico,43,22.02,Milagros Chávez,Fiorella,Socabaya,Yape,Sí
+101,2025-12-16,Tratamiento,Keratina,143,154.64,Jorge Mamani,Milagros,Cerro Colorado,Plin,Sí
+102,2025-12-17,Manicure/Pedicure,Pedicure Spa,58,36.68,Ana Zegarra,Fiorella,Yanahuara,Yape,Sí
+103,2025-12-17,Color,Tinte Completo,107,86.28,Elena Condori,Katherine,Socabaya,Yape,No
+104,2025-12-19,Tratamiento,Botox Capilar,84,144.85,Miguel Chávez,Deysi,Paucarpata,Efectivo,No
+105,2025-12-19,Color,Tinte Completo,102,138.37,Ricardo Condori,Katherine,José Luis Bustamante y Rivero,Efectivo,Sí
+106,2025-12-19,Tratamiento,Botox Capilar,108,157.31,Rosa Mamani,Fiorella,Miraflores,Yape,Sí
+107,2025-12-20,Corte,Corte Dama,46,27.82,Jorge Mamani,Fiorella,Socabaya,Efectivo,No
+108,2025-12-20,Tratamiento,Hidratación Profunda,53,69.66,Ana Vargas,Fiorella,Yanahuara,Yape,Sí
+109,2025-12-24,Color,Retoque de Raíz,63,99.26,Carmen Zegarra,Milagros,Socabaya,Plin,No
+110,2025-12-24,Tratamiento,Keratina,95,236.16,María Vargas,Milagros,Yanahuara,Efectivo,Sí
+111,2025-12-24,Color,Retoque de Raíz,74,95.45,María Huamán,Milagros,Cayma,Yape,Sí
+112,2025-12-24,Corte,Corte Niño,17,17.84,Pedro Rodríguez,Jhon,Yanahuara,Efectivo,No
+113,2025-12-25,Color,Retoque de Raíz,50,72.0,Sofía Vargas,Jhon,Paucarpata,Yape,Sí
+114,2025-12-25,Tratamiento,Hidratación Profunda,48,71.16,José Mamani,Milagros,Yanahuara,Efectivo,Sí
+115,2025-12-25,Tratamiento,Botox Capilar,82,175.04,Miguel Torres,Deysi,Cerro Colorado,Efectivo,No
+116,2025-12-26,Corte,Corte Dama,56,29.79,Milagros Torres,Milagros,Cercado,Yape,No
+117,2025-12-27,Tratamiento,Botox Capilar,117,105.48,Lucía Rodríguez,Fiorella,Yanahuara,Yape,Sí
+118,2025-12-27,Manicure/Pedicure,Uñas Acrílicas,66,94.79,Sofía Huamán,Fiorella,Cayma,Efectivo,No
+119,2025-12-28,Corte,Corte Dama,48,32.95,María Condori,Deysi,Cercado,Tarjeta,No
+120,2025-12-29,Color,Tinte Completo,141,139.85,Pedro Condori,Deysi,Cercado,Plin,Sí
+121,2026-01-01,Corte,Corte Caballero,30,24.63,Andrés Huamán,Milagros,Miraflores,Yape,No
+122,2026-01-01,Manicure/Pedicure,Manicure Clásico,36,25.79,José Vargas,Katherine,Miraflores,Tarjeta,No
+123,2026-01-02,Corte,Corte Dama,31,33.0,Lucía Mamani,Milagros,Yanahuara,Plin,No
+124,2026-01-03,Manicure/Pedicure,Uñas Acrílicas,79,86.41,Andrés Chávez,Jhon,Cerro Colorado,Efectivo,Sí
+125,2026-01-03,Tratamiento,Keratina,96,194.56,Fernando Mamani,Katherine,Socabaya,Yape,No
+126,2026-01-04,Manicure/Pedicure,Manicure Clásico,31,26.67,Gabriela Chávez,Milagros,Cayma,Yape,No
+127,2026-01-04,Manicure/Pedicure,Uñas Acrílicas,78,88.36,Ana Huamán,Fiorella,Yanahuara,Yape,Sí
+128,2026-01-05,Corte,Corte Caballero,28,16.54,Carlos Chávez,Milagros,Cerro Colorado,Yape,Sí
+129,2026-01-05,Corte,Corte Dama,31,30.24,Ana Torres,Milagros,José Luis Bustamante y Rivero,Tarjeta,Sí
+130,2026-01-06,Color,Mechas/Balayage,140,217.42,Luis Condori,Katherine,Cayma,Efectivo,Sí
+131,2026-01-06,Color,Mechas/Balayage,143,193.53,Patricia Chávez,Katherine,Paucarpata,Yape,No
+132,2026-01-07,Tratamiento,Botox Capilar,95,120.99,Miguel Condori,Deysi,Miraflores,Yape,No
+133,2026-01-07,Corte,Corte Dama,43,32.58,Elena Quispe,Katherine,Cerro Colorado,Plin,No
+134,2026-01-07,Color,Tinte Completo,134,85.13,Rosa Torres,Fiorella,José Luis Bustamante y Rivero,Plin,Sí
+135,2026-01-09,Color,Mechas/Balayage,159,208.99,Elena Vargas,Milagros,Paucarpata,Tarjeta,No
+136,2026-01-12,Manicure/Pedicure,Manicure Clásico,44,26.21,Carlos Condori,Milagros,Miraflores,Yape,No
+137,2026-01-12,Corte,Corte Dama,58,27.65,Milagros Torres,Fiorella,Socabaya,Yape,No
+138,2026-01-13,Manicure/Pedicure,Manicure Clásico,42,23.87,Luis Quispe,Katherine,Cerro Colorado,Yape,No
+139,2026-01-14,Manicure/Pedicure,Uñas Acrílicas,81,82.35,Rosa Condori,Jhon,José Luis Bustamante y Rivero,Plin,Sí
+140,2026-01-15,Color,Mechas/Balayage,125,188.28,Pedro Torres,Milagros,Cercado,Yape,Sí
+141,2026-01-15,Corte,Corte Caballero,24,21.47,Raúl Chávez,Fiorella,José Luis Bustamante y Rivero,Plin,No
+142,2026-01-15,Color,Mechas/Balayage,156,196.11,Elena Zegarra,Deysi,Miraflores,Plin,Sí
+143,2026-01-16,Color,Mechas/Balayage,150,151.82,Sofía Rodríguez,Jhon,José Luis Bustamante y Rivero,Yape,Sí
+144,2026-01-18,Manicure/Pedicure,Manicure Clásico,42,22.4,Pedro Chávez,Fiorella,Paucarpata,Yape,No
+145,2026-01-19,Corte,Corte Dama,60,25.5,Ana Torres,Fiorella,Miraflores,Efectivo,Sí
+146,2026-01-20,Corte,Corte Caballero,32,18.04,Gabriela Condori,Milagros,Paucarpata,Efectivo,Sí
+147,2026-01-20,Tratamiento,Botox Capilar,99,152.47,Elena Flores,Katherine,José Luis Bustamante y Rivero,Yape,Sí
+148,2026-01-20,Color,Mechas/Balayage,174,132.09,Pedro Torres,Jhon,Cerro Colorado,Yape,No
+149,2026-01-21,Corte,Corte Niño,22,13.94,Patricia Condori,Milagros,Cercado,Yape,No
+150,2026-01-22,Corte,Corte Niño,24,14.3,Jorge Mamani,Jhon,Socabaya,Plin,No
+151,2026-01-24,Manicure/Pedicure,Pedicure Spa,43,44.95,Patricia Flores,Deysi,Yanahuara,Efectivo,Sí
+152,2026-01-24,Manicure/Pedicure,Pedicure Spa,59,31.69,Andrés Torres,Katherine,José Luis Bustamante y Rivero,Efectivo,Sí
+153,2026-01-24,Manicure/Pedicure,Uñas Acrílicas,85,65.27,Pedro Mamani,Katherine,Cerro Colorado,Yape,Sí
+154,2026-01-24,Corte,Corte Caballero,20,20.47,Ricardo Quispe,Deysi,José Luis Bustamante y Rivero,Yape,No
+155,2026-01-25,Tratamiento,Botox Capilar,120,161.81,Gabriela Condori,Milagros,Cerro Colorado,Efectivo,Sí
+156,2026-01-25,Manicure/Pedicure,Pedicure Spa,59,44.54,Jorge Chávez,Deysi,Paucarpata,Efectivo,Sí
+157,2026-01-26,Corte,Corte Caballero,29,19.19,Luis Chávez,Deysi,Paucarpata,Efectivo,Sí
+158,2026-01-27,Manicure/Pedicure,Uñas Acrílicas,90,75.98,María Quispe,Milagros,José Luis Bustamante y Rivero,Efectivo,No
+159,2026-01-27,Corte,Corte Dama,44,28.89,Lucía Torres,Jhon,Yanahuara,Tarjeta,No
+160,2026-01-27,Color,Mechas/Balayage,171,154.21,Raúl Flores,Fiorella,José Luis Bustamante y Rivero,Tarjeta,No
+161,2026-01-28,Corte,Corte Dama,41,22.55,Pedro Zegarra,Jhon,Miraflores,Tarjeta,Sí
+162,2026-01-29,Color,Retoque de Raíz,67,85.98,Milagros Flores,Fiorella,Socabaya,Yape,Sí
+163,2026-01-30,Tratamiento,Hidratación Profunda,40,79.01,Patricia Rodríguez,Milagros,Miraflores,Efectivo,No
+164,2026-01-30,Color,Retoque de Raíz,53,90.62,Sofía Rodríguez,Deysi,Socabaya,Yape,No
+165,2026-01-30,Corte,Corte Caballero,32,24.43,Carmen Flores,Deysi,Cerro Colorado,Plin,Sí
+166,2026-02-02,Manicure/Pedicure,Uñas Acrílicas,62,94.73,Pedro Flores,Milagros,Cerro Colorado,Yape,No
+167,2026-02-02,Manicure/Pedicure,Pedicure Spa,58,42.6,Patricia Condori,Jhon,Paucarpata,Yape,No
+168,2026-02-03,Tratamiento,Botox Capilar,86,158.58,Gabriela Rodríguez,Fiorella,Yanahuara,Yape,Sí
+169,2026-02-04,Color,Tinte Completo,120,142.92,Miguel Zegarra,Milagros,Cayma,Yape,No
+170,2026-02-05,Tratamiento,Hidratación Profunda,49,67.49,Jorge Zegarra,Katherine,Socabaya,Tarjeta,No
+171,2026-02-05,Corte,Corte Caballero,20,19.9,Rosa Huamán,Jhon,Cerro Colorado,Tarjeta,No
+172,2026-02-06,Color,Mechas/Balayage,124,158.44,Miguel Chávez,Deysi,Yanahuara,Tarjeta,Sí
+173,2026-02-08,Color,Tinte Completo,126,121.13,José Torres,Katherine,Cerro Colorado,Yape,Sí
+174,2026-02-08,Corte,Corte Niño,18,17.11,Ricardo Flores,Deysi,Paucarpata,Efectivo,No
+175,2026-02-09,Color,Tinte Completo,140,121.67,José Huamán,Fiorella,José Luis Bustamante y Rivero,Tarjeta,Sí
+176,2026-02-09,Corte,Corte Caballero,20,18.13,Lucía Chávez,Deysi,Yanahuara,Efectivo,Sí
+177,2026-02-10,Tratamiento,Keratina,129,205.12,Carlos Condori,Deysi,Cayma,Efectivo,No
+178,2026-02-10,Color,Tinte Completo,125,144.04,Luis Vargas,Katherine,Miraflores,Efectivo,No
+179,2026-02-11,Corte,Corte Caballero,31,17.44,Gabriela Huamán,Jhon,Cayma,Yape,Sí
+180,2026-02-12,Manicure/Pedicure,Pedicure Spa,52,40.68,Miguel Zegarra,Milagros,Cayma,Yape,No
+181,2026-02-12,Color,Mechas/Balayage,131,219.87,Elena Rodríguez,Milagros,Cayma,Efectivo,No
+182,2026-02-13,Corte,Corte Niño,18,14.18,Ana Chávez,Katherine,Yanahuara,Efectivo,No
+183,2026-02-13,Manicure/Pedicure,Manicure Clásico,45,26.53,Jorge Condori,Katherine,Cayma,Yape,No
+184,2026-02-14,Color,Retoque de Raíz,46,79.83,Sofía Flores,Katherine,Cercado,Efectivo,No
+185,2026-02-14,Tratamiento,Keratina,99,242.58,Andrés Torres,Milagros,Yanahuara,Efectivo,No
+186,2026-02-15,Color,Tinte Completo,107,90.72,Gabriela Mamani,Milagros,Socabaya,Efectivo,No
+187,2026-02-15,Manicure/Pedicure,Pedicure Spa,42,31.17,María Mamani,Milagros,Cayma,Efectivo,Sí
+188,2026-02-16,Color,Retoque de Raíz,64,71.81,Luis Chávez,Jhon,Paucarpata,Efectivo,No
+189,2026-02-17,Tratamiento,Keratina,109,226.78,Miguel Chávez,Milagros,Paucarpata,Efectivo,No
+190,2026-02-17,Tratamiento,Botox Capilar,111,126.95,Patricia Condori,Fiorella,Socabaya,Tarjeta,No
+191,2026-02-18,Corte,Corte Niño,19,14.72,Pedro Torres,Milagros,Miraflores,Yape,No
+192,2026-02-18,Tratamiento,Keratina,146,265.17,Carlos Zegarra,Jhon,Cayma,Tarjeta,Sí
+193,2026-02-18,Color,Mechas/Balayage,130,200.11,Gabriela Torres,Katherine,Cerro Colorado,Efectivo,No
+194,2026-02-19,Color,Tinte Completo,131,81.23,Carlos Zegarra,Milagros,Cercado,Tarjeta,Sí
+195,2026-02-19,Manicure/Pedicure,Pedicure Spa,45,39.3,María Flores,Milagros,Miraflores,Plin,No
+196,2026-02-20,Manicure/Pedicure,Manicure Clásico,30,20.72,Rosa Rodríguez,Deysi,Cayma,Plin,No
+197,2026-02-21,Tratamiento,Hidratación Profunda,40,58.89,Jorge Quispe,Katherine,Socabaya,Efectivo,No
+198,2026-02-22,Tratamiento,Botox Capilar,85,128.43,Pedro Chávez,Milagros,Cayma,Efectivo,Sí
+199,2026-02-23,Corte,Corte Caballero,22,17.54,Raúl Huamán,Fiorella,Cayma,Efectivo,Sí
+200,2026-02-23,Corte,Corte Caballero,26,19.14,Fernando Torres,Milagros,Socabaya,Tarjeta,No
+201,2026-02-24,Corte,Corte Dama,50,31.61,Carlos Chávez,Milagros,Paucarpata,Tarjeta,No
+202,2026-02-24,Corte,Corte Caballero,26,22.8,Gabriela Mamani,Milagros,José Luis Bustamante y Rivero,Yape,No
+203,2026-02-24,Manicure/Pedicure,Uñas Acrílicas,87,66.09,Gabriela Quispe,Fiorella,Socabaya,Yape,No
+204,2026-02-25,Manicure/Pedicure,Manicure Clásico,37,25.02,Lucía Torres,Katherine,Cerro Colorado,Plin,No
+205,2026-02-25,Manicure/Pedicure,Pedicure Spa,60,34.65,Patricia Chávez,Milagros,Cerro Colorado,Plin,Sí
+206,2026-02-28,Color,Retoque de Raíz,46,72.48,Elena Torres,Milagros,Yanahuara,Efectivo,No
+207,2026-02-28,Corte,Corte Dama,51,31.74,Elena Condori,Katherine,Cercado,Efectivo,Sí
+208,2026-02-28,Corte,Corte Niño,25,14.73,José Huamán,Fiorella,Miraflores,Plin,Sí
+209,2026-03-01,Tratamiento,Keratina,141,242.37,Milagros Vargas,Jhon,Socabaya,Efectivo,Sí
+210,2026-03-02,Manicure/Pedicure,Pedicure Spa,45,31.4,Luis Condori,Fiorella,Cayma,Efectivo,Sí
+211,2026-03-03,Color,Tinte Completo,98,131.37,José Mamani,Fiorella,José Luis Bustamante y Rivero,Plin,Sí
+212,2026-03-04,Corte,Corte Caballero,28,16.36,Miguel Huamán,Jhon,Paucarpata,Yape,No
+213,2026-03-05,Color,Retoque de Raíz,53,91.09,Sofía Flores,Katherine,Yanahuara,Yape,Sí
+214,2026-03-06,Manicure/Pedicure,Pedicure Spa,52,31.97,Miguel Mamani,Deysi,Cerro Colorado,Yape,No
+215,2026-03-06,Tratamiento,Botox Capilar,76,162.89,María Mamani,Milagros,Paucarpata,Yape,No
+216,2026-03-06,Color,Retoque de Raíz,48,77.16,Rosa Rodríguez,Deysi,José Luis Bustamante y Rivero,Yape,Sí
+217,2026-03-06,Tratamiento,Hidratación Profunda,45,70.05,Ricardo Zegarra,Katherine,Cerro Colorado,Plin,Sí
+218,2026-03-07,Manicure/Pedicure,Uñas Acrílicas,87,65.94,Pedro Chávez,Katherine,José Luis Bustamante y Rivero,Yape,No
+219,2026-03-08,Color,Tinte Completo,95,126.44,José Quispe,Jhon,José Luis Bustamante y Rivero,Yape,No
+220,2026-03-09,Color,Retoque de Raíz,60,86.24,Pedro Condori,Katherine,Cercado,Yape,Sí
+221,2026-03-10,Color,Mechas/Balayage,175,201.68,Luis Chávez,Milagros,Paucarpata,Yape,Sí
+222,2026-03-12,Color,Mechas/Balayage,157,165.64,Ricardo Mamani,Deysi,Cercado,Tarjeta,Sí
+223,2026-03-12,Color,Tinte Completo,116,143.67,Raúl Huamán,Fiorella,Yanahuara,Plin,No
+224,2026-03-13,Tratamiento,Botox Capilar,75,151.4,Pedro Quispe,Katherine,José Luis Bustamante y Rivero,Yape,No
+225,2026-03-14,Manicure/Pedicure,Manicure Clásico,38,28.59,Carmen Torres,Milagros,Cerro Colorado,Yape,Sí
+226,2026-03-15,Corte,Corte Niño,16,16.4,Fernando Chávez,Fiorella,Paucarpata,Yape,No
+227,2026-03-16,Color,Retoque de Raíz,72,97.89,José Chávez,Jhon,José Luis Bustamante y Rivero,Plin,No
+228,2026-03-16,Corte,Corte Caballero,33,20.48,Rosa Torres,Jhon,José Luis Bustamante y Rivero,Yape,Sí
+229,2026-03-17,Tratamiento,Botox Capilar,109,176.87,Carlos Mamani,Milagros,Paucarpata,Efectivo,No
+230,2026-03-18,Tratamiento,Botox Capilar,98,103.34,Ana Huamán,Fiorella,Socabaya,Tarjeta,Sí
+231,2026-03-18,Color,Tinte Completo,113,105.37,Carlos Zegarra,Fiorella,Socabaya,Yape,No
+232,2026-03-20,Manicure/Pedicure,Manicure Clásico,38,29.29,Lucía Mamani,Deysi,José Luis Bustamante y Rivero,Yape,No
+233,2026-03-20,Corte,Corte Niño,22,15.89,Milagros Flores,Milagros,Yanahuara,Yape,No
+234,2026-03-21,Manicure/Pedicure,Manicure Clásico,30,25.12,Carmen Huamán,Jhon,Cercado,Tarjeta,Sí
+235,2026-03-21,Corte,Corte Dama,54,24.32,Luis Rodríguez,Fiorella,Cayma,Yape,No
+236,2026-03-22,Color,Mechas/Balayage,166,142.08,Elena Huamán,Deysi,Yanahuara,Efectivo,No
+237,2026-03-22,Corte,Corte Caballero,27,17.4,José Rodríguez,Deysi,Miraflores,Efectivo,Sí
+238,2026-03-22,Corte,Corte Niño,18,16.09,Pedro Quispe,Jhon,Socabaya,Yape,No
+239,2026-03-23,Color,Mechas/Balayage,128,207.88,Gabriela Quispe,Deysi,Socabaya,Tarjeta,No
+240,2026-03-24,Color,Retoque de Raíz,71,78.17,Jorge Chávez,Jhon,Cercado,Yape,No
+241,2026-03-24,Corte,Corte Dama,58,33.13,Carlos Rodríguez,Jhon,Socabaya,Yape,No
+242,2026-03-25,Color,Mechas/Balayage,179,177.5,José Torres,Jhon,José Luis Bustamante y Rivero,Plin,No
+243,2026-03-25,Tratamiento,Hidratación Profunda,60,68.14,Fernando Rodríguez,Fiorella,Socabaya,Yape,No
+244,2026-03-26,Color,Mechas/Balayage,153,213.14,Rosa Huamán,Katherine,Cerro Colorado,Plin,No
+245,2026-03-28,Corte,Corte Dama,32,32.56,Carmen Quispe,Katherine,Paucarpata,Efectivo,No
+246,2026-03-28,Tratamiento,Botox Capilar,118,162.24,Sofía Vargas,Katherine,Yanahuara,Yape,No
+247,2026-03-31,Tratamiento,Botox Capilar,87,101.7,Miguel Rodríguez,Jhon,Miraflores,Efectivo,No
+248,2026-03-31,Corte,Corte Caballero,23,22.57,Carlos Flores,Katherine,Yanahuara,Yape,Sí
+249,2026-03-31,Corte,Corte Dama,36,28.79,Ricardo Vargas,Katherine,Cayma,Plin,No
+250,2026-03-31,Tratamiento,Hidratación Profunda,47,78.92,Raúl Mamani,Jhon,Cercado,Efectivo,Sí
