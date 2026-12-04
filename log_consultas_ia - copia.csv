@@ -1,0 +1,93 @@
+timestamp,usuario,dataset,pregunta,respuesta,latencia_seg,correcto
+2026-08-26T16:28:03,Usuario 1,🛒 Bodega / Minimarket,¿Cuál fue la categoría con más ventas en soles?,"Según los AGREGADOS PRECALCULADOS, la categoría con más ventas en soles es 'Abarrotes', con un valor de $4599.85.",109.258,Sí
+2026-08-26T16:37:42,Usuario 1,🛒 Bodega / Minimarket,Grafica el total de ventas por categoría,[Gráfico: Pastel (Pie) de total_soles por categoria],27.321,Sí
+2026-08-26T16:37:49,Usuario 1,🛒 Bodega / Minimarket,Muéstrame las ventas del distrito de Cayma,[Filtro: distrito = Cayma — 30 filas],0.002,Sí
+2026-08-26T16:40:07,,🛒 Bodega / Minimarket,Dame un resumen general del archivo,"⚠️ El modelo tardó más de 120s en responder (timeout). Esto es normal en CPU con preguntas que piden respuestas largas (ej. 'estadísticas descriptivas'). Prueba: (1) subir el 'Tiempo máximo de espera' en la barra lateral, (2) usar un modelo más liviano, o (3) hacer la pregunta más específica (ej. pedir solo la estadística de una columna a la vez).",125.411,No
+2026-08-26T16:42:18,Usuario 1,🛒 Bodega / Minimarket,Dame un resumen general del archivo,"**Resumen general del archivo**
+
+• La cantidad total de registros es de 300.
+• La distribución de productos más vendidos es: Yogurt 1L (21), Alfajor (17), Mantequilla 200g (15) y Desodorante (15).
+• El canal de venta más popular es el mostrador (170), seguido de la entrega (83) y WhatsApp (47).
+• El método de pago más utilizado es Yape (116), seguido de efectivo (97) y tarjeta (44).
+• La categoría de productos más vendida es la panadería (59).
+• El producto más vendido es el Yogurt 1L (213).
+• El cliente más activo es Gabriela Rodríguez (71).
+• El distrito con más ventas es Miraflores (403).",33.563,Sí
+2026-08-26T17:02:12,,🍽️ Restaurante,¿Cuál es el plato más pedido?,"⚠️ El modelo tardó más de 120s en responder (timeout). Esto es normal en CPU con preguntas que piden respuestas largas (ej. 'estadísticas descriptivas'). Prueba: (1) subir el 'Tiempo máximo de espera' en la barra lateral, (2) usar un modelo más liviano, o (3) hacer la pregunta más específica (ej. pedir solo la estadística de una columna a la vez).",146.555,No
+2026-08-26T17:02:40,Usuario  2,🍽️ Restaurante,¿Cuál es el plato más pedido?,"Según los datos, el plato más pedido es el ""Cerveza Cusqueña"" con un conteo de 31 filas.",10.913,Sí
+2026-08-26T17:03:07,Usuario  2,🍽️ Restaurante,Dame una tabla del total vendido por tipo de servicio,[Tabla: total_soles por tipo_servicio],6.599,Sí
+2026-08-26T17:03:34,Usuario  2,🍽️ Restaurante,Muéstrame los pedidos por Delivery,[Filtro: tipo_servicio = Delivery — 101 filas],0.002,Sí
+2026-08-26T17:03:58,Usuario  2,🍽️ Restaurante,Grafica el total por categoría de plato,[Gráfico: Pastel (Pie) de total_soles por categoria],7.405,Sí
+2026-08-26T18:04:54,Usuario  3,💇 Peluquería / Salón de belleza,¿Qué estilista atendió más citas?,"Según los AGREGADOS PRECALCULADOS, la respuesta es:
+
+La estilista que atendió más citas es: EMPATE entre 'Milagros', 'Katherine', todos con (57)",93.273,Sí
+2026-08-26T18:05:32,Usuario  3,💇 Peluquería / Salón de belleza,Grafica el precio promedio por categoría de servicio,[Gráfico: Pastel (Pie) de precio_soles por servicio],7.908,Sí
+2026-08-26T18:06:02,Usuario  3,💇 Peluquería / Salón de belleza,Muéstrame las citas de clientes frecuentes,[Filtro: cliente_frecuente = Sí — 105 filas],6.307,Sí
+2026-08-26T18:07:12,Usuario  3,💇 Peluquería / Salón de belleza,Dame un resumen del archivo,"**Resumen**
+
+• La categoría más popular es ""Color"" con 75 registros.
+• El servicio más solicitado es ""Tinte Completo"" con 28 registros.
+• La estilista más productiva es ""Katherine"" con 57 registros.
+• El distrito con más registros es ""José Luis Bustamante y Rivero"" con 38 registros.
+• El método de pago más utilizado es ""Yape"" con 101 registros.
+• El cliente más frecuente es ""No"" con 145 registros.
+
+**Nota**: Estoy respondiendo solo con base en los agregados precalculados proporcionados, sin derivar ni estimar sumas o conteos a partir de estadísticas descriptivas ni de la muestra de datos.",30.865,No
+2026-08-27T08:06:42,Usuario  4,🔧 Ferretería,¿Qué categoría genera más ingresos?,[Filtro: categoria = Materiales de Construcción — 62 filas],26.752,Sí
+2026-08-27T08:08:07,Usuario  4,🔧 Ferretería,Dame una tabla del total por tipo de cliente,[Tabla: total_soles por tipo_cliente],5.997,Sí
+2026-08-27T08:08:24,Usuario  4,🔧 Ferretería,Muéstrame las ventas a contratistas,[Filtro: tipo_cliente = Contratista — 80 filas],0.001,Sí
+2026-08-27T08:08:45,Usuario  4,🔧 Ferretería,Grafica el total de ventas por categoría,[Gráfico: Barras de total_soles por categoria],7.253,Sí
+2026-08-27T10:55:46,,🛒 Bodega / Minimarket,¿Cuál fue la categoría con más ventas en soles?,"Según los AGREGADOS PRECALCULADOS, la categoría con más ventas en soles es 'Abarrotes', con un total de 4599.85 soles.",131.543,
+2026-08-27T11:55:19,Usuario  5,💊 Farmacia,¿Cuántas ventas requirieron receta médica?,"Según los AGREGADOS PRECALCULADOS, el conteo de filas (registros) agrupado por 'requiere_receta' es:
+
+requiere_receta
+No    249
+Sí     21
+
+Por lo tanto, la respuesta es: 21 ventas requirieron receta médica.",135.544,Sí
+2026-08-27T11:56:10,Usuario  5,💊 Farmacia,Grafica el total de ventas por categoría,[Gráfico: Barras de total_soles por categoria],7.577,Sí
+2026-08-27T11:56:37,Usuario  5,💊 Farmacia,Muéstrame las ventas de la categoría Medicamentos,[Filtro: categoria = Medicamentos — 74 filas],0.0,Sí
+2026-08-27T11:57:48,Usuario  5,💊 Farmacia,Dame un resumen del archivo,"**Resumen del archivo**
+
+• **Categorías más vendidas**: Medicamentos (74 registros), Higiene (66 registros), Cuidado Personal (69 registros) y Suplementos (61 registros).
+
+• **Mejor venta**: 'Medicamentos' con 266 unidades vendidas.
+
+• **Promedio de precio unitario**: Varios productos tienen un promedio de precio unitario superior a 20soles, como Multivitamínico (30.20) y Ibuprofeno 400mg (28.63).
+
+• **Distritos con más ventas**: Cayma (44 registros) y Socabaya (34 registros) son los distritos que más ventas registran.
+
+• **Metodo_pago más utilizado**: Efectivo (105 registros) es el método de pago más utilizado.
+
+• **Top 15 de conteo**: Carlos Flores (6 registros) es el cliente que más ventas registra, seguido de María Chávez (5 registros) y Sofía Huamán (5 registros).
+
+• **Top 15 de cantidad**: Los 15 clientes que más cantidad vendieron son: Carlos Flores (19), Luis Rodríguez (19) y Ana Torres (17).
+
+• **Top 15 de total_soles**: Carlos Flores (488.02) es el cliente que más total de ventas registra.",50.34,Sí
+2026-09-03T07:38:50,,🛒 Bodega / Minimarket,¿Cuál fue la categoría con más ventas en soles?,"Según los agregados precálculados, la categoría con más ventas en soles fue 'Abarrotes' con un total de $4599.85.",140.703,
+2026-09-03T07:39:35,,🛒 Bodega / Minimarket,Grafica el total de ventas por categoría,[Gráfico: Barras de total_soles por categoria],11.29,
+2026-09-03T07:39:53,,🛒 Bodega / Minimarket,Muéstrame las ventas del distrito de Cayma,[Filtro: distrito = Cayma — 30 filas],0.0,
+2026-09-03T07:41:09,,🛒 Bodega / Minimarket,Dame un resumen general del archivo,"**Resumen general del archivo**
+
+• La base de datos contiene información de 300 ventas con datos como id de venta, fecha, categoría, producto, cantidad, precio unitario, total en soles, cliente, distrito, canal de venta y método de pago.
+
+• La categoría más vendida es Panadería (59 ventas), seguida de Abarrotes (51 ventas), Lácteos (50 ventas), etc.
+
+• El producto más vendido es Yogurt 1L (21 ventas).
+
+• La mayoría de las ventas se realizaron a través del canal Mostrador (170 ventas).
+
+• La metodología de pago más utilizada fue Yape (116 ventas), seguida de Efectivo (97 ventas), etc.
+
+• El cliente más activo fue Gabriela Rodríguez (8 ventas).
+
+• El distrito más vendido fue Miraflores (47 ventas).
+
+• El precio unitario promedio de los productos fue de 9.23 soles.
+
+• El total de ventas fue de 72,764.97 soles.",47.554,
+2026-09-03T08:30:22,,🍽️ Restaurante,¿Cuál es el plato más pedido?,"⚠️ El modelo tardó más de 120s en responder (timeout). Esto es normal en CPU con preguntas que piden respuestas largas (ej. 'estadísticas descriptivas'). Prueba: (1) subir el 'Tiempo máximo de espera' en la barra lateral, (2) usar un modelo más liviano, o (3) hacer la pregunta más específica (ej. pedir solo la estadística de una columna a la vez).",154.304,
+2026-09-03T08:30:58,,🍽️ Restaurante,¿Cuál es el plato más pedido?,"Según los datos proporcionados, el plato más pedido es ""Cerveza Cusqueña"" con un conteo de 31 registros.",13.735,
+2026-09-03T08:46:38,,🍽️ Restaurante,Dame una tabla del total vendido por tipo de servicio,[Tabla: total_soles por tipo_servicio],29.585,
+2026-09-03T08:46:55,,🍽️ Restaurante,Muéstrame los pedidos por Delivery,[Filtro: tipo_servicio = Delivery — 101 filas],0.0,
+2026-09-03T08:47:17,,🍽️ Restaurante,Grafica el total por categoría de plato,[Gráfico: Barras de total_soles por categoria],7.431,

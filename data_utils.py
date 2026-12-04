@@ -17,6 +17,14 @@ def normalizar_texto(texto: str) -> str:
     return "".join(c for c in texto if not unicodedata.combining(c))
 
 
+def parece_columna_id(nombre_col: str) -> bool:
+    """Detecta columnas que parecen ser identificadores por su NOMBRE (ej. 'id_venta',
+    'id_cita'), para excluirlas de sumas/promedios y gráficos automáticos — sumar o
+    promediar un ID no tiene ningún sentido analítico y solo genera resultados absurdos."""
+    n = nombre_col.strip().lower()
+    return n == "id" or n.startswith("id_") or n.endswith("_id")
+
+
 def validar_csv(df: pd.DataFrame):
     """Valida que el CSV cargado sea utilizable. Devuelve (es_valido, mensaje_error)."""
     if df is None or df.empty:

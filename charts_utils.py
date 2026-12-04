@@ -6,6 +6,7 @@ y la exportación del reporte, evitando duplicar la lógica de graficado.
 """
 import pandas as pd
 import plotly.express as px
+from data_utils import parece_columna_id
 
 
 def limitar_categorias(plot_df: pd.DataFrame, col: str, y_field: str, max_categorias: int = 15) -> pd.DataFrame:
@@ -54,7 +55,7 @@ def construir_figura(df: pd.DataFrame, x: str, y: str, agg: str, ctype: str):
 def sugerir_graficos(df: pd.DataFrame) -> list:
     """Analiza los tipos de columna del DataFrame y propone un primer panorama
     automático de gráficos, similar a 'Quick Insights' de Power BI."""
-    numeric_cols = df.select_dtypes(include="number").columns.tolist()
+    numeric_cols = [c for c in df.select_dtypes(include="number").columns if not parece_columna_id(c)]
     categoricas = [c for c in df.columns if not pd.api.types.is_numeric_dtype(df[c]) and df[c].nunique() <= 20]
     fechas = [c for c in df.columns if pd.api.types.is_datetime64_any_dtype(df[c])]
 

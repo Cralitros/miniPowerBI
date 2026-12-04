@@ -17,8 +17,10 @@ from llm_utils import consultar_llm, construir_contexto, interpretar_instruccion
 from charts_utils import construir_figura, sugerir_graficos, exportar_dashboard_html, limitar_categorias
 from logging_utils import (
     registrar_consulta, cargar_log_consultas, guardar_log_consultas,
-    calcular_metricas_precision, SUS_PREGUNTAS, registrar_sus, cargar_log_sus,
+    calcular_metricas_precision, desagregar_metricas,
+    SUS_PREGUNTAS, registrar_sus, cargar_log_sus, borrar_log_sus,
 )
+from demo_datasets import DATASETS_DEMO
 
 st.set_page_config(page_title="Plataforma de Analítica con IA Generativa", layout="wide")
 
@@ -42,9 +44,28 @@ def agregar_grafico(cfg: dict):
 st.title("📊 Plataforma de Analítica de Datos con IA Generativa")
 st.caption("Prototipo de tesis — carga, edición, dashboard, consultas en lenguaje natural y evaluación")
 
-uploaded_file = st.sidebar.file_uploader("📁 Sube tu archivo CSV", type=["csv"])
-
 with st.sidebar:
+    st.subheader("🧑 Sesión de prueba")
+    usuario_actual = st.text_input(
+        "Usuario actual (ej. Usuario 1)", key="usuario_actual",
+        help="Se guarda junto a cada consulta en el log, para poder comparar precisión y "
+             "latencia entre distintos usuarios y datasets en el Capítulo V.",
+    )
+
+    st.subheader("📁 Fuente de datos")
+    fuente = st.radio(
+        "¿De dónde vienen los datos?",
+        ["Elegir un dataset de prueba", "Subir mi propio CSV"],
+        key="fuente_datos",
+    )
+
+    dataset_nombre = None
+    uploaded_file = None
+    if fuente == "Elegir un dataset de prueba":
+        dataset_nombre = st.selectbox("Rubro / dataset", list(DATASETS_DEMO.keys()))
+    else:
+        uploaded_file = st.file_uploader("Sube tu archivo CSV", type=["csv"])
+
     st.markdown("---")
     st.subheader("⚙️ Configuración del modelo (LLM)")
     st.caption("Apunta a un servidor Ollama local corriendo un modelo open source (Llama 3, Mistral).")
@@ -56,13 +77,33 @@ with st.sidebar:
         "Tiempo máximo de espera (segundos)", min_value=30, max_value=300, value=120, step=10,
         help="Súbelo si usas CPU y el modelo tarda en responder preguntas largas (ej. estadísticas descriptivas).",
     )
+    llm_num_ctx = st.select_slider(
+        "Ventana de contexto del modelo (num_ctx)", options=[2048, 4096, 8192, 16384, 32768], value=8192,
+        help="Ollama usa solo 2048 tokens por defecto. Si el contexto (agregados + esquema) supera "
+             "ese límite, el modelo trunca información sin avisar y puede inventar datos. Súbelo si "
+             "notas respuestas con números que no existen en tus datos.",
+    )
 
-if not uploaded_file:
-    st.info("⬅️ Sube un archivo CSV desde la barra lateral para comenzar.")
+# --------- Determinar qué archivo cargar y con qué nombre identificarlo ---------
+archivo_actual_id = dataset_nombre if dataset_nombre else (uploaded_file.name if uploaded_file else None)
+
+if not archivo_actual_id:
+    st.info("⬅️ Elige un dataset de prueba o sube tu propio CSV desde la barra lateral para comenzar.")
     st.stop()
 
-if "file_name" not in st.session_state or st.session_state.file_name != uploaded_file.name:
-    df_cargado = pd.read_csv(uploaded_file)
+if "file_name" not in st.session_state or st.session_state.file_name != archivo_actual_id:
+    try:
+        if dataset_nombre:
+            df_cargado = pd.read_csv(DATASETS_DEMO[dataset_nombre]["archivo"])
+        else:
+            df_cargado = pd.read_csv(uploaded_file)
+    except FileNotFoundError:
+        st.error(
+            f"No se encontró el archivo del dataset '{dataset_nombre}'. Verifica que la carpeta "
+            "'datasets/' esté junto a app.py con los 5 CSV de prueba."
+        )
+        st.stop()
+
     es_valido, mensaje = validar_csv(df_cargado)
     if not es_valido:
         st.error(f"❌ No se pudo cargar el archivo: {mensaje}")
@@ -71,38 +112,61 @@ if "file_name" not in st.session_state or st.session_state.file_name != uploaded
         st.warning(mensaje)
 
     st.session_state.df = df_cargado
-    st.session_state.file_name = uploaded_file.name
+    st.session_state.file_name = archivo_actual_id
     st.session_state.filters = []
     st.session_state.charts = []
     st.session_state.chat_history = []
 
+if dataset_nombre:
+    with st.expander(f"📋 Plantilla de preguntas sugeridas — {dataset_nombre}", expanded=True):
+        for i, p in enumerate(DATASETS_DEMO[dataset_nombre]["preguntas"], start=1):
+            st.write(f"{i}. {p}")
+        st.caption("Pide al usuario que dicte estas preguntas en la pestaña 💬 Consultas IA, una por una.")
+
 tab_datos, tab_dashboard, tab_ia, tab_eval = st.tabs(
     ["🗂️ Datos", "📈 Dashboard", "💬 Consultas IA", "📋 Evaluación"]
 )
+
 
 # ============================================================
 # PESTAÑA 1: DATOS (carga, edición, filtrado)
 # ============================================================
 with tab_datos:
     st.subheader("Paso 1: Editar columnas")
-    col1, col2 = st.columns(2)
 
-    with col1:
-        st.write("**Renombrar columnas**")
-        with st.form("rename_form"):
-            new_names = {}
-            for col in st.session_state.df.columns:
-                new_names[col] = st.text_input(f"'{col}' →", value=col, key=f"rename_{col}")
-            if st.form_submit_button("Aplicar renombrado"):
-                st.session_state.df.rename(columns=new_names, inplace=True)
-                st.rerun()
-
-    with col2:
-        st.write("**Eliminar columnas**")
-        cols_to_drop = st.multiselect("Selecciona columnas a eliminar", st.session_state.df.columns)
-        if st.button("Eliminar seleccionadas") and cols_to_drop:
-            st.session_state.df.drop(columns=cols_to_drop, inplace=True)
+    st.write(f"**Renombrar columnas** ({len(st.session_state.df.columns)} columnas en total)")
+    tabla_nombres = pd.DataFrame({
+        "columna_actual": st.session_state.df.columns.tolist(),
+        "nuevo_nombre": st.session_state.df.columns.tolist(),
+    })
+    tabla_nombres_editada = st.data_editor(
+        tabla_nombres,
+        hide_index=True,
+        use_container_width=True,
+        disabled=["columna_actual"],
+        column_config={
+            "columna_actual": st.column_config.TextColumn("Columna actual"),
+            "nuevo_nombre": st.column_config.TextColumn("Nuevo nombre"),
+        },
+        key="editor_nombres_columnas",
+    )
+    if st.button("Aplicar renombrado"):
+        nuevos = tabla_nombres_editada["nuevo_nombre"].astype(str).str.strip()
+        if nuevos.duplicated().any():
+            st.error("Hay nombres nuevos repetidos — cada columna debe tener un nombre distinto.")
+        elif (nuevos == "").any():
+            st.error("Hay nombres vacíos — completa un nombre para cada columna.")
+        else:
+            mapa_nombres = dict(zip(tabla_nombres_editada["columna_actual"], nuevos))
+            st.session_state.df.rename(columns=mapa_nombres, inplace=True)
+            st.success(f"Se renombraron {len(mapa_nombres)} columnas.")
             st.rerun()
+
+    st.write("**Eliminar columnas**")
+    cols_to_drop = st.multiselect("Selecciona columnas a eliminar", st.session_state.df.columns)
+    if st.button("Eliminar seleccionadas") and cols_to_drop:
+        st.session_state.df.drop(columns=cols_to_drop, inplace=True)
+        st.rerun()
 
     with st.expander("Cambiar tipo de dato por columna"):
         for col in st.session_state.df.columns:
@@ -140,7 +204,7 @@ with tab_datos:
     if nl_col2.button("✨ Aplicar") and texto_filtro_nl:
         with st.spinner("Interpretando tu instrucción..."):
             tipo, resultado, error_crudo = interpretar_instruccion(
-                texto_filtro_nl, st.session_state.df, llm_endpoint, llm_model, timeout=llm_timeout
+                texto_filtro_nl, st.session_state.df, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx
             )
         if tipo == "filtro" and resultado:
             st.session_state.filters.extend(resultado)
@@ -378,6 +442,14 @@ with tab_ia:
         tipo_msg = msg.get("type", "text")
         if tipo_msg == "text":
             st.write(msg["content"])
+        elif tipo_msg == "filtro":
+            cfg = msg["content"]
+            try:
+                tabla_filtrada = aplicar_filtros(df_ia, cfg["filtros"])
+                st.write(f"Encontré **{len(tabla_filtrada)}** fila(s) que cumplen la condición:")
+                st.dataframe(tabla_filtrada, use_container_width=True, hide_index=True, key=f"chat_filtro_{msg['key']}")
+            except Exception as e:
+                st.warning(f"No se pudo volver a aplicar el filtro: {e}")
         elif tipo_msg == "grafico":
             cfg = msg["content"]
             try:
@@ -434,9 +506,22 @@ with tab_ia:
         with st.chat_message("assistant"):
             with st.spinner("Interpretando tu pregunta..."):
                 inicio = pd.Timestamp.now()
-                tipo, resultado, crudo = interpretar_instruccion(pregunta, df_ia, llm_endpoint, llm_model, timeout=llm_timeout)
+                tipo, resultado, crudo = interpretar_instruccion(pregunta, df_ia, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx)
 
-                if tipo == "grafico" and resultado:
+                if tipo == "filtro" and resultado:
+                    tabla_filtrada = aplicar_filtros(df_ia, resultado)
+                    latencia = (pd.Timestamp.now() - inicio).total_seconds()
+                    st.write(f"Encontré **{len(tabla_filtrada)}** fila(s) que cumplen la condición:")
+                    st.dataframe(tabla_filtrada, use_container_width=True, hide_index=True, key="chat_filtro_nuevo")
+                    resumen_filtro = ", ".join(f"{f['col']} {f['op']} {f['val']}" for f in resultado)
+                    respuesta_para_log = f"[Filtro: {resumen_filtro} — {len(tabla_filtrada)} filas]"
+                    nuevo_msg = {
+                        "role": "assistant", "type": "filtro",
+                        "content": {"filtros": resultado, "n_filas": len(tabla_filtrada)},
+                        "latencia": latencia,
+                    }
+
+                elif tipo == "grafico" and resultado:
                     fig, _, _ = construir_figura(df_ia, resultado["x"], resultado["y"], resultado["agg"], resultado["type"])
                     latencia = (pd.Timestamp.now() - inicio).total_seconds()
                     st.plotly_chart(fig, use_container_width=True, key="chat_chart_nuevo")
@@ -460,7 +545,7 @@ with tab_ia:
                         f"{contexto}\n\nPREGUNTA DEL USUARIO: {pregunta}\n\n"
                         f"Da un resumen breve en viñetas (máximo 6-8 puntos clave) de los datos anteriores:"
                     )
-                    texto_resumen = consultar_llm(prompt_resumen, llm_endpoint, llm_model, timeout=llm_timeout)
+                    texto_resumen = consultar_llm(prompt_resumen, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx)
                     st.write(texto_resumen)
 
                     sugerencias = sugerir_graficos(df_ia)
@@ -491,7 +576,7 @@ with tab_ia:
                     # "pregunta" o no se pudo clasificar -> respuesta normal en texto
                     contexto = construir_contexto(df_ia)
                     prompt_completo = f"{contexto}\n\nPREGUNTA DEL USUARIO: {pregunta}\n\nRESPUESTA:"
-                    respuesta_para_log = consultar_llm(prompt_completo, llm_endpoint, llm_model, timeout=llm_timeout)
+                    respuesta_para_log = consultar_llm(prompt_completo, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx)
                     latencia = (pd.Timestamp.now() - inicio).total_seconds()
                     st.write(respuesta_para_log)
                     nuevo_msg = {"role": "assistant", "type": "text", "content": respuesta_para_log, "latencia": latencia}
@@ -500,7 +585,10 @@ with tab_ia:
 
         nuevo_msg["key"] = len(st.session_state.chat_history)
         st.session_state.chat_history.append(nuevo_msg)
-        registrar_consulta(pregunta, respuesta_para_log, latencia)
+        registrar_consulta(
+            pregunta, respuesta_para_log, latencia,
+            usuario=usuario_actual, dataset=(dataset_nombre or archivo_actual_id or ""),
+        )
 
     if st.session_state.chat_history and st.button("🗑️ Limpiar conversación"):
         st.session_state.chat_history = []
@@ -517,6 +605,15 @@ with tab_eval:
     if log_consultas.empty:
         st.info("Todavía no hay consultas registradas. Ve a la pestaña 💬 Consultas IA y haz algunas preguntas.")
     else:
+        excluir_calibracion = st.checkbox(
+            "Excluir del cálculo las consultas de calibración (sin 'usuario' asignado)",
+            value=True,
+            help="Las consultas hechas antes de escribir un nombre en 'Usuario actual' (barra "
+                 "lateral) quedan con usuario vacío. Se recomienda excluirlas de las métricas "
+                 "finales del Capítulo V, dejando solo las de tus sesiones reales — sin necesidad "
+                 "de borrar el log completo.",
+        )
+
         st.write("Marca manualmente si cada respuesta fue **correcta**, comparándola con la respuesta real del dataset:")
         log_editado = st.data_editor(
             log_consultas,
@@ -531,7 +628,15 @@ with tab_eval:
             st.success("Evaluación guardada.")
             st.rerun()
 
-        precision, latencia_prom = calcular_metricas_precision(log_editado)
+        log_para_metricas = log_editado
+        if excluir_calibracion:
+            log_para_metricas = log_editado[log_editado["usuario"].astype(str).str.strip() != ""]
+            st.caption(
+                f"Calculando con {len(log_para_metricas)} de {len(log_editado)} consultas totales "
+                f"(se excluyeron {len(log_editado) - len(log_para_metricas)} de calibración)."
+            )
+
+        precision, latencia_prom = calcular_metricas_precision(log_para_metricas)
         m1, m2, m3 = st.columns(3)
         m1.metric("Consultas registradas", len(log_editado))
         m2.metric(
@@ -545,6 +650,22 @@ with tab_eval:
             delta=(f"{10 - latencia_prom:.2f} s de margen" if latencia_prom is not None else None),
         )
 
+        col_desagg1, col_desagg2 = st.columns(2)
+        with col_desagg1:
+            st.write("**Por dataset / rubro:**")
+            tabla_por_dataset = desagregar_metricas(log_para_metricas, "dataset")
+            if not tabla_por_dataset.empty:
+                st.dataframe(tabla_por_dataset, use_container_width=True, hide_index=True)
+            else:
+                st.caption("Sin datos de 'dataset' registrados todavía.")
+        with col_desagg2:
+            st.write("**Por usuario:**")
+            tabla_por_usuario = desagregar_metricas(log_para_metricas, "usuario")
+            if not tabla_por_usuario.empty:
+                st.dataframe(tabla_por_usuario, use_container_width=True, hide_index=True)
+            else:
+                st.caption("Sin datos de 'usuario' registrados todavía.")
+
         if st.button("🗑️ Borrar todo el log de consultas"):
             guardar_log_consultas(pd.DataFrame(columns=log_consultas.columns))
             st.rerun()
@@ -554,23 +675,30 @@ with tab_eval:
     st.caption("Aplícalo a cada uno de tus 5 usuarios evaluadores, justo después de que prueben el prototipo.")
 
     with st.form("sus_form"):
-        nombre_usuario = st.text_input("Nombre o código del usuario (ej. Usuario 1)")
+        nombre_usuario = st.text_input("Nombre o código del usuario (ej. Usuario 1)", key="sus_nombre")
         respuestas_sus = []
         for i, pregunta_sus in enumerate(SUS_PREGUNTAS):
             r = st.radio(
                 pregunta_sus, options=[1, 2, 3, 4, 5],
-                horizontal=True, key=f"sus_q_{i}",
+                horizontal=True, key=f"sus_q_{i}", index=None,
                 captions=["Muy en desacuerdo", "", "", "", "Muy de acuerdo"],
             )
             respuestas_sus.append(r)
 
         if st.form_submit_button("Enviar cuestionario"):
-            if nombre_usuario:
+            if not nombre_usuario:
+                st.warning("Ingresa un nombre o código de usuario antes de enviar.")
+            elif any(r is None for r in respuestas_sus):
+                st.warning("Faltan preguntas por responder — revisa que las 10 tengan una opción marcada.")
+            else:
                 puntaje = registrar_sus(nombre_usuario, respuestas_sus)
                 st.success(f"Cuestionario guardado. Puntaje SUS de {nombre_usuario}: **{puntaje}/100**")
+                # Limpiar el formulario por completo, para que el siguiente usuario
+                # no herede sin querer las respuestas del anterior.
+                del st.session_state["sus_nombre"]
+                for i in range(len(SUS_PREGUNTAS)):
+                    del st.session_state[f"sus_q_{i}"]
                 st.rerun()
-            else:
-                st.warning("Ingresa un nombre o código de usuario antes de enviar.")
 
     log_sus = cargar_log_sus()
     if not log_sus.empty:
@@ -582,3 +710,7 @@ with tab_eval:
             f"{promedio_sus:.1f}/100",
             delta=f"{promedio_sus - 68:.1f} pp",
         )
+        if st.button("🗑️ Borrar todo el log de SUS"):
+            borrar_log_sus()
+            st.success("Log de SUS borrado.")
+            st.rerun()

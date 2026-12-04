@@ -17,7 +17,8 @@ from llm_utils import consultar_llm, construir_contexto, interpretar_instruccion
 from charts_utils import construir_figura, sugerir_graficos, exportar_dashboard_html, limitar_categorias
 from logging_utils import (
     registrar_consulta, cargar_log_consultas, guardar_log_consultas,
-    calcular_metricas_precision, SUS_PREGUNTAS, registrar_sus, cargar_log_sus, borrar_log_sus,
+    calcular_metricas_precision, desagregar_metricas,
+    SUS_PREGUNTAS, registrar_sus, cargar_log_sus, borrar_log_sus,
 )
 from demo_datasets import DATASETS_DEMO
 
@@ -44,6 +45,13 @@ st.title("📊 Plataforma de Analítica de Datos con IA Generativa")
 st.caption("Prototipo de tesis — carga, edición, dashboard, consultas en lenguaje natural y evaluación")
 
 with st.sidebar:
+    st.subheader("🧑 Sesión de prueba")
+    usuario_actual = st.text_input(
+        "Usuario actual (ej. Usuario 1)", key="usuario_actual",
+        help="Se guarda junto a cada consulta en el log, para poder comparar precisión y "
+             "latencia entre distintos usuarios y datasets en el Capítulo V.",
+    )
+
     st.subheader("📁 Fuente de datos")
     fuente = st.radio(
         "¿De dónde vienen los datos?",
@@ -68,6 +76,12 @@ with st.sidebar:
     llm_timeout = st.slider(
         "Tiempo máximo de espera (segundos)", min_value=30, max_value=300, value=120, step=10,
         help="Súbelo si usas CPU y el modelo tarda en responder preguntas largas (ej. estadísticas descriptivas).",
+    )
+    llm_num_ctx = st.select_slider(
+        "Ventana de contexto del modelo (num_ctx)", options=[2048, 4096, 8192, 16384, 32768], value=8192,
+        help="Ollama usa solo 2048 tokens por defecto. Si el contexto (agregados + esquema) supera "
+             "ese límite, el modelo trunca información sin avisar y puede inventar datos. Súbelo si "
+             "notas respuestas con números que no existen en tus datos.",
     )
 
 # --------- Determinar qué archivo cargar y con qué nombre identificarlo ---------
@@ -190,7 +204,7 @@ with tab_datos:
     if nl_col2.button("✨ Aplicar") and texto_filtro_nl:
         with st.spinner("Interpretando tu instrucción..."):
             tipo, resultado, error_crudo = interpretar_instruccion(
-                texto_filtro_nl, st.session_state.df, llm_endpoint, llm_model, timeout=llm_timeout
+                texto_filtro_nl, st.session_state.df, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx
             )
         if tipo == "filtro" and resultado:
             st.session_state.filters.extend(resultado)
@@ -428,6 +442,14 @@ with tab_ia:
         tipo_msg = msg.get("type", "text")
         if tipo_msg == "text":
             st.write(msg["content"])
+        elif tipo_msg == "filtro":
+            cfg = msg["content"]
+            try:
+                tabla_filtrada = aplicar_filtros(df_ia, cfg["filtros"])
+                st.write(f"Encontré **{len(tabla_filtrada)}** fila(s) que cumplen la condición:")
+                st.dataframe(tabla_filtrada, use_container_width=True, hide_index=True, key=f"chat_filtro_{msg['key']}")
+            except Exception as e:
+                st.warning(f"No se pudo volver a aplicar el filtro: {e}")
         elif tipo_msg == "grafico":
             cfg = msg["content"]
             try:
@@ -484,9 +506,22 @@ with tab_ia:
         with st.chat_message("assistant"):
             with st.spinner("Interpretando tu pregunta..."):
                 inicio = pd.Timestamp.now()
-                tipo, resultado, crudo = interpretar_instruccion(pregunta, df_ia, llm_endpoint, llm_model, timeout=llm_timeout)
+                tipo, resultado, crudo = interpretar_instruccion(pregunta, df_ia, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx)
 
-                if tipo == "grafico" and resultado:
+                if tipo == "filtro" and resultado:
+                    tabla_filtrada = aplicar_filtros(df_ia, resultado)
+                    latencia = (pd.Timestamp.now() - inicio).total_seconds()
+                    st.write(f"Encontré **{len(tabla_filtrada)}** fila(s) que cumplen la condición:")
+                    st.dataframe(tabla_filtrada, use_container_width=True, hide_index=True, key="chat_filtro_nuevo")
+                    resumen_filtro = ", ".join(f"{f['col']} {f['op']} {f['val']}" for f in resultado)
+                    respuesta_para_log = f"[Filtro: {resumen_filtro} — {len(tabla_filtrada)} filas]"
+                    nuevo_msg = {
+                        "role": "assistant", "type": "filtro",
+                        "content": {"filtros": resultado, "n_filas": len(tabla_filtrada)},
+                        "latencia": latencia,
+                    }
+
+                elif tipo == "grafico" and resultado:
                     fig, _, _ = construir_figura(df_ia, resultado["x"], resultado["y"], resultado["agg"], resultado["type"])
                     latencia = (pd.Timestamp.now() - inicio).total_seconds()
                     st.plotly_chart(fig, use_container_width=True, key="chat_chart_nuevo")
@@ -510,7 +545,7 @@ with tab_ia:
                         f"{contexto}\n\nPREGUNTA DEL USUARIO: {pregunta}\n\n"
                         f"Da un resumen breve en viñetas (máximo 6-8 puntos clave) de los datos anteriores:"
                     )
-                    texto_resumen = consultar_llm(prompt_resumen, llm_endpoint, llm_model, timeout=llm_timeout)
+                    texto_resumen = consultar_llm(prompt_resumen, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx)
                     st.write(texto_resumen)
 
                     sugerencias = sugerir_graficos(df_ia)
@@ -541,7 +576,7 @@ with tab_ia:
                     # "pregunta" o no se pudo clasificar -> respuesta normal en texto
                     contexto = construir_contexto(df_ia)
                     prompt_completo = f"{contexto}\n\nPREGUNTA DEL USUARIO: {pregunta}\n\nRESPUESTA:"
-                    respuesta_para_log = consultar_llm(prompt_completo, llm_endpoint, llm_model, timeout=llm_timeout)
+                    respuesta_para_log = consultar_llm(prompt_completo, llm_endpoint, llm_model, timeout=llm_timeout, num_ctx=llm_num_ctx)
                     latencia = (pd.Timestamp.now() - inicio).total_seconds()
                     st.write(respuesta_para_log)
                     nuevo_msg = {"role": "assistant", "type": "text", "content": respuesta_para_log, "latencia": latencia}
@@ -550,7 +585,10 @@ with tab_ia:
 
         nuevo_msg["key"] = len(st.session_state.chat_history)
         st.session_state.chat_history.append(nuevo_msg)
-        registrar_consulta(pregunta, respuesta_para_log, latencia)
+        registrar_consulta(
+            pregunta, respuesta_para_log, latencia,
+            usuario=usuario_actual, dataset=(dataset_nombre or archivo_actual_id or ""),
+        )
 
     if st.session_state.chat_history and st.button("🗑️ Limpiar conversación"):
         st.session_state.chat_history = []
@@ -567,11 +605,27 @@ with tab_eval:
     if log_consultas.empty:
         st.info("Todavía no hay consultas registradas. Ve a la pestaña 💬 Consultas IA y haz algunas preguntas.")
     else:
+        excluir_calibracion = st.checkbox(
+            "Excluir del cálculo las consultas de calibración (sin 'usuario' asignado)",
+            value=True,
+            help="Las consultas hechas antes de escribir un nombre en 'Usuario actual' (barra "
+                 "lateral) quedan con usuario vacío. Se recomienda excluirlas de las métricas "
+                 "finales del Capítulo V, dejando solo las de tus sesiones reales — sin necesidad "
+                 "de borrar el log completo.",
+        )
+
         st.write("Marca manualmente si cada respuesta fue **correcta**, comparándola con la respuesta real del dataset:")
+        columnas_orden = ["usuario", "dataset", "pregunta", "respuesta", "correcto", "timestamp", "latencia_seg"]
         log_editado = st.data_editor(
-            log_consultas,
+            log_consultas[columnas_orden],
             column_config={
-                "correcto": st.column_config.SelectboxColumn("correcto", options=["", "Sí", "No"], required=False)
+                "usuario": st.column_config.TextColumn("usuario", help="Editable: completa el usuario si quedó vacío."),
+                "dataset": st.column_config.TextColumn("dataset", help="Editable: completa el rubro si quedó vacío."),
+                "pregunta": st.column_config.TextColumn("pregunta", disabled=True),
+                "respuesta": st.column_config.TextColumn("respuesta", disabled=True),
+                "timestamp": st.column_config.TextColumn("timestamp", disabled=True),
+                "latencia_seg": st.column_config.NumberColumn("latencia_seg", disabled=True),
+                "correcto": st.column_config.SelectboxColumn("correcto", options=["", "Sí", "No"], required=False),
             },
             use_container_width=True,
             key="editor_log_consultas",
@@ -581,7 +635,15 @@ with tab_eval:
             st.success("Evaluación guardada.")
             st.rerun()
 
-        precision, latencia_prom = calcular_metricas_precision(log_editado)
+        log_para_metricas = log_editado
+        if excluir_calibracion:
+            log_para_metricas = log_editado[log_editado["usuario"].astype(str).str.strip() != ""]
+            st.caption(
+                f"Calculando con {len(log_para_metricas)} de {len(log_editado)} consultas totales "
+                f"(se excluyeron {len(log_editado) - len(log_para_metricas)} de calibración)."
+            )
+
+        precision, latencia_prom = calcular_metricas_precision(log_para_metricas)
         m1, m2, m3 = st.columns(3)
         m1.metric("Consultas registradas", len(log_editado))
         m2.metric(
@@ -594,6 +656,22 @@ with tab_eval:
             f"{latencia_prom:.2f} s" if latencia_prom is not None else "—",
             delta=(f"{10 - latencia_prom:.2f} s de margen" if latencia_prom is not None else None),
         )
+
+        col_desagg1, col_desagg2 = st.columns(2)
+        with col_desagg1:
+            st.write("**Por dataset / rubro:**")
+            tabla_por_dataset = desagregar_metricas(log_para_metricas, "dataset")
+            if not tabla_por_dataset.empty:
+                st.dataframe(tabla_por_dataset, use_container_width=True, hide_index=True)
+            else:
+                st.caption("Sin datos de 'dataset' registrados todavía.")
+        with col_desagg2:
+            st.write("**Por usuario:**")
+            tabla_por_usuario = desagregar_metricas(log_para_metricas, "usuario")
+            if not tabla_por_usuario.empty:
+                st.dataframe(tabla_por_usuario, use_container_width=True, hide_index=True)
+            else:
+                st.caption("Sin datos de 'usuario' registrados todavía.")
 
         if st.button("🗑️ Borrar todo el log de consultas"):
             guardar_log_consultas(pd.DataFrame(columns=log_consultas.columns))
